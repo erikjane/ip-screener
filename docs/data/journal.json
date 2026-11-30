@@ -327,12 +327,12 @@
     "медвежья дивергенция (2026-10-29 → 2026-11-02)"
    ],
    "status": "открыт",
-   "current_pct": 5.23,
-   "last_price": 142.06,
+   "current_pct": 5.18,
+   "last_price": 142.14,
    "last_date": "2026-11-30",
    "days": 17,
    "opened_at": "2026-11-11 11:42",
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-11-HEAD-sell-ta",
@@ -560,11 +560,11 @@
     "пробой сопротивления 275.50 2026-11-11 на объёме ×2.6"
    ],
    "status": "открыт",
-   "current_pct": 0.12,
-   "last_price": 281.96,
+   "current_pct": 0.24,
+   "last_price": 282.3,
    "last_date": "2026-11-30",
    "days": 17,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-11-UGLD-buy-ta",
@@ -899,11 +899,11 @@
     "рост +5.2% за день — первый за 20 дней, объём ×8.2"
    ],
    "status": "открыт",
-   "current_pct": 0.98,
-   "last_price": 457.95,
+   "current_pct": 1.17,
+   "last_price": 458.8,
    "last_date": "2026-11-30",
    "days": 15,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-13-ENPG-buy-momentum",
@@ -1236,11 +1236,11 @@
     "рост +8.1% за день — первый за 20 дней, объём ×66.5"
    ],
    "status": "открыт",
-   "current_pct": -7.01,
-   "last_price": 678.0,
+   "current_pct": -7.05,
+   "last_price": 677.7,
    "last_date": "2026-11-30",
    "days": 10,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-19-RTKMP-sell-ta",
@@ -1466,11 +1466,11 @@
     "на поддержке 93.10 (2 касания, до уровня 1.3%)"
    ],
    "status": "открыт",
-   "current_pct": 4.6,
-   "last_price": 98.62,
+   "current_pct": 4.58,
+   "last_price": 98.6,
    "last_date": "2026-11-30",
    "days": 8,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-20-PHOR-buy-ta",
@@ -1607,11 +1607,11 @@
     "на поддержке 32.20 (2 касания, до уровня 0.5%)"
    ],
    "status": "открыт",
-   "current_pct": 3.46,
-   "last_price": 33.46,
+   "current_pct": 3.43,
+   "last_price": 33.45,
    "last_date": "2026-11-30",
    "days": 7,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-21-TRNFP-buy-ta",
@@ -1631,12 +1631,15 @@
    "signals": [
     "на поддержке 1021.50 (2 касания, до уровня 1.9%), свеча разворота: молот"
    ],
-   "status": "открыт",
+   "status": "стоп",
    "current_pct": -2.69,
    "last_price": 1012.8,
    "last_date": "2026-11-30",
    "days": 7,
-   "last_time": "15:38"
+   "last_time": "15:38",
+   "closed": "2026-11-30",
+   "close_price": 1011.285,
+   "result_pct": -2.84
   },
   {
    "id": "2026-11-23-TATNP-sell-ta",
@@ -1688,11 +1691,11 @@
     "пробой EMA200 2.69 вниз, 4 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 8.38,
-   "last_price": 2.4435,
+   "current_pct": 8.46,
+   "last_price": 2.4415,
    "last_date": "2026-11-30",
    "days": 5,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-23-ASTR-buy-ta",
@@ -1861,11 +1864,11 @@
     "пробой поддержки 298.70 2026-11-24 на объёме ×1.7"
    ],
    "status": "открыт",
-   "current_pct": -1.08,
-   "last_price": 295.9,
+   "current_pct": -1.13,
+   "last_price": 296.05,
    "last_date": "2026-11-30",
    "days": 4,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-24-BSPB-buy-ta",
@@ -1887,11 +1890,11 @@
     "RSI вышел из перепроданности (28 → 32, 2026-11-22)"
    ],
    "status": "открыт",
-   "current_pct": 0.57,
-   "last_price": 236.9,
+   "current_pct": 0.63,
+   "last_price": 237.05,
    "last_date": "2026-11-30",
    "days": 4,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-25-FEES-buy-ta",
@@ -1940,11 +1943,11 @@
     "на поддержке 5863.75 (2 касания, до уровня 1.2%), свеча разворота: бычье поглощение"
    ],
    "status": "открыт",
-   "current_pct": -1.5,
-   "last_price": 5846.5,
+   "current_pct": -1.48,
+   "last_price": 5847.5,
    "last_date": "2026-11-30",
    "days": 3,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-26-CHMF-buy-ta",
@@ -1966,11 +1969,11 @@
     "RSI вышел из перепроданности (26 → 36, 2026-11-25)"
    ],
    "status": "открыт",
-   "current_pct": 0.35,
-   "last_price": 625.0,
+   "current_pct": 0.26,
+   "last_price": 624.4,
    "last_date": "2026-11-30",
    "days": 2,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-26-MTLR-buy-ta",
@@ -1992,11 +1995,11 @@
     "RSI вышел из перепроданности (29 → 33, 2026-11-25)"
    ],
    "status": "открыт",
-   "current_pct": 0.77,
-   "last_price": 39.42,
+   "current_pct": 0.79,
+   "last_price": 39.43,
    "last_date": "2026-11-30",
    "days": 2,
-   "last_time": "15:38"
+   "last_time": "15:48"
   },
   {
    "id": "2026-11-27-TATN-buy-ta",
@@ -2059,28 +2062,28 @@
  ],
  "stats": {
   "total": 73,
-  "open": 13,
-  "closed": 60,
-  "win_rate": 15.0,
-  "avg_result": -1.85,
-  "sum_result": -111.14,
+  "open": 12,
+  "closed": 61,
+  "win_rate": 14.8,
+  "avg_result": -1.87,
+  "sum_result": -113.98,
   "targets": 9,
-  "stops": 51,
+  "stops": 52,
   "expired": 0,
-  "win_rate_buy": 8.1,
+  "win_rate_buy": 7.9,
   "win_rate_sell": 26.1,
   "by_strategy": {
    "ta": {
     "total": 66,
-    "open": 11,
-    "closed": 55,
-    "win_rate": 16.4,
-    "avg_result": -1.36,
-    "sum_result": -74.97,
+    "open": 10,
+    "closed": 56,
+    "win_rate": 16.1,
+    "avg_result": -1.39,
+    "sum_result": -77.81,
     "targets": 9,
-    "stops": 46,
+    "stops": 47,
     "expired": 0,
-    "win_rate_buy": 9.4,
+    "win_rate_buy": 9.1,
     "win_rate_sell": 26.1
    },
    "momentum": {
@@ -2098,5 +2101,5 @@
   }
  },
  "updated_utc": "2026-11-27 21:07",
- "updated_live": "2026-11-30 15:38"
+ "updated_live": "2026-11-30 15:48"
 }
