@@ -1357,9 +1357,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 65%",
    "status": "открыт",
    "days": 4,
-   "last_price": 3497,
+   "last_price": 3498,
    "last_date": "2026-11-30",
-   "current_pct": -1.26,
+   "current_pct": -1.23,
    "processed": "2026-11-27",
    "best_close": 3541.5
   },
@@ -1407,9 +1407,9 @@
    "comment": "Объём ×3.4 нормы, покупатели 70%",
    "status": "открыт",
    "days": 4,
-   "last_price": 45.98,
+   "last_price": 45.9,
    "last_date": "2026-11-30",
-   "current_pct": -2.87,
+   "current_pct": -3.04,
    "processed": "2026-11-27",
    "best_close": 47.34
   },
@@ -1431,9 +1431,9 @@
    "comment": "Объём ×5.4 нормы, покупатели 73%",
    "status": "открыт",
    "days": 4,
-   "last_price": 452.8,
+   "last_price": 453.55,
    "last_date": "2026-11-30",
-   "current_pct": -2.32,
+   "current_pct": -2.16,
    "processed": "2026-11-27",
    "best_close": 463.55
   },
@@ -1481,9 +1481,9 @@
    "comment": "Объём ×4.6 нормы, покупатели 40%",
    "status": "открыт",
    "days": 3,
-   "last_price": 275,
+   "last_price": 275.4,
    "last_date": "2026-11-30",
-   "current_pct": 2.69,
+   "current_pct": 2.55,
    "processed": "2026-11-27",
    "best_close": 275.2
   },
@@ -1585,9 +1585,9 @@
    "comment": "Объём ×6.4 нормы, покупатели 64%",
    "status": "открыт",
    "days": 2,
-   "last_price": 0.5184,
+   "last_price": 0.5174,
    "last_date": "2026-11-30",
-   "current_pct": 2.15,
+   "current_pct": 1.95,
    "processed": "2026-11-27",
    "best_close": 0.5232
   },
@@ -1687,9 +1687,9 @@
    "comment": "Объём ×6.0 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 1284,
+   "last_price": 1282,
    "last_date": "2026-11-30",
-   "current_pct": 1.3
+   "current_pct": 1.14
   },
   {
    "id": "2026-11-27-LEAS-sell-volume",
@@ -1709,9 +1709,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 0,
-   "last_price": 680.6,
+   "last_price": 681,
    "last_date": "2026-11-30",
-   "current_pct": 0.04
+   "current_pct": -0.01
   },
   {
    "id": "2026-11-30-VSEH-buy-volume",
@@ -1731,14 +1731,36 @@
    "comment": "Объём ×8.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 0,
-   "last_price": 89.46,
+   "last_price": 89.48,
    "last_date": "2026-11-30",
-   "current_pct": -0.7
+   "current_pct": -0.68
+  },
+  {
+   "id": "2026-11-30-RAGR-buy-volume",
+   "strategy": "volume",
+   "ticker": "RAGR",
+   "name": "Русагро",
+   "side": "buy",
+   "opened": "2026-11-30",
+   "opened_at": "2026-11-30 08:48",
+   "entry": 68.74,
+   "stop": 66.1675,
+   "stop_pct": -3.7,
+   "target": null,
+   "ratio": 3.8,
+   "buy_share": 61,
+   "change_pct": 3.56,
+   "comment": "Объём ×3.8 нормы, покупатели 61%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 68.74,
+   "last_date": "2026-11-30",
+   "current_pct": 0.0
   }
  ],
  "stats": {
-  "total": 64,
-  "open": 10,
+  "total": 65,
+  "open": 11,
   "closed": 54,
   "win_rate": 37.0,
   "avg_result": 0.12,
@@ -1767,5 +1789,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-11-30 08:38"
+ "updated": "2026-11-30 08:48"
 }
