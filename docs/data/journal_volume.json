@@ -1324,7 +1324,7 @@
    "opened": "2026-11-23",
    "opened_at": "2026-11-23 07:11",
    "entry": 582.4,
-   "stop": 545.459,
+   "stop": 574.2464,
    "stop_pct": -6.3,
    "target": null,
    "ratio": 4.2,
@@ -1332,12 +1332,13 @@
    "change_pct": 3.45,
    "comment": "Объём ×4.2 нормы, покупатели 58%",
    "status": "открыт",
-   "days": 4,
-   "last_price": 562.8,
+   "days": 5,
+   "last_price": 563,
    "last_date": "2026-11-30",
-   "current_pct": -3.37,
-   "processed": "2026-11-27",
-   "best_close": 582.4
+   "current_pct": -3.33,
+   "processed": "2026-11-30",
+   "best_close": 582.4,
+   "trailing": true
   },
   {
    "id": "2026-11-23-OZON-buy-volume",
@@ -1348,7 +1349,7 @@
    "opened": "2026-11-23",
    "opened_at": "2026-11-23 07:11",
    "entry": 3541.5,
-   "stop": 3326.7825,
+   "stop": 3491.919,
    "stop_pct": -6.1,
    "target": null,
    "ratio": 3.1,
@@ -1356,12 +1357,13 @@
    "change_pct": 2.67,
    "comment": "Объём ×3.1 нормы, покупатели 65%",
    "status": "открыт",
-   "days": 4,
+   "days": 5,
    "last_price": 3475,
    "last_date": "2026-11-30",
    "current_pct": -1.88,
-   "processed": "2026-11-27",
-   "best_close": 3541.5
+   "processed": "2026-11-30",
+   "best_close": 3541.5,
+   "trailing": true
   },
   {
    "id": "2026-11-23-UGLD-buy-volume",
@@ -1398,7 +1400,7 @@
    "opened": "2026-11-23",
    "opened_at": "2026-11-23 07:21",
    "entry": 47.34,
-   "stop": 44.0785,
+   "stop": 46.67724,
    "stop_pct": -6.9,
    "target": null,
    "ratio": 3.4,
@@ -1406,12 +1408,13 @@
    "change_pct": 4,
    "comment": "Объём ×3.4 нормы, покупатели 70%",
    "status": "открыт",
-   "days": 4,
+   "days": 5,
    "last_price": 46.16,
    "last_date": "2026-11-30",
    "current_pct": -2.49,
-   "processed": "2026-11-27",
-   "best_close": 47.34
+   "processed": "2026-11-30",
+   "best_close": 47.34,
+   "trailing": true
   },
   {
    "id": "2026-11-23-PRMD-buy-volume",
@@ -1422,7 +1425,7 @@
    "opened": "2026-11-23",
    "opened_at": "2026-11-23 09:41",
    "entry": 463.55,
-   "stop": 429.84,
+   "stop": 457.0603,
    "stop_pct": -7.3,
    "target": null,
    "ratio": 5.4,
@@ -1430,12 +1433,13 @@
    "change_pct": 4.41,
    "comment": "Объём ×5.4 нормы, покупатели 73%",
    "status": "открыт",
-   "days": 4,
+   "days": 5,
    "last_price": 456.05,
    "last_date": "2026-11-30",
    "current_pct": -1.62,
-   "processed": "2026-11-27",
-   "best_close": 463.55
+   "processed": "2026-11-30",
+   "best_close": 463.55,
+   "trailing": true
   },
   {
    "id": "2026-11-24-FLOT-buy-volume",
@@ -1480,12 +1484,12 @@
    "change_pct": -1.53,
    "comment": "Объём ×4.6 нормы, покупатели 40%",
    "status": "открыт",
-   "days": 3,
-   "last_price": 267.2,
+   "days": 4,
+   "last_price": 267.6,
    "last_date": "2026-11-30",
-   "current_pct": 5.45,
-   "processed": "2026-11-27",
-   "best_close": 275.2
+   "current_pct": 5.31,
+   "processed": "2026-11-30",
+   "best_close": 267.6
   },
   {
    "id": "2026-11-24-RNFT-sell-volume",
@@ -1504,12 +1508,12 @@
    "change_pct": -2.33,
    "comment": "Объём ×3.4 нормы, покупатели 42%",
    "status": "открыт",
-   "days": 3,
+   "days": 4,
    "last_price": 70,
    "last_date": "2026-11-30",
    "current_pct": 4.7,
-   "processed": "2026-11-27",
-   "best_close": 71
+   "processed": "2026-11-30",
+   "best_close": 70
   },
   {
    "id": "2026-11-24-OZPH-buy-volume",
@@ -1584,11 +1588,11 @@
    "change_pct": 1.89,
    "comment": "Объём ×6.4 нормы, покупатели 64%",
    "status": "открыт",
-   "days": 2,
-   "last_price": 0.5069,
+   "days": 3,
+   "last_price": 0.507,
    "last_date": "2026-11-30",
-   "current_pct": -0.12,
-   "processed": "2026-11-27",
+   "current_pct": -0.1,
+   "processed": "2026-11-30",
    "best_close": 0.5232
   },
   {
@@ -1686,10 +1690,12 @@
    "change_pct": 2.09,
    "comment": "Объём ×6.0 нормы, покупатели 65%",
    "status": "открыт",
-   "days": 0,
+   "days": 1,
    "last_price": 1280,
    "last_date": "2026-11-30",
-   "current_pct": 0.99
+   "current_pct": 0.99,
+   "processed": "2026-11-30",
+   "best_close": 1280
   },
   {
    "id": "2026-11-27-LEAS-sell-volume",
@@ -1708,10 +1714,12 @@
    "change_pct": -2.11,
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
-   "days": 0,
+   "days": 1,
    "last_price": 676,
    "last_date": "2026-11-30",
-   "current_pct": 0.72
+   "current_pct": 0.72,
+   "processed": "2026-11-30",
+   "best_close": 676
   },
   {
    "id": "2026-11-30-VSEH-buy-volume",
@@ -1811,5 +1819,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-11-30 23:49"
+ "updated": "2026-12-01 00:11"
 }
