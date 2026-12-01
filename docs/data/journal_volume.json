@@ -1501,9 +1501,9 @@
    "comment": "Объём ×4.6 нормы, покупатели 40%",
    "status": "открыт",
    "days": 4,
-   "last_price": 263.8,
+   "last_price": 264,
    "last_date": "2026-12-01",
-   "current_pct": 6.65,
+   "current_pct": 6.58,
    "processed": "2026-11-30",
    "best_close": 267.6
   },
@@ -1525,9 +1525,9 @@
    "comment": "Объём ×3.4 нормы, покупатели 42%",
    "status": "открыт",
    "days": 4,
-   "last_price": 70.3,
+   "last_price": 70.25,
    "last_date": "2026-12-01",
-   "current_pct": 4.29,
+   "current_pct": 4.36,
    "processed": "2026-11-30",
    "best_close": 70
   },
@@ -1707,9 +1707,9 @@
    "comment": "Объём ×6.0 нормы, покупатели 65%",
    "status": "открыт",
    "days": 1,
-   "last_price": 1262,
+   "last_price": 1264.5,
    "last_date": "2026-12-01",
-   "current_pct": -0.43,
+   "current_pct": -0.24,
    "processed": "2026-11-30",
    "best_close": 1280
   },
@@ -1731,9 +1731,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 1,
-   "last_price": 676.6,
+   "last_price": 677.9,
    "last_date": "2026-12-01",
-   "current_pct": 0.63,
+   "current_pct": 0.44,
    "processed": "2026-11-30",
    "best_close": 676
   },
@@ -1755,9 +1755,9 @@
    "comment": "Объём ×8.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 0,
-   "last_price": 89.08,
+   "last_price": 89.1,
    "last_date": "2026-12-01",
-   "current_pct": -1.12
+   "current_pct": -1.1
   },
   {
    "id": "2026-11-30-RAGR-buy-volume",
@@ -1777,9 +1777,9 @@
    "comment": "Объём ×3.8 нормы, покупатели 61%",
    "status": "открыт",
    "days": 0,
-   "last_price": 66.34,
+   "last_price": 66.4,
    "last_date": "2026-12-01",
-   "current_pct": -3.49
+   "current_pct": -3.4
   },
   {
    "id": "2026-11-30-CNRU-sell-volume",
@@ -1799,9 +1799,9 @@
    "comment": "Объём ×6.1 нормы, покупатели 42%",
    "status": "открыт",
    "days": 0,
-   "last_price": 731.6,
+   "last_price": 731.4,
    "last_date": "2026-12-01",
-   "current_pct": 4.52
+   "current_pct": 4.54
   },
   {
    "id": "2026-12-01-BANEP-buy-volume",
@@ -1821,14 +1821,36 @@
    "comment": "Объём ×4.3 нормы, покупатели 61%",
    "status": "открыт",
    "days": 0,
-   "last_price": 762.5,
+   "last_price": 763.5,
    "last_date": "2026-12-01",
-   "current_pct": -1.55
+   "current_pct": -1.42
+  },
+  {
+   "id": "2026-12-01-DELI-sell-volume",
+   "strategy": "volume",
+   "ticker": "DELI",
+   "name": "iКаршеринг",
+   "side": "sell",
+   "opened": "2026-12-01",
+   "opened_at": "2026-12-01 18:21",
+   "entry": 37.55,
+   "stop": 40.55175,
+   "stop_pct": -8.0,
+   "target": null,
+   "ratio": 4.5,
+   "buy_share": 39,
+   "change_pct": -6.59,
+   "comment": "Объём ×4.5 нормы, покупатели 39%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 37.55,
+   "last_date": "2026-12-01",
+   "current_pct": 0.0
   }
  ],
  "stats": {
-  "total": 67,
-  "open": 9,
+  "total": 68,
+  "open": 10,
   "closed": 58,
   "win_rate": 34.5,
   "avg_result": 0.02,
@@ -1857,5 +1879,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-01 18:11"
+ "updated": "2026-12-01 18:21"
 }
