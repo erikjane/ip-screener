@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 23:53",
+ "updated": "2026-12-02 00:34",
  "params": {
   "window": 3,
   "threshold": 10000,
@@ -15,27 +15,27 @@
   "start": "2026-11-21",
   "entry": 2355.51,
   "live": true,
-  "current": 2.58
+  "current": 2.48
  },
  "live": null,
- "total": 155.04,
- "live_return": -3.57,
+ "total": 154.77,
+ "live_return": -3.67,
  "maxdd": -16.1,
  "by_year": {
   "2023": 10.8,
   "2024": 53.8,
   "2025": 49.0,
-  "2026": 0.4
+  "2026": 0.3
  },
- "index_change": 6.4,
- "index": 2294.65,
+ "index_change": 6.5,
+ "index": 2297.2,
  "flips": [
   {
    "side": "short",
    "start": "2026-11-21",
    "entry": 2355.51,
    "live": true,
-   "current": 2.58
+   "current": 2.48
   },
   {
    "side": "long",
@@ -518,7 +518,7 @@
  "rows": [
   {
    "date": "2026-12-01",
-   "intraday": true,
+   "intraday": false,
    "net": 20301,
    "d1": -5556,
    "d3": -4663,
@@ -526,7 +526,7 @@
    "short": 92183,
    "long_num": 4860,
    "short_num": 3224,
-   "index": 2294.65,
+   "index": 2297.2,
    "pos": -1,
    "signal": null
   },
@@ -6000,7 +6000,7 @@
   ],
   [
    "2026-12-01",
-   155.04,
+   154.77,
    -1
   ]
  ],
@@ -6109,7 +6109,7 @@
   "snap_time": "23:50",
   "closed_return": -4.17,
   "total_return": -1.05,
-  "updated": "2026-12-01 23:53",
+  "updated": "2026-12-02 00:34",
   "blocked": null,
   "d1_now": -5556
  }

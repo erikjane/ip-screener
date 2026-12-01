@@ -2204,11 +2204,110 @@
    "last_date": "2026-12-01",
    "days": 1,
    "last_time": "23:50"
+  },
+  {
+   "id": "2026-12-01-SNGSP-buy-ta",
+   "strategy": "ta",
+   "ticker": "SNGSP",
+   "name": "Сургнфгз-п",
+   "side": "buy",
+   "opened": "2026-12-01",
+   "opened_at": "2026-12-01 23:59",
+   "entry": 41.74,
+   "stop": 40.637,
+   "target": 42.9825,
+   "stop_pct": -2.6,
+   "target_pct": 3.0,
+   "rating": "⭐⭐⭐",
+   "comment": "поддержка + EMA200 ↑ + пробой на объёме",
+   "signals": [
+    "на поддержке 41.05 (4 касания, до уровня 1.7%)",
+    "откат к EMA200 41.42 (+0.8%), наклон вверх — откат в восходящем тренде",
+    "пробой сопротивления 41.71 2026-11-25 на объёме ×2.1, был ретест уровня"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 41.74,
+   "last_date": "2026-12-01",
+   "days": 0
+  },
+  {
+   "id": "2026-12-01-SVCB-sell-ta",
+   "strategy": "ta",
+   "ticker": "SVCB",
+   "name": "Совкомбанк",
+   "side": "sell",
+   "opened": "2026-12-01",
+   "opened_at": "2026-12-01 23:59",
+   "entry": 10.57,
+   "stop": 10.8474,
+   "target": 10.0875,
+   "stop_pct": -2.6,
+   "target_pct": 4.6,
+   "rating": "⭐⭐",
+   "comment": "сопротивление + ниже EMA200",
+   "signals": [
+    "у сопротивления 10.74 (2 касания, до уровня 1.6%)",
+    "пробой EMA200 10.87 вниз, 3 закрытия ниже"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 10.57,
+   "last_date": "2026-12-01",
+   "days": 0
+  },
+  {
+   "id": "2026-12-01-SOFL-buy-ta",
+   "strategy": "ta",
+   "ticker": "SOFL",
+   "name": "iСофтлайн",
+   "side": "buy",
+   "opened": "2026-12-01",
+   "opened_at": "2026-12-01 23:59",
+   "entry": 45.16,
+   "stop": 43.9659,
+   "target": 53.01,
+   "stop_pct": -2.6,
+   "target_pct": 17.4,
+   "rating": "⭐",
+   "comment": "поддержка",
+   "signals": [
+    "на поддержке 44.41 (2 касания, до уровня 1.7%)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 45.16,
+   "last_date": "2026-12-01",
+   "days": 0
+  },
+  {
+   "id": "2026-12-01-AFLT-sell-ta",
+   "strategy": "ta",
+   "ticker": "AFLT",
+   "name": "Аэрофлот",
+   "side": "sell",
+   "opened": "2026-12-01",
+   "opened_at": "2026-12-01 23:59",
+   "entry": 33.44,
+   "stop": 33.8805,
+   "target": 31.55,
+   "stop_pct": -1.3,
+   "target_pct": 5.7,
+   "rating": "⭐",
+   "comment": "сопротивление + медвежье поглощение",
+   "signals": [
+    "у сопротивления 33.55 (2 касания, до уровня 0.3%), свеча разворота: медвежье поглощение"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 33.44,
+   "last_date": "2026-12-01",
+   "days": 0
   }
  ],
  "stats": {
-  "total": 78,
-  "open": 11,
+  "total": 82,
+  "open": 15,
   "closed": 67,
   "win_rate": 13.4,
   "avg_result": -1.99,
@@ -2220,8 +2319,8 @@
   "win_rate_sell": 26.1,
   "by_strategy": {
    "ta": {
-    "total": 71,
-    "open": 10,
+    "total": 75,
+    "open": 14,
     "closed": 61,
     "win_rate": 14.8,
     "avg_result": -1.46,
@@ -2246,6 +2345,6 @@
    }
   }
  },
- "updated_utc": "2026-11-30 21:10",
+ "updated_utc": "2026-12-01 21:31",
  "updated_live": "2026-12-01 23:50"
 }
