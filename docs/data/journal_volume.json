@@ -1525,9 +1525,9 @@
    "comment": "Объём ×3.4 нормы, покупатели 42%",
    "status": "открыт",
    "days": 4,
-   "last_price": 70.7,
+   "last_price": 70.9,
    "last_date": "2026-12-01",
-   "current_pct": 3.74,
+   "current_pct": 3.47,
    "processed": "2026-11-30",
    "best_close": 70
   },
@@ -1605,9 +1605,9 @@
    "comment": "Объём ×6.4 нормы, покупатели 64%",
    "status": "открыт",
    "days": 3,
-   "last_price": 0.5041,
+   "last_price": 0.5045,
    "last_date": "2026-12-01",
-   "current_pct": -0.67,
+   "current_pct": -0.59,
    "processed": "2026-11-30",
    "best_close": 0.5232
   },
@@ -1707,9 +1707,9 @@
    "comment": "Объём ×6.0 нормы, покупатели 65%",
    "status": "открыт",
    "days": 1,
-   "last_price": 1263,
+   "last_price": 1265.5,
    "last_date": "2026-12-01",
-   "current_pct": -0.36,
+   "current_pct": -0.16,
    "processed": "2026-11-30",
    "best_close": 1280
   },
@@ -1755,9 +1755,9 @@
    "comment": "Объём ×8.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 0,
-   "last_price": 88.85,
+   "last_price": 88.79,
    "last_date": "2026-12-01",
-   "current_pct": -1.38
+   "current_pct": -1.44
   },
   {
    "id": "2026-11-30-RAGR-buy-volume",
@@ -1799,9 +1799,9 @@
    "comment": "Объём ×6.1 нормы, покупатели 42%",
    "status": "открыт",
    "days": 0,
-   "last_price": 721,
+   "last_price": 721.6,
    "last_date": "2026-12-01",
-   "current_pct": 5.9
+   "current_pct": 5.82
   },
   {
    "id": "2026-12-01-BANEP-buy-volume",
@@ -1821,9 +1821,9 @@
    "comment": "Объём ×4.3 нормы, покупатели 61%",
    "status": "открыт",
    "days": 0,
-   "last_price": 770,
+   "last_price": 771,
    "last_date": "2026-12-01",
-   "current_pct": -0.58
+   "current_pct": -0.45
   },
   {
    "id": "2026-12-01-DELI-sell-volume",
@@ -1843,9 +1843,9 @@
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
    "days": 0,
-   "last_price": 37.35,
+   "last_price": 37.25,
    "last_date": "2026-12-01",
-   "current_pct": 0.53
+   "current_pct": 0.8
   },
   {
    "id": "2026-12-01-UNAC-sell-volume",
@@ -1865,9 +1865,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 0,
-   "last_price": 0.314,
+   "last_price": 0.3115,
    "last_date": "2026-12-01",
-   "current_pct": -1.95
+   "current_pct": -1.14
   }
  ],
  "stats": {
@@ -1901,5 +1901,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-01 21:00"
+ "updated": "2026-12-01 21:10"
 }
