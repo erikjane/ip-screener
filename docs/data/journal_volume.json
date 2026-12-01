@@ -1501,9 +1501,9 @@
    "comment": "Объём ×4.6 нормы, покупатели 40%",
    "status": "открыт",
    "days": 4,
-   "last_price": 266.4,
+   "last_price": 264.8,
    "last_date": "2026-12-01",
-   "current_pct": 5.73,
+   "current_pct": 6.3,
    "processed": "2026-11-30",
    "best_close": 267.6
   },
@@ -1707,9 +1707,9 @@
    "comment": "Объём ×6.0 нормы, покупатели 65%",
    "status": "открыт",
    "days": 1,
-   "last_price": 1276,
+   "last_price": 1273.5,
    "last_date": "2026-12-01",
-   "current_pct": 0.67,
+   "current_pct": 0.47,
    "processed": "2026-11-30",
    "best_close": 1280
   },
@@ -1731,9 +1731,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 1,
-   "last_price": 679.9,
+   "last_price": 679.5,
    "last_date": "2026-12-01",
-   "current_pct": 0.15,
+   "current_pct": 0.21,
    "processed": "2026-11-30",
    "best_close": 676
   },
@@ -1755,9 +1755,9 @@
    "comment": "Объём ×8.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 0,
-   "last_price": 89.12,
+   "last_price": 89.29,
    "last_date": "2026-12-01",
-   "current_pct": -1.08
+   "current_pct": -0.89
   },
   {
    "id": "2026-11-30-RAGR-buy-volume",
@@ -1799,9 +1799,9 @@
    "comment": "Объём ×6.1 нормы, покупатели 42%",
    "status": "открыт",
    "days": 0,
-   "last_price": 755.2,
+   "last_price": 756.2,
    "last_date": "2026-12-01",
-   "current_pct": 1.44
+   "current_pct": 1.31
   }
  ],
  "stats": {
@@ -1835,5 +1835,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-01 11:29"
+ "updated": "2026-12-01 11:39"
 }
