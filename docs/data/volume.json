@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "2026-12-01 06:59",
+ "updated": "2026-12-01 07:09",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -23,5 +23,40 @@
  },
  "norm_days": 25,
  "signals": [],
- "anomalies": []
+ "anomalies": [
+  {
+   "ticker": "CNRU",
+   "name": "Циан",
+   "side": null,
+   "ratio": 11.9,
+   "buy_share": 58,
+   "change_pct": 0.78,
+   "range_pos": 68,
+   "price": 747.6,
+   "value_mln": 112.1,
+   "net_today_mln": 12.5,
+   "net30_mln": -803.6,
+   "day_high": 756.4,
+   "day_low": 729,
+   "time": "07:05",
+   "updated": "07:09"
+  },
+  {
+   "ticker": "MAGN",
+   "name": "ММК",
+   "side": null,
+   "ratio": 4.4,
+   "buy_share": 64,
+   "change_pct": -0.77,
+   "range_pos": 65,
+   "price": 20.68,
+   "value_mln": 51.0,
+   "net_today_mln": 13.1,
+   "net30_mln": 66.7,
+   "day_high": 20.745,
+   "day_low": 20.56,
+   "time": "07:05",
+   "updated": "07:09"
+  }
+ ]
 }
