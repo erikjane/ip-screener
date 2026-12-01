@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "2026-12-01 09:59",
+ "updated": "2026-12-01 10:09",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -28,35 +28,35 @@
    "ticker": "CNRU",
    "name": "Циан",
    "side": null,
-   "ratio": 10.0,
-   "buy_share": 56,
-   "change_pct": 1.38,
-   "range_pos": 84,
-   "price": 752,
-   "value_mln": 347.3,
-   "net_today_mln": 40.4,
-   "net30_mln": -775.6,
+   "ratio": 8.5,
+   "buy_share": 55,
+   "change_pct": 1.46,
+   "range_pos": 86,
+   "price": 752.6,
+   "value_mln": 356.6,
+   "net_today_mln": 34.5,
+   "net30_mln": -781.5,
    "day_high": 756.4,
    "day_low": 729,
-   "time": "09:55",
-   "updated": "09:59"
+   "time": "10:05",
+   "updated": "10:09"
   },
   {
    "ticker": "PRMD",
    "name": "Промомед",
    "side": null,
-   "ratio": 4.0,
+   "ratio": 3.6,
    "buy_share": 52,
-   "change_pct": 0.05,
-   "range_pos": 31,
-   "price": 456.25,
-   "value_mln": 54.1,
-   "net_today_mln": 1.9,
-   "net30_mln": 19.1,
+   "change_pct": 0.11,
+   "range_pos": 32,
+   "price": 456.5,
+   "value_mln": 54.8,
+   "net_today_mln": 2.2,
+   "net30_mln": 19.5,
    "day_high": 470,
    "day_low": 450,
-   "time": "09:55",
-   "updated": "09:59"
+   "time": "10:05",
+   "updated": "10:09"
   }
  ]
 }
