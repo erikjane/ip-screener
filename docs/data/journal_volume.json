@@ -1745,9 +1745,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 2,
-   "last_price": 667.5,
+   "last_price": 667.6,
    "last_date": "2026-12-02",
-   "current_pct": 1.97,
+   "current_pct": 1.95,
    "processed": "2026-12-01",
    "best_close": 668
   },
@@ -1769,9 +1769,9 @@
    "comment": "Объём ×8.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 1,
-   "last_price": 88.53,
+   "last_price": 88.64,
    "last_date": "2026-12-02",
-   "current_pct": -1.73,
+   "current_pct": -1.61,
    "processed": "2026-12-01",
    "best_close": 90.09
   },
@@ -1819,9 +1819,9 @@
    "comment": "Объём ×6.1 нормы, покупатели 42%",
    "status": "открыт",
    "days": 1,
-   "last_price": 699.2,
+   "last_price": 699,
    "last_date": "2026-12-02",
-   "current_pct": 8.74,
+   "current_pct": 8.77,
    "processed": "2026-12-01",
    "best_close": 722
   },
@@ -1843,9 +1843,9 @@
    "comment": "Объём ×4.3 нормы, покупатели 61%",
    "status": "открыт",
    "days": 0,
-   "last_price": 774.5,
+   "last_price": 773.5,
    "last_date": "2026-12-02",
-   "current_pct": 0.0
+   "current_pct": -0.13
   },
   {
    "id": "2026-12-01-DELI-sell-volume",
@@ -1865,9 +1865,9 @@
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
    "days": 0,
-   "last_price": 31.85,
+   "last_price": 31.6,
    "last_date": "2026-12-02",
-   "current_pct": 15.18
+   "current_pct": 15.85
   },
   {
    "id": "2026-12-01-UNAC-sell-volume",
@@ -1887,9 +1887,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 0,
-   "last_price": 0.2985,
+   "last_price": 0.298,
    "last_date": "2026-12-02",
-   "current_pct": 3.08
+   "current_pct": 3.25
   },
   {
    "id": "2026-12-02-RASP-sell-volume",
@@ -1909,9 +1909,9 @@
    "comment": "Объём ×22.3 нормы, покупатели 28%",
    "status": "открыт",
    "days": 0,
-   "last_price": 120.25,
+   "last_price": 120.1,
    "last_date": "2026-12-02",
-   "current_pct": -1.73
+   "current_pct": -1.61
   }
  ],
  "stats": {
@@ -1945,5 +1945,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-02 16:36"
+ "updated": "2026-12-02 16:46"
 }
