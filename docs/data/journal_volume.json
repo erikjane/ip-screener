@@ -1501,9 +1501,9 @@
    "comment": "Объём ×4.6 нормы, покупатели 40%",
    "status": "открыт",
    "days": 5,
-   "last_price": 265.4,
+   "last_price": 265.6,
    "last_date": "2026-12-02",
-   "current_pct": 6.09,
+   "current_pct": 6.02,
    "processed": "2026-12-01",
    "best_close": 264,
    "trailing": true
@@ -1745,9 +1745,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 2,
-   "last_price": 665.7,
+   "last_price": 665.8,
    "last_date": "2026-12-02",
-   "current_pct": 2.23,
+   "current_pct": 2.22,
    "processed": "2026-12-01",
    "best_close": 668
   },
@@ -1769,9 +1769,9 @@
    "comment": "Объём ×8.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 1,
-   "last_price": 87.84,
+   "last_price": 87.88,
    "last_date": "2026-12-02",
-   "current_pct": -2.5,
+   "current_pct": -2.45,
    "processed": "2026-12-01",
    "best_close": 90.09
   },
@@ -1819,9 +1819,9 @@
    "comment": "Объём ×6.1 нормы, покупатели 42%",
    "status": "открыт",
    "days": 1,
-   "last_price": 698,
+   "last_price": 698.8,
    "last_date": "2026-12-02",
-   "current_pct": 8.9,
+   "current_pct": 8.8,
    "processed": "2026-12-01",
    "best_close": 722
   },
@@ -1843,9 +1843,9 @@
    "comment": "Объём ×4.3 нормы, покупатели 61%",
    "status": "открыт",
    "days": 0,
-   "last_price": 772,
+   "last_price": 772.5,
    "last_date": "2026-12-02",
-   "current_pct": -0.32
+   "current_pct": -0.26
   },
   {
    "id": "2026-12-01-DELI-sell-volume",
@@ -1865,9 +1865,9 @@
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
    "days": 0,
-   "last_price": 31.9,
+   "last_price": 31.7,
    "last_date": "2026-12-02",
-   "current_pct": 15.05
+   "current_pct": 15.58
   },
   {
    "id": "2026-12-01-UNAC-sell-volume",
@@ -1887,9 +1887,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 0,
-   "last_price": 0.3035,
+   "last_price": 0.304,
    "last_date": "2026-12-02",
-   "current_pct": 1.46
+   "current_pct": 1.3
   },
   {
    "id": "2026-12-02-RASP-sell-volume",
@@ -1909,9 +1909,9 @@
    "comment": "Объём ×22.3 нормы, покупатели 28%",
    "status": "открыт",
    "days": 0,
-   "last_price": 119.4,
+   "last_price": 119.45,
    "last_date": "2026-12-02",
-   "current_pct": -1.02
+   "current_pct": -1.06
   }
  ],
  "stats": {
@@ -1945,5 +1945,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-02 15:46"
+ "updated": "2026-12-02 15:56"
 }
