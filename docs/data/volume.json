@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "2026-12-02 07:25",
+ "updated": "2026-12-02 07:35",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -22,24 +22,62 @@
   "cooldown": 7
  },
  "norm_days": 25,
- "signals": [],
+ "signals": [
+  {
+   "ticker": "RASP",
+   "name": "Распадская",
+   "side": "sell",
+   "ratio": 22.3,
+   "buy_share": 28,
+   "change_pct": -3.04,
+   "range_pos": 37,
+   "price": 118.2,
+   "value_mln": 31.1,
+   "net_today_mln": -13.4,
+   "net30_mln": -34.5,
+   "day_high": 121.65,
+   "day_low": 116.2,
+   "time": "07:35",
+   "updated": "07:35",
+   "first_time": "07:35",
+   "first_price": 118.2,
+   "first_ratio": 22.3
+  }
+ ],
  "anomalies": [
   {
-   "ticker": "MAGN",
-   "name": "ММК",
+   "ticker": "RASP",
+   "name": "Распадская",
+   "side": "sell",
+   "ratio": 22.3,
+   "buy_share": 28,
+   "change_pct": -3.04,
+   "range_pos": 37,
+   "price": 118.2,
+   "value_mln": 31.1,
+   "net_today_mln": -13.4,
+   "net30_mln": -34.5,
+   "day_high": 121.65,
+   "day_low": 116.2,
+   "time": "07:35",
+   "updated": "07:35"
+  },
+  {
+   "ticker": "CNRU",
+   "name": "Циан",
    "side": null,
-   "ratio": 3.3,
-   "buy_share": 15,
-   "change_pct": -0.5,
-   "range_pos": 40,
-   "price": 19.985,
-   "value_mln": 55.7,
-   "net_today_mln": -38.2,
-   "net30_mln": -51.6,
-   "day_high": 20.115,
-   "day_low": 19.9,
-   "time": "07:25",
-   "updated": "07:26"
+   "ratio": 3.0,
+   "buy_share": 75,
+   "change_pct": 1,
+   "range_pos": 81,
+   "price": 729.2,
+   "value_mln": 35.0,
+   "net_today_mln": 17.2,
+   "net30_mln": -829.6,
+   "day_high": 731.4,
+   "day_low": 720,
+   "time": "07:35",
+   "updated": "07:35"
   }
  ]
 }
