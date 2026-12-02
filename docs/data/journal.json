@@ -327,8 +327,8 @@
     "медвежья дивергенция (2026-10-29 → 2026-11-02)"
    ],
    "status": "открыт",
-   "current_pct": 5.58,
-   "last_price": 141.54,
+   "current_pct": 5.71,
+   "last_price": 141.34,
    "last_date": "2026-12-02",
    "days": 19,
    "opened_at": "2026-11-11 11:42",
@@ -560,8 +560,8 @@
     "пробой сопротивления 275.50 2026-11-11 на объёме ×2.6"
    ],
    "status": "открыт",
-   "current_pct": -1.29,
-   "last_price": 277.98,
+   "current_pct": -1.31,
+   "last_price": 277.94,
    "last_date": "2026-12-02",
    "days": 19,
    "last_time": "23:46"
@@ -899,8 +899,8 @@
     "рост +5.2% за день — первый за 20 дней, объём ×8.2"
    ],
    "status": "открыт",
-   "current_pct": 0.74,
-   "last_price": 456.85,
+   "current_pct": 0.55,
+   "last_price": 456.0,
    "last_date": "2026-12-02",
    "days": 17,
    "last_time": "23:46"
@@ -1610,8 +1610,8 @@
     "на поддержке 32.20 (2 касания, до уровня 0.5%)"
    ],
    "status": "открыт",
-   "current_pct": 0.9,
-   "last_price": 32.63,
+   "current_pct": 0.68,
+   "last_price": 32.56,
    "last_date": "2026-12-02",
    "days": 9,
    "last_time": "23:46"
@@ -1694,8 +1694,8 @@
     "пробой EMA200 2.69 вниз, 4 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 11.77,
-   "last_price": 2.353,
+   "current_pct": 11.72,
+   "last_price": 2.3545,
    "last_date": "2026-12-02",
    "days": 7,
    "last_time": "23:46"
@@ -1867,8 +1867,8 @@
     "пробой поддержки 298.70 2026-11-24 на объёме ×1.7"
    ],
    "status": "открыт",
-   "current_pct": 2.1,
-   "last_price": 286.6,
+   "current_pct": 2.0,
+   "last_price": 286.9,
    "last_date": "2026-12-02",
    "days": 6,
    "last_time": "23:46"
@@ -2094,8 +2094,8 @@
     "пробой EMA200 292.22 вниз, 5 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 1.4,
-   "last_price": 283.67,
+   "current_pct": 1.41,
+   "last_price": 283.64,
    "last_date": "2026-12-02",
    "days": 2,
    "last_time": "23:46"
@@ -2120,8 +2120,8 @@
     "пробой поддержки 79.10 2026-11-24 на объёме ×2.3"
    ],
    "status": "открыт",
-   "current_pct": -0.22,
-   "last_price": 77.48,
+   "current_pct": -0.19,
+   "last_price": 77.46,
    "last_date": "2026-12-02",
    "days": 2,
    "last_time": "23:46"
@@ -2202,8 +2202,8 @@
     "на поддержке 7.53 (2 касания, до уровня 1.7%)"
    ],
    "status": "открыт",
-   "current_pct": -0.61,
-   "last_price": 7.609,
+   "current_pct": -0.42,
+   "last_price": 7.624,
    "last_date": "2026-12-02",
    "days": 2,
    "last_time": "23:46"
@@ -2229,8 +2229,8 @@
     "пробой сопротивления 41.71 2026-11-25 на объёме ×2.1, был ретест уровня"
    ],
    "status": "открыт",
-   "current_pct": -0.72,
-   "last_price": 41.44,
+   "current_pct": -0.86,
+   "last_price": 41.38,
    "last_date": "2026-12-02",
    "days": 1,
    "last_time": "23:46"
@@ -2255,8 +2255,8 @@
     "пробой EMA200 10.87 вниз, 3 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 0.0,
-   "last_price": 10.57,
+   "current_pct": -0.05,
+   "last_price": 10.575,
    "last_date": "2026-12-02",
    "days": 1,
    "last_time": "23:46"
@@ -2280,8 +2280,8 @@
     "на поддержке 44.41 (2 касания, до уровня 1.7%)"
    ],
    "status": "открыт",
-   "current_pct": -0.4,
-   "last_price": 44.98,
+   "current_pct": -0.35,
+   "last_price": 45.0,
    "last_date": "2026-12-02",
    "days": 1,
    "last_time": "23:46"
@@ -2313,11 +2313,60 @@
    "closed": "2026-12-02",
    "close_price": 33.8805,
    "result_pct": -1.32
+  },
+  {
+   "id": "2026-12-02-FEES-sell-ta",
+   "strategy": "ta",
+   "ticker": "FEES",
+   "name": "Россети",
+   "side": "sell",
+   "opened": "2026-12-02",
+   "opened_at": "2026-12-02 23:59",
+   "entry": 0.0552,
+   "stop": 0.0561,
+   "target": 0.0441,
+   "stop_pct": -1.6,
+   "target_pct": 20.0,
+   "rating": "⭐⭐",
+   "comment": "сопротивление + ниже EMA200",
+   "signals": [
+    "у сопротивления 0.06 (2 касания, до уровня 0.6%)",
+    "пробой EMA200 0.06 вниз, 5 закрытия ниже"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 0.0552,
+   "last_date": "2026-12-02",
+   "days": 0
+  },
+  {
+   "id": "2026-12-02-CNRU-buy-momentum",
+   "strategy": "momentum",
+   "ticker": "CNRU",
+   "name": "iЦиан",
+   "side": "buy",
+   "opened": "2026-12-02",
+   "opened_at": "2026-12-02 23:59",
+   "entry": 762.6,
+   "stop": 681.575,
+   "target": 924.65,
+   "stop_pct": -10.6,
+   "target_pct": 21.2,
+   "rating": "🚀",
+   "comment": "Импульс +5.6% на объёме ×6.0",
+   "signals": [
+    "рост +5.6% за день — первый за 20 дней, объём ×6.0"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 762.6,
+   "last_date": "2026-12-02",
+   "days": 0
   }
  ],
  "stats": {
-  "total": 82,
-  "open": 13,
+  "total": 84,
+  "open": 15,
   "closed": 69,
   "win_rate": 13.0,
   "avg_result": -1.97,
@@ -2329,8 +2378,8 @@
   "win_rate_sell": 25.0,
   "by_strategy": {
    "ta": {
-    "total": 75,
-    "open": 12,
+    "total": 76,
+    "open": 13,
     "closed": 63,
     "win_rate": 14.3,
     "avg_result": -1.45,
@@ -2342,8 +2391,8 @@
     "win_rate_sell": 25.0
    },
    "momentum": {
-    "total": 7,
-    "open": 1,
+    "total": 8,
+    "open": 2,
     "closed": 6,
     "win_rate": 0.0,
     "avg_result": -7.41,
@@ -2355,6 +2404,6 @@
    }
   }
  },
- "updated_utc": "2026-12-01 21:31",
+ "updated_utc": "2026-12-02 21:07",
  "updated_live": "2026-12-02 23:46"
 }
