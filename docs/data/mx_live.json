@@ -121,15 +121,15 @@
    "result": 3.16
   }
  ],
- "last_price": 227225,
- "last_time": "11:16",
+ "last_price": 227575,
+ "last_time": "11:26",
  "contract_now": "MXZ6",
- "current": 0.0,
- "d3_now": -11885,
- "snap_time": "11:15",
+ "current": 0.15,
+ "d3_now": -11507,
+ "snap_time": "11:25",
  "closed_return": -1.14,
- "total_return": -1.14,
- "updated": "2026-12-02 11:16",
+ "total_return": -1.0,
+ "updated": "2026-12-02 11:26",
  "blocked": null,
- "d1_now": -2992
+ "d1_now": -2614
 }
