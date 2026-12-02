@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "2026-12-02 07:15",
+ "updated": "2026-12-02 07:25",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -23,5 +23,23 @@
  },
  "norm_days": 25,
  "signals": [],
- "anomalies": []
+ "anomalies": [
+  {
+   "ticker": "MAGN",
+   "name": "ММК",
+   "side": null,
+   "ratio": 3.3,
+   "buy_share": 15,
+   "change_pct": -0.5,
+   "range_pos": 40,
+   "price": 19.985,
+   "value_mln": 55.7,
+   "net_today_mln": -38.2,
+   "net30_mln": -51.6,
+   "day_high": 20.115,
+   "day_low": 19.9,
+   "time": "07:25",
+   "updated": "07:26"
+  }
+ ]
 }
