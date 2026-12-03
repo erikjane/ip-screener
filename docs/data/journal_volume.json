@@ -1771,13 +1771,17 @@
    "buy_share": 59,
    "change_pct": 3.4,
    "comment": "Объём ×8.3 нормы, покупатели 59%",
-   "status": "открыт",
+   "status": "стоп",
    "days": 2,
    "last_price": 87.42,
    "last_date": "2026-12-03",
    "current_pct": -2.96,
    "processed": "2026-12-02",
-   "best_close": 90.09
+   "best_close": 90.09,
+   "closed": "2026-12-03",
+   "closed_at": "2026-12-03 10:15",
+   "close_price": 86.963,
+   "result_pct": -3.47
   },
   {
    "id": "2026-11-30-RAGR-buy-volume",
@@ -1879,9 +1883,9 @@
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
    "days": 1,
-   "last_price": 29.25,
+   "last_price": 29,
    "last_date": "2026-12-03",
-   "current_pct": 22.1,
+   "current_pct": 22.77,
    "processed": "2026-12-02",
    "best_close": 31.45
   },
@@ -1903,9 +1907,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 1,
-   "last_price": 0.285,
+   "last_price": 0.284,
    "last_date": "2026-12-03",
-   "current_pct": 7.47,
+   "current_pct": 7.79,
    "processed": "2026-12-02",
    "best_close": 0.2945
   },
@@ -1927,9 +1931,9 @@
    "comment": "Объём ×22.3 нормы, покупатели 28%",
    "status": "открыт",
    "days": 0,
-   "last_price": 117.75,
+   "last_price": 117.3,
    "last_date": "2026-12-03",
-   "current_pct": 0.38
+   "current_pct": 0.76
   },
   {
    "id": "2026-12-03-CNRU-buy-volume",
@@ -1949,19 +1953,19 @@
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 805.2,
+   "last_price": 807,
    "last_date": "2026-12-03",
-   "current_pct": 3.63
+   "current_pct": 3.86
   }
  ],
  "stats": {
   "total": 71,
-  "open": 6,
-  "closed": 65,
-  "win_rate": 33.8,
-  "avg_result": -0.14,
-  "sum_result": -8.98,
-  "стоп": 35,
+  "open": 5,
+  "closed": 66,
+  "win_rate": 33.3,
+  "avg_result": -0.19,
+  "sum_result": -12.45,
+  "стоп": 36,
   "трейлинг": 27,
   "объём против": 3,
   "истёк": 0
@@ -1985,5 +1989,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-03 10:07"
+ "updated": "2026-12-03 10:17"
 }
