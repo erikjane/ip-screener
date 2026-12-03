@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated": "2026-12-03 07:07",
+ "updated": "2026-12-03 07:17",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -22,24 +22,45 @@
   "cooldown": 7
  },
  "norm_days": 25,
- "signals": [],
+ "signals": [
+  {
+   "ticker": "CNRU",
+   "name": "Циан",
+   "side": "buy",
+   "ratio": 30.4,
+   "buy_share": 62,
+   "change_pct": 1.89,
+   "range_pos": 79,
+   "price": 777,
+   "value_mln": 383.1,
+   "net_today_mln": 79.3,
+   "net30_mln": -556.0,
+   "day_high": 781,
+   "day_low": 762.2,
+   "time": "07:15",
+   "updated": "07:17",
+   "first_time": "07:17",
+   "first_price": 777,
+   "first_ratio": 30.4
+  }
+ ],
  "anomalies": [
   {
    "ticker": "CNRU",
    "name": "Циан",
-   "side": null,
-   "ratio": 11.5,
-   "buy_share": 59,
-   "change_pct": 1.47,
-   "range_pos": 67,
-   "price": 773.8,
-   "value_mln": 179.2,
-   "net_today_mln": 15.3,
-   "net30_mln": -619.9,
-   "day_high": 779.6,
+   "side": "buy",
+   "ratio": 30.4,
+   "buy_share": 62,
+   "change_pct": 1.89,
+   "range_pos": 79,
+   "price": 777,
+   "value_mln": 383.1,
+   "net_today_mln": 79.3,
+   "net30_mln": -556.0,
+   "day_high": 781,
    "day_low": 762.2,
-   "time": "07:05",
-   "updated": "07:07"
+   "time": "07:15",
+   "updated": "07:17"
   }
  ]
 }
