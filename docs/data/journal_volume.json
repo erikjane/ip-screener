@@ -1749,9 +1749,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 3,
-   "last_price": 662.6,
+   "last_price": 662.7,
    "last_date": "2026-12-03",
-   "current_pct": 2.69,
+   "current_pct": 2.67,
    "processed": "2026-12-02",
    "best_close": 666.6
   },
@@ -1883,9 +1883,9 @@
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
    "days": 1,
-   "last_price": 29.5,
+   "last_price": 29.8,
    "last_date": "2026-12-03",
-   "current_pct": 21.44,
+   "current_pct": 20.64,
    "processed": "2026-12-02",
    "best_close": 31.45
   },
@@ -1907,9 +1907,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 1,
-   "last_price": 0.2845,
+   "last_price": 0.2835,
    "last_date": "2026-12-03",
-   "current_pct": 7.63,
+   "current_pct": 7.95,
    "processed": "2026-12-02",
    "best_close": 0.2945
   },
@@ -1931,9 +1931,9 @@
    "comment": "Объём ×22.3 нормы, покупатели 28%",
    "status": "открыт",
    "days": 0,
-   "last_price": 118.2,
+   "last_price": 118.3,
    "last_date": "2026-12-03",
-   "current_pct": 0.0
+   "current_pct": -0.08
   },
   {
    "id": "2026-12-03-CNRU-buy-volume",
@@ -1953,9 +1953,9 @@
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 793.6,
+   "last_price": 793.4,
    "last_date": "2026-12-03",
-   "current_pct": 2.14
+   "current_pct": 2.11
   }
  ],
  "stats": {
@@ -1989,5 +1989,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-03 14:57"
+ "updated": "2026-12-03 15:07"
 }
