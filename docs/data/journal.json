@@ -326,13 +326,16 @@
     "RSI вышел из перекупленности (75 → 69, 2026-11-09)",
     "медвежья дивергенция (2026-10-29 → 2026-11-02)"
    ],
-   "status": "открыт",
+   "status": "истёк",
    "current_pct": 6.64,
    "last_price": 139.94,
    "last_date": "2026-12-03",
    "days": 20,
    "opened_at": "2026-11-11 11:42",
-   "last_time": "23:48"
+   "last_time": "23:48",
+   "closed": "2026-12-03",
+   "close_price": 139.94,
+   "result_pct": 6.64
   },
   {
    "id": "2026-11-11-HEAD-sell-ta",
@@ -559,12 +562,15 @@
     "откат к EMA200 277.61 (+1.4%), наклон вниз — слабее",
     "пробой сопротивления 275.50 2026-11-11 на объёме ×2.6"
    ],
-   "status": "открыт",
+   "status": "истёк",
    "current_pct": -0.5,
    "last_price": 280.22,
    "last_date": "2026-12-03",
    "days": 20,
-   "last_time": "23:48"
+   "last_time": "23:48",
+   "closed": "2026-12-03",
+   "close_price": 280.38,
+   "result_pct": -0.44
   },
   {
    "id": "2026-11-11-UGLD-buy-ta",
@@ -899,8 +905,8 @@
     "рост +5.2% за день — первый за 20 дней, объём ×8.2"
    ],
    "status": "открыт",
-   "current_pct": 0.51,
-   "last_price": 455.8,
+   "current_pct": 0.79,
+   "last_price": 457.1,
    "last_date": "2026-12-03",
    "days": 18,
    "last_time": "23:48"
@@ -1697,8 +1703,8 @@
     "пробой EMA200 2.69 вниз, 4 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 12.17,
-   "last_price": 2.3425,
+   "current_pct": 12.22,
+   "last_price": 2.341,
    "last_date": "2026-12-03",
    "days": 8,
    "last_time": "23:48"
@@ -1870,8 +1876,8 @@
     "пробой поддержки 298.70 2026-11-24 на объёме ×1.7"
    ],
    "status": "открыт",
-   "current_pct": 1.61,
-   "last_price": 288.05,
+   "current_pct": 1.35,
+   "last_price": 288.8,
    "last_date": "2026-12-03",
    "days": 7,
    "last_time": "23:48"
@@ -2097,8 +2103,8 @@
     "пробой EMA200 292.22 вниз, 5 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 1.0,
-   "last_price": 284.82,
+   "current_pct": 1.02,
+   "last_price": 284.77,
    "last_date": "2026-12-03",
    "days": 3,
    "last_time": "23:48"
@@ -2205,8 +2211,8 @@
     "на поддержке 7.53 (2 касания, до уровня 1.7%)"
    ],
    "status": "открыт",
-   "current_pct": 0.2,
-   "last_price": 7.671,
+   "current_pct": 0.1,
+   "last_price": 7.664,
    "last_date": "2026-12-03",
    "days": 3,
    "last_time": "23:48"
@@ -2368,38 +2374,87 @@
     "рост +5.6% за день — первый за 20 дней, объём ×6.0"
    ],
    "status": "открыт",
-   "current_pct": 8.03,
-   "last_price": 823.8,
+   "current_pct": 7.76,
+   "last_price": 821.8,
    "last_date": "2026-12-03",
    "days": 1,
    "last_time": "23:48"
+  },
+  {
+   "id": "2026-12-03-OZPH-sell-ta",
+   "strategy": "ta",
+   "ticker": "OZPH",
+   "name": "iОзонФарм",
+   "side": "sell",
+   "opened": "2026-12-03",
+   "opened_at": "2026-12-03 23:59",
+   "entry": 44.3,
+   "stop": 45.3423,
+   "target": 35.44,
+   "stop_pct": -2.4,
+   "target_pct": 20.0,
+   "rating": "⭐⭐",
+   "comment": "сопротивление + ниже EMA200",
+   "signals": [
+    "у сопротивления 44.89 (3 касания, до уровня 1.3%)",
+    "пробой EMA200 46.15 вниз, 2 закрытия ниже"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 44.3,
+   "last_date": "2026-12-03",
+   "days": 0
+  },
+  {
+   "id": "2026-12-03-RENI-buy-ta",
+   "strategy": "ta",
+   "ticker": "RENI",
+   "name": "Ренессанс",
+   "side": "buy",
+   "opened": "2026-12-03",
+   "opened_at": "2026-12-03 23:59",
+   "entry": 65.78,
+   "stop": 64.6569,
+   "target": 72.48,
+   "stop_pct": -1.7,
+   "target_pct": 10.2,
+   "rating": "⭐",
+   "comment": "поддержка",
+   "signals": [
+    "на поддержке 65.31 (2 касания, до уровня 0.7%)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 65.78,
+   "last_date": "2026-12-03",
+   "days": 0
   }
  ],
  "stats": {
-  "total": 84,
+  "total": 86,
   "open": 12,
-  "closed": 72,
-  "win_rate": 12.5,
-  "avg_result": -1.98,
-  "sum_result": -142.45,
+  "closed": 74,
+  "win_rate": 13.5,
+  "avg_result": -1.84,
+  "sum_result": -136.25,
   "targets": 9,
   "stops": 63,
-  "expired": 0,
-  "win_rate_buy": 6.4,
-  "win_rate_sell": 24.0,
+  "expired": 2,
+  "win_rate_buy": 6.2,
+  "win_rate_sell": 26.9,
   "by_strategy": {
    "ta": {
-    "total": 76,
+    "total": 78,
     "open": 10,
-    "closed": 66,
-    "win_rate": 13.6,
-    "avg_result": -1.49,
-    "sum_result": -98.01,
+    "closed": 68,
+    "win_rate": 14.7,
+    "avg_result": -1.35,
+    "sum_result": -91.81,
     "targets": 9,
     "stops": 57,
-    "expired": 0,
-    "win_rate_buy": 7.3,
-    "win_rate_sell": 24.0
+    "expired": 2,
+    "win_rate_buy": 7.1,
+    "win_rate_sell": 26.9
    },
    "momentum": {
     "total": 8,
@@ -2415,6 +2470,6 @@
    }
   }
  },
- "updated_utc": "2026-12-02 21:07",
+ "updated_utc": "2026-12-03 21:10",
  "updated_live": "2026-12-03 23:48"
 }
