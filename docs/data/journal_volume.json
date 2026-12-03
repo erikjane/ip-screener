@@ -1749,9 +1749,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 3,
-   "last_price": 665.4,
+   "last_price": 665.8,
    "last_date": "2026-12-03",
-   "current_pct": 2.28,
+   "current_pct": 2.22,
    "processed": "2026-12-02",
    "best_close": 666.6
   },
@@ -1773,9 +1773,9 @@
    "comment": "Объём ×8.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 2,
-   "last_price": 88.12,
+   "last_price": 88.11,
    "last_date": "2026-12-03",
-   "current_pct": -2.19,
+   "current_pct": -2.2,
    "processed": "2026-12-02",
    "best_close": 90.09
   },
@@ -1821,13 +1821,17 @@
    "buy_share": 42,
    "change_pct": -5.03,
    "comment": "Объём ×6.1 нормы, покупатели 42%",
-   "status": "открыт",
+   "status": "стоп",
    "days": 2,
    "last_price": 804,
    "last_date": "2026-12-03",
    "current_pct": -4.93,
    "processed": "2026-12-02",
-   "best_close": 722
+   "best_close": 722,
+   "closed": "2026-12-03",
+   "closed_at": "2026-12-03 08:50",
+   "close_price": 802.794,
+   "result_pct": -4.78
   },
   {
    "id": "2026-12-01-BANEP-buy-volume",
@@ -1871,9 +1875,9 @@
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
    "days": 1,
-   "last_price": 28.95,
+   "last_price": 29.25,
    "last_date": "2026-12-03",
-   "current_pct": 22.9,
+   "current_pct": 22.1,
    "processed": "2026-12-02",
    "best_close": 31.45
   },
@@ -1895,9 +1899,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 1,
-   "last_price": 0.2975,
+   "last_price": 0.297,
    "last_date": "2026-12-03",
-   "current_pct": 3.41,
+   "current_pct": 3.57,
    "processed": "2026-12-02",
    "best_close": 0.2945
   },
@@ -1919,19 +1923,41 @@
    "comment": "Объём ×22.3 нормы, покупатели 28%",
    "status": "открыт",
    "days": 0,
-   "last_price": 118.1,
+   "last_price": 118.65,
    "last_date": "2026-12-03",
-   "current_pct": 0.08
+   "current_pct": -0.38
+  },
+  {
+   "id": "2026-12-03-CNRU-buy-volume",
+   "strategy": "volume",
+   "ticker": "CNRU",
+   "name": "Циан",
+   "side": "buy",
+   "opened": "2026-12-03",
+   "opened_at": "2026-12-03 07:17",
+   "entry": 777,
+   "stop": 758.389,
+   "stop_pct": -2.4,
+   "target": null,
+   "ratio": 30.4,
+   "buy_share": 65,
+   "change_pct": 5.43,
+   "comment": "Объём ×30.4 нормы, покупатели 65%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 777,
+   "last_date": "2026-12-03",
+   "current_pct": 0.0
   }
  ],
  "stats": {
-  "total": 70,
+  "total": 71,
   "open": 7,
-  "closed": 63,
-  "win_rate": 34.9,
-  "avg_result": -0.0,
-  "sum_result": -0.3,
-  "стоп": 33,
+  "closed": 64,
+  "win_rate": 34.4,
+  "avg_result": -0.08,
+  "sum_result": -5.08,
+  "стоп": 34,
   "трейлинг": 27,
   "объём против": 3,
   "истёк": 0
@@ -1955,5 +1981,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-03 08:47"
+ "updated": "2026-12-03 08:57"
 }
