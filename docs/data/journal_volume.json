@@ -1749,9 +1749,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 4,
-   "last_price": 662.6,
+   "last_price": 663,
    "last_date": "2026-12-04",
-   "current_pct": 2.69,
+   "current_pct": 2.63,
    "processed": "2026-12-03",
    "best_close": 663.6
   },
@@ -1907,9 +1907,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 2,
-   "last_price": 0.291,
+   "last_price": 0.2905,
    "last_date": "2026-12-04",
-   "current_pct": 5.52,
+   "current_pct": 5.68,
    "processed": "2026-12-03",
    "best_close": 0.2895
   },
@@ -1955,9 +1955,9 @@
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 801.6,
+   "last_price": 804.6,
    "last_date": "2026-12-04",
-   "current_pct": 3.17
+   "current_pct": 3.55
   }
  ],
  "stats": {
@@ -1991,5 +1991,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-04 21:09"
+ "updated": "2026-12-04 21:19"
 }

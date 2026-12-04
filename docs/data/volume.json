@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "2026-12-04 21:09",
+ "updated": "2026-12-04 21:19",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -27,7 +27,7 @@
    "ticker": "DELI",
    "name": "iКаршеринг",
    "side": "sell",
-   "ratio": 7.0,
+   "ratio": 6.9,
    "buy_share": 52,
    "change_pct": -2.04,
    "range_pos": 39,
@@ -37,7 +37,7 @@
    "net30_mln": -37.5,
    "day_high": 30.1,
    "day_low": 28.05,
-   "time": "21:05",
+   "time": "21:15",
    "updated": "13:30",
    "first_time": "13:29",
    "first_price": 28.35,
@@ -69,7 +69,7 @@
    "ticker": "DELI",
    "name": "iКаршеринг",
    "side": null,
-   "ratio": 7.0,
+   "ratio": 6.9,
    "buy_share": 52,
    "change_pct": -2.04,
    "range_pos": 39,
@@ -79,8 +79,8 @@
    "net30_mln": -37.5,
    "day_high": 30.1,
    "day_low": 28.05,
-   "time": "21:05",
-   "updated": "21:09"
+   "time": "21:15",
+   "updated": "21:19"
   }
  ]
 }
