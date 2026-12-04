@@ -909,7 +909,7 @@
    "last_price": 457.1,
    "last_date": "2026-12-03",
    "days": 18,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-11-13-ENPG-buy-momentum",
@@ -1623,7 +1623,7 @@
    "last_price": 32.9,
    "last_date": "2026-12-03",
    "days": 10,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-11-21-TRNFP-buy-ta",
@@ -1707,7 +1707,7 @@
    "last_price": 2.341,
    "last_date": "2026-12-03",
    "days": 8,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-11-23-ASTR-buy-ta",
@@ -1880,7 +1880,7 @@
    "last_price": 288.8,
    "last_date": "2026-12-03",
    "days": 7,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-11-24-BSPB-buy-ta",
@@ -2107,7 +2107,7 @@
    "last_price": 284.77,
    "last_date": "2026-12-03",
    "days": 3,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-11-30-FLOT-sell-ta",
@@ -2133,7 +2133,7 @@
    "last_price": 79.03,
    "last_date": "2026-12-03",
    "days": 3,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-11-30-RASP-buy-ta",
@@ -2215,7 +2215,7 @@
    "last_price": 7.664,
    "last_date": "2026-12-03",
    "days": 3,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-01-SNGSP-buy-ta",
@@ -2242,7 +2242,7 @@
    "last_price": 41.42,
    "last_date": "2026-12-03",
    "days": 2,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-01-SVCB-sell-ta",
@@ -2268,7 +2268,7 @@
    "last_price": 10.715,
    "last_date": "2026-12-03",
    "days": 2,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-01-SOFL-buy-ta",
@@ -2378,7 +2378,7 @@
    "last_price": 821.8,
    "last_date": "2026-12-03",
    "days": 1,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-03-OZPH-sell-ta",
@@ -2403,7 +2403,8 @@
    "current_pct": 0.0,
    "last_price": 44.3,
    "last_date": "2026-12-03",
-   "days": 0
+   "days": 0,
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-03-RENI-buy-ta",
@@ -2427,7 +2428,8 @@
    "current_pct": 0.0,
    "last_price": 65.78,
    "last_date": "2026-12-03",
-   "days": 0
+   "days": 0,
+   "last_time": "06:58"
   }
  ],
  "stats": {
@@ -2471,5 +2473,5 @@
   }
  },
  "updated_utc": "2026-12-03 21:10",
- "updated_live": "2026-12-03 23:48"
+ "updated_live": "2026-12-04 06:58"
 }
