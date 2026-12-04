@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "2026-12-04 21:39",
+ "updated": "2026-12-04 21:49",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -37,7 +37,7 @@
    "net30_mln": -37.6,
    "day_high": 30.1,
    "day_low": 28.05,
-   "time": "21:35",
+   "time": "21:45",
    "updated": "13:30",
    "first_time": "13:29",
    "first_price": 28.35,
@@ -79,8 +79,8 @@
    "net30_mln": -37.6,
    "day_high": 30.1,
    "day_low": 28.05,
-   "time": "21:35",
-   "updated": "21:40"
+   "time": "21:45",
+   "updated": "21:50"
   }
  ]
 }
