@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "2026-12-04 11:29",
+ "updated": "2026-12-04 11:39",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -28,18 +28,18 @@
    "ticker": "CNRU",
    "name": "Циан",
    "side": null,
-   "ratio": 7.8,
-   "buy_share": 32,
-   "change_pct": -0.17,
-   "range_pos": 59,
-   "price": 820.4,
-   "value_mln": 965.9,
-   "net_today_mln": -340.6,
-   "net30_mln": -311.6,
+   "ratio": 7.9,
+   "buy_share": 33,
+   "change_pct": 0,
+   "range_pos": 65,
+   "price": 821.8,
+   "value_mln": 982.5,
+   "net_today_mln": -339.7,
+   "net30_mln": -310.7,
    "day_high": 830,
    "day_low": 806.6,
-   "time": "11:30",
-   "updated": "11:30"
+   "time": "11:40",
+   "updated": "11:40"
   }
  ]
 }
