@@ -1879,8 +1879,8 @@
     "пробой поддержки 298.70 2026-11-24 на объёме ×1.7"
    ],
    "status": "открыт",
-   "current_pct": 1.33,
-   "last_price": 288.85,
+   "current_pct": 1.28,
+   "last_price": 289.0,
    "last_date": "2026-12-04",
    "days": 8,
    "last_time": "23:49"
@@ -2270,8 +2270,8 @@
     "пробой EMA200 10.87 вниз, 3 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 0.05,
-   "last_price": 10.565,
+   "current_pct": -0.28,
+   "last_price": 10.6,
    "last_date": "2026-12-04",
    "days": 3,
    "last_time": "23:49"
@@ -2380,8 +2380,8 @@
     "рост +5.6% за день — первый за 20 дней, объём ×6.0"
    ],
    "status": "открыт",
-   "current_pct": 6.27,
-   "last_price": 810.4,
+   "current_pct": 6.37,
+   "last_price": 811.2,
    "last_date": "2026-12-04",
    "days": 2,
    "last_time": "23:49"
@@ -2436,11 +2436,84 @@
    "last_date": "2026-12-04",
    "days": 1,
    "last_time": "23:49"
+  },
+  {
+   "id": "2026-12-04-OZON-sell-ta",
+   "strategy": "ta",
+   "ticker": "OZON",
+   "name": "Озон",
+   "side": "sell",
+   "opened": "2026-12-04",
+   "opened_at": "2026-12-04 23:59",
+   "entry": 3311.5,
+   "stop": 3356.23,
+   "target": 2649.2,
+   "stop_pct": -1.4,
+   "target_pct": 20.0,
+   "rating": "⭐⭐",
+   "comment": "сопротивление + медвежье поглощение + ниже EMA200",
+   "signals": [
+    "у сопротивления 3323.00 (2 касания, до уровня 0.3%), свеча разворота: медвежье поглощение",
+    "пробой EMA200 3449.75 вниз, 4 закрытия ниже"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 3311.5,
+   "last_date": "2026-12-04",
+   "days": 0
+  },
+  {
+   "id": "2026-12-04-FIXR-buy-ta",
+   "strategy": "ta",
+   "ticker": "FIXR",
+   "name": "Фикс Прайс",
+   "side": "buy",
+   "opened": "2026-12-04",
+   "opened_at": "2026-12-04 23:59",
+   "entry": 0.5817,
+   "stop": 0.5758,
+   "target": 0.6825,
+   "stop_pct": -1.0,
+   "target_pct": 17.3,
+   "rating": "⭐",
+   "comment": "поддержка",
+   "signals": [
+    "на поддержке 0.58 (2 касания, до уровня 0.0%)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 0.5817,
+   "last_date": "2026-12-04",
+   "days": 0
+  },
+  {
+   "id": "2026-12-04-IRAO-buy-ta",
+   "strategy": "ta",
+   "ticker": "IRAO",
+   "name": "ИнтерРАОао",
+   "side": "buy",
+   "opened": "2026-12-04",
+   "opened_at": "2026-12-04 23:59",
+   "entry": 2.3125,
+   "stop": 2.2778,
+   "target": 2.6888,
+   "stop_pct": -1.5,
+   "target_pct": 16.3,
+   "rating": "⭐",
+   "comment": "поддержка",
+   "signals": [
+    "на поддержке 2.30 (3 касания, до уровня 0.5%)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 2.3125,
+   "last_date": "2026-12-04",
+   "days": 0
   }
  ],
  "stats": {
-  "total": 86,
-  "open": 10,
+  "total": 89,
+  "open": 13,
   "closed": 76,
   "win_rate": 14.5,
   "avg_result": -1.66,
@@ -2452,8 +2525,8 @@
   "win_rate_sell": 28.6,
   "by_strategy": {
    "ta": {
-    "total": 78,
-    "open": 8,
+    "total": 81,
+    "open": 11,
     "closed": 70,
     "win_rate": 15.7,
     "avg_result": -1.16,
@@ -2478,6 +2551,6 @@
    }
   }
  },
- "updated_utc": "2026-12-03 21:10",
+ "updated_utc": "2026-12-04 21:11",
  "updated_live": "2026-12-04 23:49"
 }
