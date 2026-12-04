@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "2026-12-04 07:48",
+ "updated": "2026-12-04 07:58",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -28,35 +28,35 @@
    "ticker": "CNRU",
    "name": "Циан",
    "side": null,
-   "ratio": 17.4,
-   "buy_share": 49,
-   "change_pct": 0.56,
-   "range_pos": 85,
-   "price": 826.4,
-   "value_mln": 318.6,
-   "net_today_mln": -6.7,
-   "net30_mln": 22.3,
+   "ratio": 20.6,
+   "buy_share": 52,
+   "change_pct": 0.22,
+   "range_pos": 73,
+   "price": 823.6,
+   "value_mln": 344.6,
+   "net_today_mln": 13.3,
+   "net30_mln": 42.3,
    "day_high": 830,
    "day_low": 806.6,
-   "time": "07:45",
-   "updated": "07:48"
+   "time": "07:55",
+   "updated": "07:58"
   },
   {
    "ticker": "FLOT",
    "name": "Совкомфлот",
    "side": null,
-   "ratio": 4.9,
+   "ratio": 5.5,
    "buy_share": 46,
    "change_pct": 1.62,
    "range_pos": 72,
    "price": 80.31,
-   "value_mln": 84.4,
-   "net_today_mln": -6.5,
-   "net30_mln": -43.2,
+   "value_mln": 89.4,
+   "net_today_mln": -7.6,
+   "net30_mln": -44.3,
    "day_high": 80.84,
    "day_low": 78.92,
-   "time": "07:45",
-   "updated": "07:48"
+   "time": "07:55",
+   "updated": "07:58"
   }
  ]
 }
