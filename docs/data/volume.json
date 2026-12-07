@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "2026-12-07 07:52",
+ "updated": "2026-12-07 08:02",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -49,35 +49,18 @@
    "ticker": "CNRU",
    "name": "Циан",
    "side": null,
-   "ratio": 3.3,
-   "buy_share": 15,
-   "change_pct": -0.99,
-   "range_pos": 17,
-   "price": 803.2,
-   "value_mln": 170.0,
-   "net_today_mln": -37.7,
-   "net30_mln": 223.7,
+   "ratio": 3.1,
+   "buy_share": 17,
+   "change_pct": -1.04,
+   "range_pos": 14,
+   "price": 802.8,
+   "value_mln": 171.5,
+   "net_today_mln": -36.7,
+   "net30_mln": 224.7,
    "day_high": 814,
    "day_low": 801,
-   "time": "07:50",
-   "updated": "07:52"
-  },
-  {
-   "ticker": "VSEH",
-   "name": "ВсеИнструменты.ру",
-   "side": "sell",
-   "ratio": 3.3,
-   "buy_share": 42,
-   "change_pct": -9.76,
-   "range_pos": 19,
-   "price": 79.97,
-   "value_mln": 318.0,
-   "net_today_mln": -5.4,
-   "net30_mln": -34.3,
-   "day_high": 82.18,
-   "day_low": 79.46,
-   "time": "07:50",
-   "updated": "07:52"
+   "time": "08:00",
+   "updated": "08:02"
   }
  ]
 }
