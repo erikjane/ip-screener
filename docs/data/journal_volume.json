@@ -1749,9 +1749,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 5,
-   "last_price": 664,
+   "last_price": 663.9,
    "last_date": "2026-12-07",
-   "current_pct": 2.48,
+   "current_pct": 2.5,
    "processed": "2026-12-04",
    "best_close": 662,
    "trailing": true
@@ -1884,9 +1884,9 @@
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
    "days": 3,
-   "last_price": 27.9,
+   "last_price": 27.8,
    "last_date": "2026-12-07",
-   "current_pct": 25.7,
+   "current_pct": 25.97,
    "processed": "2026-12-04",
    "best_close": 28.85
   },
@@ -1908,9 +1908,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 3,
-   "last_price": 0.2995,
+   "last_price": 0.299,
    "last_date": "2026-12-07",
-   "current_pct": 2.76,
+   "current_pct": 2.92,
    "processed": "2026-12-04",
    "best_close": 0.2895
   },
@@ -1932,9 +1932,9 @@
    "comment": "Объём ×22.3 нормы, покупатели 28%",
    "status": "открыт",
    "days": 2,
-   "last_price": 121,
+   "last_price": 120.95,
    "last_date": "2026-12-07",
-   "current_pct": -2.37,
+   "current_pct": -2.33,
    "processed": "2026-12-04",
    "best_close": 118.2
   },
@@ -1980,14 +1980,36 @@
    "comment": "Объём ×6.3 нормы, покупатели 29%",
    "status": "открыт",
    "days": 0,
-   "last_price": 77.9,
+   "last_price": 77.99,
    "last_date": "2026-12-07",
-   "current_pct": 2.54
+   "current_pct": 2.43
+  },
+  {
+   "id": "2026-12-07-IVAT-buy-volume",
+   "strategy": "volume",
+   "ticker": "IVAT",
+   "name": "IVA Technologies",
+   "side": "buy",
+   "opened": "2026-12-07",
+   "opened_at": "2026-12-07 11:32",
+   "entry": 59.5,
+   "stop": 54.74,
+   "stop_pct": -8.0,
+   "target": null,
+   "ratio": 3.7,
+   "buy_share": 71,
+   "change_pct": 8.38,
+   "comment": "Объём ×3.7 нормы, покупатели 71%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 59.5,
+   "last_date": "2026-12-07",
+   "current_pct": 0.0
   }
  ],
  "stats": {
-  "total": 72,
-  "open": 6,
+  "total": 73,
+  "open": 7,
   "closed": 66,
   "win_rate": 33.3,
   "avg_result": -0.19,
@@ -2016,5 +2038,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-07 11:22"
+ "updated": "2026-12-07 11:32"
 }
