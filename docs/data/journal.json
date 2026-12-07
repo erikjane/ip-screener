@@ -1885,11 +1885,11 @@
     "пробой поддержки 298.70 2026-11-24 на объёме ×1.7"
    ],
    "status": "открыт",
-   "current_pct": 3.21,
-   "last_price": 283.35,
+   "current_pct": 3.18,
+   "last_price": 283.45,
    "last_date": "2026-12-07",
    "days": 11,
-   "last_time": "21:33"
+   "last_time": "21:43"
   },
   {
    "id": "2026-11-24-BSPB-buy-ta",
@@ -2112,11 +2112,11 @@
     "пробой EMA200 292.22 вниз, 5 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 3.5,
-   "last_price": 277.65,
+   "current_pct": 3.32,
+   "last_price": 278.15,
    "last_date": "2026-12-07",
    "days": 7,
-   "last_time": "21:33"
+   "last_time": "21:43"
   },
   {
    "id": "2026-11-30-FLOT-sell-ta",
@@ -2253,11 +2253,11 @@
     "пробой сопротивления 41.71 2026-11-25 на объёме ×2.1, был ретест уровня"
    ],
    "status": "открыт",
-   "current_pct": 0.18,
-   "last_price": 41.815,
+   "current_pct": 0.19,
+   "last_price": 41.82,
    "last_date": "2026-12-07",
    "days": 6,
-   "last_time": "21:33"
+   "last_time": "21:43"
   },
   {
    "id": "2026-12-01-SVCB-sell-ta",
@@ -2279,11 +2279,11 @@
     "пробой EMA200 10.87 вниз, 3 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 0.09,
-   "last_price": 10.56,
+   "current_pct": 0.14,
+   "last_price": 10.555,
    "last_date": "2026-12-07",
    "days": 6,
-   "last_time": "21:33"
+   "last_time": "21:43"
   },
   {
    "id": "2026-12-01-SOFL-buy-ta",
@@ -2389,11 +2389,11 @@
     "рост +5.6% за день — первый за 20 дней, объём ×6.0"
    ],
    "status": "открыт",
-   "current_pct": 8.58,
-   "last_price": 828.0,
+   "current_pct": 7.95,
+   "last_price": 823.2,
    "last_date": "2026-12-07",
    "days": 5,
-   "last_time": "21:33"
+   "last_time": "21:43"
   },
   {
    "id": "2026-12-03-OZPH-sell-ta",
@@ -2415,11 +2415,11 @@
     "пробой EMA200 46.15 вниз, 2 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 2.33,
-   "last_price": 43.27,
+   "current_pct": 2.37,
+   "last_price": 43.25,
    "last_date": "2026-12-07",
    "days": 4,
-   "last_time": "21:33"
+   "last_time": "21:43"
   },
   {
    "id": "2026-12-03-RENI-buy-ta",
@@ -2576,5 +2576,5 @@
   }
  },
  "updated_utc": "2026-12-04 21:11",
- "updated_live": "2026-12-07 21:33"
+ "updated_live": "2026-12-07 21:43"
 }
