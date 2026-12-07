@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "updated": "2026-12-04 23:49",
+ "date": "2026-12-07",
+ "updated": "2026-12-07 07:02",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -22,65 +22,6 @@
   "cooldown": 7
  },
  "norm_days": 25,
- "signals": [
-  {
-   "ticker": "DELI",
-   "name": "iКаршеринг",
-   "side": "sell",
-   "ratio": 6.6,
-   "buy_share": 52,
-   "change_pct": -2.21,
-   "range_pos": 37,
-   "price": 28.8,
-   "value_mln": 63.3,
-   "net_today_mln": 2.5,
-   "net30_mln": -37.4,
-   "day_high": 30.1,
-   "day_low": 28.05,
-   "time": "23:45",
-   "updated": "13:30",
-   "first_time": "13:29",
-   "first_price": 28.35,
-   "first_ratio": 8.2
-  },
-  {
-   "ticker": "CNRU",
-   "name": "Циан",
-   "side": "sell",
-   "ratio": 3.0,
-   "buy_share": 43,
-   "change_pct": -1.19,
-   "range_pos": 54,
-   "price": 812,
-   "value_mln": 1883.5,
-   "net_today_mln": -254.1,
-   "net30_mln": -225.1,
-   "day_high": 830,
-   "day_low": 791,
-   "time": "18:55",
-   "updated": "13:40",
-   "first_time": "13:39",
-   "first_price": 805.4,
-   "first_ratio": 4.2
-  }
- ],
- "anomalies": [
-  {
-   "ticker": "DELI",
-   "name": "iКаршеринг",
-   "side": null,
-   "ratio": 6.6,
-   "buy_share": 52,
-   "change_pct": -2.21,
-   "range_pos": 37,
-   "price": 28.8,
-   "value_mln": 63.3,
-   "net_today_mln": 2.5,
-   "net30_mln": -37.4,
-   "day_high": 30.1,
-   "day_low": 28.05,
-   "time": "23:45",
-   "updated": "23:49"
-  }
- ]
+ "signals": [],
+ "anomalies": []
 }
