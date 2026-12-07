@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "2026-12-07 09:32",
+ "updated": "2026-12-07 09:42",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -49,18 +49,18 @@
    "ticker": "PHOR",
    "name": "ФосАгро",
    "side": null,
-   "ratio": 3.3,
-   "buy_share": 47,
-   "change_pct": 1.13,
-   "range_pos": 44,
-   "price": 5182,
-   "value_mln": 357.8,
-   "net_today_mln": -8.3,
-   "net30_mln": -308.0,
+   "ratio": 3.5,
+   "buy_share": 49,
+   "change_pct": 1.11,
+   "range_pos": 43,
+   "price": 5181,
+   "value_mln": 368.1,
+   "net_today_mln": -1.7,
+   "net30_mln": -301.4,
    "day_high": 5259,
    "day_low": 5122,
-   "time": "09:30",
-   "updated": "09:32"
+   "time": "09:40",
+   "updated": "09:42"
   }
  ]
 }
