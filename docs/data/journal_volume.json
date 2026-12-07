@@ -1748,11 +1748,11 @@
    "change_pct": -2.11,
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
-   "days": 5,
-   "last_price": 663.9,
+   "days": 6,
+   "last_price": 664.9,
    "last_date": "2026-12-07",
-   "current_pct": 2.5,
-   "processed": "2026-12-04",
+   "current_pct": 2.35,
+   "processed": "2026-12-07",
    "best_close": 662,
    "trailing": true
   },
@@ -1883,12 +1883,12 @@
    "change_pct": -6.59,
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
-   "days": 3,
-   "last_price": 24.3,
+   "days": 4,
+   "last_price": 24.2,
    "last_date": "2026-12-07",
-   "current_pct": 35.29,
-   "processed": "2026-12-04",
-   "best_close": 28.85
+   "current_pct": 35.55,
+   "processed": "2026-12-07",
+   "best_close": 24.2
   },
   {
    "id": "2026-12-01-UNAC-sell-volume",
@@ -1907,11 +1907,11 @@
    "change_pct": -8.2,
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
-   "days": 3,
-   "last_price": 0.2905,
+   "days": 4,
+   "last_price": 0.2895,
    "last_date": "2026-12-07",
-   "current_pct": 5.68,
-   "processed": "2026-12-04",
+   "current_pct": 6.01,
+   "processed": "2026-12-07",
    "best_close": 0.2895
   },
   {
@@ -1931,11 +1931,11 @@
    "change_pct": -3.04,
    "comment": "Объём ×22.3 нормы, покупатели 28%",
    "status": "открыт",
-   "days": 2,
+   "days": 3,
    "last_price": 118.35,
    "last_date": "2026-12-07",
    "current_pct": -0.13,
-   "processed": "2026-12-04",
+   "processed": "2026-12-07",
    "best_close": 118.2
   },
   {
@@ -1955,12 +1955,12 @@
    "change_pct": 5.43,
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
-   "days": 1,
-   "last_price": 830.2,
+   "days": 2,
+   "last_price": 826.8,
    "last_date": "2026-12-07",
-   "current_pct": 6.85,
-   "processed": "2026-12-04",
-   "best_close": 811.2
+   "current_pct": 6.41,
+   "processed": "2026-12-07",
+   "best_close": 826.8
   },
   {
    "id": "2026-12-07-VSEH-sell-volume",
@@ -2038,5 +2038,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-07 23:43"
+ "updated": "2026-12-08 00:15"
 }

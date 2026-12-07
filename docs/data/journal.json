@@ -1885,8 +1885,8 @@
     "пробой поддержки 298.70 2026-11-24 на объёме ×1.7"
    ],
    "status": "открыт",
-   "current_pct": 3.55,
-   "last_price": 282.35,
+   "current_pct": 3.71,
+   "last_price": 281.9,
    "last_date": "2026-12-07",
    "days": 11,
    "last_time": "23:43"
@@ -2112,8 +2112,8 @@
     "пробой EMA200 292.22 вниз, 5 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 3.38,
-   "last_price": 277.99,
+   "current_pct": 3.37,
+   "last_price": 278.0,
    "last_date": "2026-12-07",
    "days": 7,
    "last_time": "23:43"
@@ -2253,8 +2253,8 @@
     "пробой сопротивления 41.71 2026-11-25 на объёме ×2.1, был ретест уровня"
    ],
    "status": "открыт",
-   "current_pct": 0.42,
-   "last_price": 41.915,
+   "current_pct": 0.44,
+   "last_price": 41.925,
    "last_date": "2026-12-07",
    "days": 6,
    "last_time": "23:43"
@@ -2279,8 +2279,8 @@
     "пробой EMA200 10.87 вниз, 3 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 0.33,
-   "last_price": 10.535,
+   "current_pct": 0.24,
+   "last_price": 10.545,
    "last_date": "2026-12-07",
    "days": 6,
    "last_time": "23:43"
@@ -2389,8 +2389,8 @@
     "рост +5.6% за день — первый за 20 дней, объём ×6.0"
    ],
    "status": "открыт",
-   "current_pct": 8.86,
-   "last_price": 830.2,
+   "current_pct": 8.42,
+   "last_price": 826.8,
    "last_date": "2026-12-07",
    "days": 5,
    "last_time": "23:43"
@@ -2415,8 +2415,8 @@
     "пробой EMA200 46.15 вниз, 2 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 3.09,
-   "last_price": 42.93,
+   "current_pct": 2.93,
+   "last_price": 43.0,
    "last_date": "2026-12-07",
    "days": 4,
    "last_time": "23:43"
@@ -2533,11 +2533,85 @@
    "closed": "2026-12-07",
    "close_price": 2.2778,
    "result_pct": -1.5
+  },
+  {
+   "id": "2026-12-07-GAZP-buy-ta",
+   "strategy": "ta",
+   "ticker": "GAZP",
+   "name": "ГАЗПРОМ ао",
+   "side": "buy",
+   "opened": "2026-12-07",
+   "opened_at": "2026-12-07 23:59",
+   "entry": 95.47,
+   "stop": 93.8619,
+   "target": 103.295,
+   "stop_pct": -1.7,
+   "target_pct": 8.2,
+   "rating": "⭐⭐",
+   "comment": "поддержка + молот + разворот RSI",
+   "signals": [
+    "на поддержке 94.81 (2 касания, до уровня 0.7%), свеча разворота: молот",
+    "RSI вышел из перепроданности (29 → 31, 2026-12-05)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 95.47,
+   "last_date": "2026-12-07",
+   "days": 0
+  },
+  {
+   "id": "2026-12-07-X5-buy-ta",
+   "strategy": "ta",
+   "ticker": "X5",
+   "name": "КЦ ИКС 5",
+   "side": "buy",
+   "opened": "2026-12-07",
+   "opened_at": "2026-12-07 23:59",
+   "entry": 2242.5,
+   "stop": 2210.9175,
+   "target": 2392.5,
+   "stop_pct": -1.4,
+   "target_pct": 6.7,
+   "rating": "⭐⭐",
+   "comment": "поддержка + EMA200 ↑",
+   "signals": [
+    "на поддержке 2233.25 (2 касания, до уровня 0.4%)",
+    "откат к EMA200 2210.53 (+1.4%), наклон вверх — откат в восходящем тренде"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 2242.5,
+   "last_date": "2026-12-07",
+   "days": 0
+  },
+  {
+   "id": "2026-12-07-BELU-sell-ta",
+   "strategy": "ta",
+   "ticker": "BELU",
+   "name": "НоваБев ао",
+   "side": "sell",
+   "opened": "2026-12-07",
+   "opened_at": "2026-12-07 23:59",
+   "entry": 256.8,
+   "stop": 263.61,
+   "target": 205.44,
+   "stop_pct": -2.7,
+   "target_pct": 20.0,
+   "rating": "⭐",
+   "comment": "сопротивление",
+   "signals": [
+    "у сопротивления 261.00 (2 касания, до уровня 1.6%)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 256.8,
+   "last_date": "2026-12-07",
+   "days": 0
   }
  ],
  "stats": {
-  "total": 89,
-  "open": 6,
+  "total": 92,
+  "open": 9,
   "closed": 83,
   "win_rate": 14.5,
   "avg_result": -1.61,
@@ -2549,8 +2623,8 @@
   "win_rate_sell": 27.6,
   "by_strategy": {
    "ta": {
-    "total": 81,
-    "open": 5,
+    "total": 84,
+    "open": 8,
     "closed": 76,
     "win_rate": 14.5,
     "avg_result": -1.2,
@@ -2575,6 +2649,6 @@
    }
   }
  },
- "updated_utc": "2026-12-04 21:11",
+ "updated_utc": "2026-12-07 21:14",
  "updated_live": "2026-12-07 23:43"
 }
