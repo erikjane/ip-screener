@@ -1749,9 +1749,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 6,
-   "last_price": 659.2,
+   "last_price": 659.3,
    "last_date": "2026-12-08",
-   "current_pct": 3.19,
+   "current_pct": 3.17,
    "processed": "2026-12-07",
    "best_close": 662,
    "trailing": true
@@ -1884,9 +1884,9 @@
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
    "days": 4,
-   "last_price": 20.45,
+   "last_price": 20.5,
    "last_date": "2026-12-08",
-   "current_pct": 45.54,
+   "current_pct": 45.41,
    "processed": "2026-12-07",
    "best_close": 24.2
   },
@@ -1908,9 +1908,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 4,
-   "last_price": 0.2735,
+   "last_price": 0.272,
    "last_date": "2026-12-08",
-   "current_pct": 11.2,
+   "current_pct": 11.69,
    "processed": "2026-12-07",
    "best_close": 0.2895
   },
@@ -1932,9 +1932,9 @@
    "comment": "Объём ×22.3 нормы, покупатели 28%",
    "status": "открыт",
    "days": 3,
-   "last_price": 115.15,
+   "last_price": 114,
    "last_date": "2026-12-08",
-   "current_pct": 2.58,
+   "current_pct": 3.55,
    "processed": "2026-12-07",
    "best_close": 118.2
   },
@@ -1956,9 +1956,9 @@
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
    "days": 2,
-   "last_price": 824.6,
+   "last_price": 825,
    "last_date": "2026-12-08",
-   "current_pct": 6.13,
+   "current_pct": 6.18,
    "processed": "2026-12-07",
    "best_close": 826.8
   },
@@ -1980,9 +1980,9 @@
    "comment": "Объём ×6.3 нормы, покупатели 29%",
    "status": "открыт",
    "days": 0,
-   "last_price": 76.99,
+   "last_price": 76.93,
    "last_date": "2026-12-08",
-   "current_pct": 3.68
+   "current_pct": 3.75
   },
   {
    "id": "2026-12-07-IVAT-buy-volume",
@@ -2028,9 +2028,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 0,
-   "last_price": 240.6,
+   "last_price": 241.2,
    "last_date": "2026-12-08",
-   "current_pct": 4.14
+   "current_pct": 3.9
   },
   {
    "id": "2026-12-08-LKOH-buy-volume",
@@ -2050,9 +2050,9 @@
    "comment": "Объём ×3.3 нормы, покупатели 61%",
    "status": "открыт",
    "days": 0,
-   "last_price": 5805,
+   "last_price": 5804,
    "last_date": "2026-12-08",
-   "current_pct": -0.33
+   "current_pct": -0.34
   },
   {
    "id": "2026-12-08-PLZL-sell-volume",
@@ -2072,9 +2072,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 0,
-   "last_price": 901.4,
+   "last_price": 898.6,
    "last_date": "2026-12-08",
-   "current_pct": -0.49
+   "current_pct": -0.18
   }
  ],
  "stats": {
@@ -2108,5 +2108,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-08 19:34"
+ "updated": "2026-12-08 19:44"
 }
