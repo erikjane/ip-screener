@@ -1740,7 +1740,7 @@
    "opened": "2026-11-27",
    "opened_at": "2026-11-27 17:05",
    "entry": 680.9,
-   "stop": 671.268,
+   "stop": 668.1246,
    "stop_pct": -3.6,
    "target": null,
    "ratio": 3.1,
@@ -1748,12 +1748,12 @@
    "change_pct": -2.11,
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
-   "days": 6,
-   "last_price": 659,
+   "days": 7,
+   "last_price": 658.9,
    "last_date": "2026-12-08",
-   "current_pct": 3.22,
-   "processed": "2026-12-07",
-   "best_close": 662,
+   "current_pct": 3.23,
+   "processed": "2026-12-08",
+   "best_close": 658.9,
    "trailing": true
   },
   {
@@ -1875,7 +1875,7 @@
    "opened": "2026-12-01",
    "opened_at": "2026-12-01 18:21",
    "entry": 37.55,
-   "stop": 40.55175,
+   "stop": 22.5108,
    "stop_pct": -8.0,
    "target": null,
    "ratio": 4.5,
@@ -1883,12 +1883,13 @@
    "change_pct": -6.59,
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
-   "days": 4,
+   "days": 5,
    "last_price": 22.2,
    "last_date": "2026-12-08",
    "current_pct": 40.88,
-   "processed": "2026-12-07",
-   "best_close": 24.2
+   "processed": "2026-12-08",
+   "best_close": 22.2,
+   "trailing": true
   },
   {
    "id": "2026-12-01-UNAC-sell-volume",
@@ -1899,7 +1900,7 @@
    "opened": "2026-12-01",
    "opened_at": "2026-12-01 19:20",
    "entry": 0.308,
-   "stop": 0.33264,
+   "stop": 0.275301,
    "stop_pct": -8.0,
    "target": null,
    "ratio": 3.1,
@@ -1907,12 +1908,13 @@
    "change_pct": -8.2,
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
-   "days": 4,
-   "last_price": 0.271,
+   "days": 5,
+   "last_price": 0.2715,
    "last_date": "2026-12-08",
-   "current_pct": 12.01,
-   "processed": "2026-12-07",
-   "best_close": 0.2895
+   "current_pct": 11.85,
+   "processed": "2026-12-08",
+   "best_close": 0.2715,
+   "trailing": true
   },
   {
    "id": "2026-12-02-RASP-sell-volume",
@@ -1931,12 +1933,12 @@
    "change_pct": -3.04,
    "comment": "Объём ×22.3 нормы, покупатели 28%",
    "status": "открыт",
-   "days": 3,
-   "last_price": 113,
+   "days": 4,
+   "last_price": 113.05,
    "last_date": "2026-12-08",
-   "current_pct": 4.4,
-   "processed": "2026-12-07",
-   "best_close": 118.2
+   "current_pct": 4.36,
+   "processed": "2026-12-08",
+   "best_close": 113.05
   },
   {
    "id": "2026-12-03-CNRU-buy-volume",
@@ -1955,11 +1957,11 @@
    "change_pct": 5.43,
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
-   "days": 2,
-   "last_price": 825.2,
+   "days": 3,
+   "last_price": 825.8,
    "last_date": "2026-12-08",
-   "current_pct": 6.2,
-   "processed": "2026-12-07",
+   "current_pct": 6.28,
+   "processed": "2026-12-08",
    "best_close": 826.8
   },
   {
@@ -1979,10 +1981,12 @@
    "change_pct": -9.81,
    "comment": "Объём ×6.3 нормы, покупатели 29%",
    "status": "открыт",
-   "days": 0,
-   "last_price": 76.62,
+   "days": 1,
+   "last_price": 76.74,
    "last_date": "2026-12-08",
-   "current_pct": 4.14
+   "current_pct": 3.99,
+   "processed": "2026-12-08",
+   "best_close": 76.74
   },
   {
    "id": "2026-12-07-IVAT-buy-volume",
@@ -2108,5 +2112,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-08 23:44"
+ "updated": "2026-12-09 00:16"
 }
