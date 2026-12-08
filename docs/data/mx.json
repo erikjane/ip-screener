@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 07:03",
+ "updated": "2026-12-08 07:13",
  "params": {
   "window": 3,
   "threshold": 10000,
@@ -15,27 +15,27 @@
   "start": "2026-12-03",
   "entry": 2297.15,
   "live": true,
-  "current": -2.15
+  "current": -2.36
  },
  "live": null,
- "total": 149.16,
- "live_return": -5.8,
+ "total": 148.61,
+ "live_return": -6.0,
  "maxdd": -16.1,
  "by_year": {
   "2023": 10.8,
   "2024": 53.8,
   "2025": 49.0,
-  "2026": -1.9
+  "2026": -2.1
  },
- "index_change": 4.2,
- "index": 2247.84,
+ "index_change": 4.0,
+ "index": 2242.94,
  "flips": [
   {
    "side": "long",
    "start": "2026-12-03",
    "entry": 2297.15,
    "live": true,
-   "current": -2.15
+   "current": -2.36
   },
   {
    "side": "short",
@@ -526,6 +526,20 @@
  ],
  "rows": [
   {
+   "date": "2026-12-08",
+   "intraday": true,
+   "net": 16211,
+   "d1": 218,
+   "d3": 2287,
+   "long": 107066,
+   "short": 90855,
+   "long_num": 4631,
+   "short_num": 2963,
+   "index": 2242.94,
+   "pos": 1,
+   "signal": null
+  },
+  {
    "date": "2026-12-07",
    "intraday": false,
    "net": 15993,
@@ -928,20 +942,6 @@
    "long_num": 4222,
    "short_num": 4120,
    "index": 2522.93,
-   "pos": -1,
-   "signal": "short"
-  },
-  {
-   "date": "2026-10-27",
-   "intraday": false,
-   "net": -63,
-   "d1": 3858,
-   "d3": 19884,
-   "long": 105248,
-   "short": 105311,
-   "long_num": 4168,
-   "short_num": 4013,
-   "index": 2524.06,
    "pos": -1,
    "signal": "short"
   }
@@ -6044,7 +6044,7 @@
   ],
   [
    "2026-12-08",
-   149.16,
+   148.61,
    1
   ]
  ],
@@ -6171,16 +6171,16 @@
     "result": 3.16
    }
   ],
-  "last_price": 221275,
-  "last_time": "07:03",
+  "last_price": 220825,
+  "last_time": "07:13",
   "contract_now": "MXZ6",
-  "current": -2.62,
-  "d3_now": -330,
-  "snap_time": "23:50",
+  "current": -2.82,
+  "d3_now": 2287,
+  "snap_time": "07:10",
   "closed_return": -1.14,
-  "total_return": -3.73,
-  "updated": "2026-12-08 07:03",
+  "total_return": -3.93,
+  "updated": "2026-12-08 07:13",
   "blocked": null,
-  "d1_now": 1166
+  "d1_now": 218
  }
 }

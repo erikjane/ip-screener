@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated": "2026-12-08 07:03",
+ "updated": "2026-12-08 07:13",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -23,5 +23,40 @@
  },
  "norm_days": 25,
  "signals": [],
- "anomalies": []
+ "anomalies": [
+  {
+   "ticker": "CNRU",
+   "name": "Циан",
+   "side": null,
+   "ratio": 6.8,
+   "buy_share": 70,
+   "change_pct": 0.41,
+   "range_pos": 25,
+   "price": 830.2,
+   "value_mln": 70.4,
+   "net_today_mln": 22.6,
+   "net30_mln": -92.6,
+   "day_high": 840,
+   "day_low": 827,
+   "time": "07:10",
+   "updated": "07:13"
+  },
+  {
+   "ticker": "LKOH",
+   "name": "Лукойл",
+   "side": null,
+   "ratio": 3.1,
+   "buy_share": 37,
+   "change_pct": -0.61,
+   "range_pos": 33,
+   "price": 5703,
+   "value_mln": 265.3,
+   "net_today_mln": -47.2,
+   "net30_mln": -783.7,
+   "day_high": 5730.5,
+   "day_low": 5689.5,
+   "time": "07:10",
+   "updated": "07:13"
+  }
+ ]
 }
