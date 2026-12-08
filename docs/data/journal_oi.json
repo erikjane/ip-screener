@@ -737,8 +737,8 @@
    "days": 8,
    "stop_pct": -3.0,
    "best": 2242.5,
-   "last_price": 2229.5,
-   "current_pct": 5.89,
+   "last_price": 2229,
+   "current_pct": 5.91,
    "processed": "2026-12-08",
    "last_date": "2026-12-08",
    "trailing": true
@@ -863,8 +863,8 @@
    "days": 5,
    "stop_pct": -8.5,
    "best": 0.4808,
-   "last_price": 0.4798,
-   "current_pct": 0.37,
+   "last_price": 0.481,
+   "current_pct": 0.12,
    "processed": "2026-12-08",
    "last_date": "2026-12-08",
    "trailing": true

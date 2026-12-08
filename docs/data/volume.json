@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated": "2026-12-08 22:44",
+ "updated": "2026-12-08 22:54",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -37,7 +37,7 @@
    "net30_mln": -77.6,
    "day_high": 24.2,
    "day_low": 19.9,
-   "time": "22:40",
+   "time": "22:50",
    "updated": "07:33",
    "first_time": "07:33",
    "first_price": 22.3,
@@ -92,12 +92,12 @@
    "change_pct": -6.46,
    "range_pos": 13,
    "price": 900.6,
-   "value_mln": 5699.9,
-   "net_today_mln": -855.2,
-   "net30_mln": -3958.7,
+   "value_mln": 5705.7,
+   "net_today_mln": -857.7,
+   "net30_mln": -3961.3,
    "day_high": 971.8,
    "day_low": 889.6,
-   "time": "22:40",
+   "time": "22:50",
    "updated": "19:14",
    "first_time": "19:14",
    "first_price": 897,
@@ -119,8 +119,8 @@
    "net30_mln": -77.6,
    "day_high": 24.2,
    "day_low": 19.9,
-   "time": "22:40",
-   "updated": "22:44"
+   "time": "22:50",
+   "updated": "22:54"
   },
   {
    "ticker": "PLZL",
@@ -131,13 +131,13 @@
    "change_pct": -6.46,
    "range_pos": 13,
    "price": 900.6,
-   "value_mln": 5699.9,
-   "net_today_mln": -855.2,
-   "net30_mln": -3958.7,
+   "value_mln": 5705.7,
+   "net_today_mln": -857.7,
+   "net30_mln": -3961.3,
    "day_high": 971.8,
    "day_low": 889.6,
-   "time": "22:40",
-   "updated": "22:44"
+   "time": "22:50",
+   "updated": "22:54"
   }
  ]
 }
