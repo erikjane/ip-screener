@@ -1884,9 +1884,9 @@
    "comment": "Объём ×4.5 нормы, покупатели 39%",
    "status": "открыт",
    "days": 4,
-   "last_price": 20.3,
+   "last_price": 20.25,
    "last_date": "2026-12-08",
-   "current_pct": 45.94,
+   "current_pct": 46.07,
    "processed": "2026-12-07",
    "best_close": 24.2
   },
@@ -1908,9 +1908,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 4,
-   "last_price": 0.281,
+   "last_price": 0.2765,
    "last_date": "2026-12-08",
-   "current_pct": 8.77,
+   "current_pct": 10.23,
    "processed": "2026-12-07",
    "best_close": 0.2895
   },
@@ -1956,9 +1956,9 @@
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
    "days": 2,
-   "last_price": 823.2,
+   "last_price": 819.2,
    "last_date": "2026-12-08",
-   "current_pct": 5.95,
+   "current_pct": 5.43,
    "processed": "2026-12-07",
    "best_close": 826.8
   },
@@ -1980,9 +1980,9 @@
    "comment": "Объём ×6.3 нормы, покупатели 29%",
    "status": "открыт",
    "days": 0,
-   "last_price": 76.77,
+   "last_price": 77,
    "last_date": "2026-12-08",
-   "current_pct": 3.95
+   "current_pct": 3.67
   },
   {
    "id": "2026-12-07-IVAT-buy-volume",
@@ -2000,11 +2000,15 @@
    "buy_share": 71,
    "change_pct": 8.38,
    "comment": "Объём ×3.7 нормы, покупатели 71%",
-   "status": "открыт",
+   "status": "стоп",
    "days": 0,
    "last_price": 54.1,
    "last_date": "2026-12-08",
-   "current_pct": -9.08
+   "current_pct": -9.08,
+   "closed": "2026-12-08",
+   "closed_at": "2026-12-08 16:55",
+   "close_price": 54.74,
+   "result_pct": -8.0
   },
   {
    "id": "2026-12-08-BELU-sell-volume",
@@ -2024,9 +2028,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 0,
-   "last_price": 241,
+   "last_price": 241.6,
    "last_date": "2026-12-08",
-   "current_pct": 3.98
+   "current_pct": 3.75
   },
   {
    "id": "2026-12-08-LKOH-buy-volume",
@@ -2046,19 +2050,19 @@
    "comment": "Объём ×3.3 нормы, покупатели 61%",
    "status": "открыт",
    "days": 0,
-   "last_price": 5778,
+   "last_price": 5784,
    "last_date": "2026-12-08",
-   "current_pct": -0.79
+   "current_pct": -0.69
   }
  ],
  "stats": {
   "total": 75,
-  "open": 9,
-  "closed": 66,
-  "win_rate": 33.3,
-  "avg_result": -0.19,
-  "sum_result": -12.45,
-  "стоп": 36,
+  "open": 8,
+  "closed": 67,
+  "win_rate": 32.8,
+  "avg_result": -0.31,
+  "sum_result": -20.45,
+  "стоп": 37,
   "трейлинг": 27,
   "объём против": 3,
   "истёк": 0
@@ -2082,5 +2086,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-08 16:54"
+ "updated": "2026-12-08 17:04"
 }
