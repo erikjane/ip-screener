@@ -1908,9 +1908,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 36%",
    "status": "открыт",
    "days": 4,
-   "last_price": 0.27,
+   "last_price": 0.271,
    "last_date": "2026-12-08",
-   "current_pct": 12.34,
+   "current_pct": 12.01,
    "processed": "2026-12-07",
    "best_close": 0.2895
   },
@@ -1932,9 +1932,9 @@
    "comment": "Объём ×22.3 нормы, покупатели 28%",
    "status": "открыт",
    "days": 3,
-   "last_price": 113.15,
+   "last_price": 113,
    "last_date": "2026-12-08",
-   "current_pct": 4.27,
+   "current_pct": 4.4,
    "processed": "2026-12-07",
    "best_close": 118.2
   },
@@ -1956,9 +1956,9 @@
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
    "days": 2,
-   "last_price": 822,
+   "last_price": 825.2,
    "last_date": "2026-12-08",
-   "current_pct": 5.79,
+   "current_pct": 6.2,
    "processed": "2026-12-07",
    "best_close": 826.8
   },
@@ -1980,9 +1980,9 @@
    "comment": "Объём ×6.3 нормы, покупатели 29%",
    "status": "открыт",
    "days": 0,
-   "last_price": 76.57,
+   "last_price": 76.62,
    "last_date": "2026-12-08",
-   "current_pct": 4.2
+   "current_pct": 4.14
   },
   {
    "id": "2026-12-07-IVAT-buy-volume",
@@ -2028,9 +2028,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 0,
-   "last_price": 241.8,
+   "last_price": 242.4,
    "last_date": "2026-12-08",
-   "current_pct": 3.67
+   "current_pct": 3.43
   },
   {
    "id": "2026-12-08-LKOH-buy-volume",
@@ -2050,9 +2050,9 @@
    "comment": "Объём ×3.3 нормы, покупатели 61%",
    "status": "открыт",
    "days": 0,
-   "last_price": 5856.5,
+   "last_price": 5870.5,
    "last_date": "2026-12-08",
-   "current_pct": 0.56
+   "current_pct": 0.8
   },
   {
    "id": "2026-12-08-PLZL-sell-volume",
@@ -2072,9 +2072,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 0,
-   "last_price": 902,
+   "last_price": 900,
    "last_date": "2026-12-08",
-   "current_pct": -0.56
+   "current_pct": -0.33
   }
  ],
  "stats": {
@@ -2108,5 +2108,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-08 23:34"
+ "updated": "2026-12-08 23:44"
 }
