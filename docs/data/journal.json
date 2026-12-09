@@ -2253,11 +2253,11 @@
     "пробой сопротивления 41.71 2026-11-25 на объёме ×2.1, был ретест уровня"
    ],
    "status": "открыт",
-   "current_pct": 0.93,
-   "last_price": 42.13,
+   "current_pct": 0.59,
+   "last_price": 41.985,
    "last_date": "2026-12-09",
    "days": 8,
-   "last_time": "15:48"
+   "last_time": "20:38"
   },
   {
    "id": "2026-12-01-SVCB-sell-ta",
@@ -2279,11 +2279,11 @@
     "пробой EMA200 10.87 вниз, 3 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": -0.85,
-   "last_price": 10.66,
+   "current_pct": -0.61,
+   "last_price": 10.635,
    "last_date": "2026-12-09",
    "days": 8,
-   "last_time": "15:48"
+   "last_time": "20:38"
   },
   {
    "id": "2026-12-01-SOFL-buy-ta",
@@ -2389,11 +2389,11 @@
     "рост +5.6% за день — первый за 20 дней, объём ×6.0"
    ],
    "status": "открыт",
-   "current_pct": 6.58,
-   "last_price": 812.8,
+   "current_pct": 6.98,
+   "last_price": 815.8,
    "last_date": "2026-12-09",
    "days": 7,
-   "last_time": "15:48"
+   "last_time": "20:38"
   },
   {
    "id": "2026-12-03-OZPH-sell-ta",
@@ -2415,11 +2415,11 @@
     "пробой EMA200 46.15 вниз, 2 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 1.42,
-   "last_price": 43.67,
+   "current_pct": 1.35,
+   "last_price": 43.7,
    "last_date": "2026-12-09",
    "days": 6,
-   "last_time": "15:48"
+   "last_time": "20:38"
   },
   {
    "id": "2026-12-03-RENI-buy-ta",
@@ -2554,11 +2554,11 @@
     "RSI вышел из перепроданности (29 → 31, 2026-12-05)"
    ],
    "status": "открыт",
-   "current_pct": 0.63,
-   "last_price": 96.07,
+   "current_pct": 1.85,
+   "last_price": 97.24,
    "last_date": "2026-12-09",
    "days": 2,
-   "last_time": "15:48"
+   "last_time": "20:38"
   },
   {
    "id": "2026-12-07-X5-buy-ta",
@@ -2608,11 +2608,11 @@
     "у сопротивления 261.00 (2 касания, до уровня 1.6%)"
    ],
    "status": "открыт",
-   "current_pct": 4.52,
-   "last_price": 245.2,
+   "current_pct": 3.66,
+   "last_price": 247.4,
    "last_date": "2026-12-09",
    "days": 2,
-   "last_time": "15:48"
+   "last_time": "20:38"
   },
   {
    "id": "2026-12-08-MOEX-sell-ta",
@@ -2712,5 +2712,5 @@
   }
  },
  "updated_utc": "2026-12-08 21:16",
- "updated_live": "2026-12-09 20:32"
+ "updated_live": "2026-12-09 20:38"
 }
