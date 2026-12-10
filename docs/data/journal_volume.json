@@ -1749,9 +1749,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 8,
-   "last_price": 662.5,
+   "last_price": 662,
    "last_date": "2026-12-10",
-   "current_pct": 2.7,
+   "current_pct": 2.78,
    "processed": "2026-12-09",
    "best_close": 658.9,
    "trailing": true
@@ -1971,9 +1971,9 @@
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
    "days": 4,
-   "last_price": 816.4,
+   "last_price": 815.4,
    "last_date": "2026-12-10",
-   "current_pct": 5.07,
+   "current_pct": 4.94,
    "processed": "2026-12-09",
    "best_close": 826.8
   },
@@ -1995,9 +1995,9 @@
    "comment": "Объём ×6.3 нормы, покупатели 29%",
    "status": "открыт",
    "days": 2,
-   "last_price": 77.68,
+   "last_price": 77.4,
    "last_date": "2026-12-10",
-   "current_pct": 2.81,
+   "current_pct": 3.17,
    "processed": "2026-12-09",
    "best_close": 76.74
   },
@@ -2045,9 +2045,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 1,
-   "last_price": 249,
+   "last_price": 249.4,
    "last_date": "2026-12-10",
-   "current_pct": 0.8,
+   "current_pct": 0.64,
    "processed": "2026-12-09",
    "best_close": 247.6
   },
@@ -2095,9 +2095,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 1,
-   "last_price": 930,
+   "last_price": 925.8,
    "last_date": "2026-12-10",
-   "current_pct": -3.68,
+   "current_pct": -3.21,
    "processed": "2026-12-09",
    "best_close": 897
   },
@@ -2119,9 +2119,9 @@
    "comment": "Объём ×392.7 нормы, покупатели 66%",
    "status": "открыт",
    "days": 0,
-   "last_price": 25.65,
+   "last_price": 25.5,
    "last_date": "2026-12-10",
-   "current_pct": 5.12
+   "current_pct": 4.51
   },
   {
    "id": "2026-12-09-LKOH-sell-volume",
@@ -2141,9 +2141,9 @@
    "comment": "Объём ×29.4 нормы, покупатели 34%",
    "status": "открыт",
    "days": 0,
-   "last_price": 5315,
+   "last_price": 5316.5,
    "last_date": "2026-12-10",
-   "current_pct": 0.14
+   "current_pct": 0.11
   },
   {
    "id": "2026-12-09-X5-buy-volume",
@@ -2189,9 +2189,9 @@
    "comment": "Объём ×8.7 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 541.2,
+   "last_price": 542.6,
    "last_date": "2026-12-10",
-   "current_pct": -0.11
+   "current_pct": 0.15
   },
   {
    "id": "2026-12-09-WUSH-buy-volume",
@@ -2255,14 +2255,36 @@
    "comment": "Объём ×3.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 0,
-   "last_price": 229.6,
+   "last_price": 229.5,
    "last_date": "2026-12-10",
-   "current_pct": -1.03
+   "current_pct": -1.08
+  },
+  {
+   "id": "2026-12-10-TRMK-buy-volume",
+   "strategy": "volume",
+   "ticker": "TRMK",
+   "name": "ТМК",
+   "side": "buy",
+   "opened": "2026-12-10",
+   "opened_at": "2026-12-10 08:46",
+   "entry": 55.54,
+   "stop": 53.531,
+   "stop_pct": -3.6,
+   "target": null,
+   "ratio": 3.1,
+   "buy_share": 63,
+   "change_pct": 2.89,
+   "comment": "Объём ×3.1 нормы, покупатели 63%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 55.54,
+   "last_date": "2026-12-10",
+   "current_pct": 0.0
   }
  ],
  "stats": {
-  "total": 83,
-  "open": 11,
+  "total": 84,
+  "open": 12,
   "closed": 72,
   "win_rate": 34.7,
   "avg_result": 0.39,
@@ -2291,5 +2313,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-10 08:36"
+ "updated": "2026-12-10 08:46"
 }
