@@ -1975,9 +1975,9 @@
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
    "days": 4,
-   "last_price": 818,
+   "last_price": 819.2,
    "last_date": "2026-12-10",
-   "current_pct": 5.28,
+   "current_pct": 5.43,
    "processed": "2026-12-09",
    "best_close": 826.8
   },
@@ -2049,9 +2049,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 1,
-   "last_price": 246.4,
+   "last_price": 245.8,
    "last_date": "2026-12-10",
-   "current_pct": 1.83,
+   "current_pct": 2.07,
    "processed": "2026-12-09",
    "best_close": 247.6
   },
@@ -2099,9 +2099,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 1,
-   "last_price": 909,
+   "last_price": 910.2,
    "last_date": "2026-12-10",
-   "current_pct": -1.34,
+   "current_pct": -1.47,
    "processed": "2026-12-09",
    "best_close": 897
   },
@@ -2123,9 +2123,9 @@
    "comment": "Объём ×392.7 нормы, покупатели 66%",
    "status": "открыт",
    "days": 0,
-   "last_price": 24.65,
+   "last_price": 24.5,
    "last_date": "2026-12-10",
-   "current_pct": 1.02
+   "current_pct": 0.41
   },
   {
    "id": "2026-12-09-LKOH-sell-volume",
@@ -2145,9 +2145,9 @@
    "comment": "Объём ×29.4 нормы, покупатели 34%",
    "status": "открыт",
    "days": 0,
-   "last_price": 5345.5,
+   "last_price": 5345,
    "last_date": "2026-12-10",
-   "current_pct": -0.43
+   "current_pct": -0.42
   },
   {
    "id": "2026-12-09-X5-buy-volume",
@@ -2193,9 +2193,9 @@
    "comment": "Объём ×8.7 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 540,
+   "last_price": 539.2,
    "last_date": "2026-12-10",
-   "current_pct": -0.33
+   "current_pct": -0.48
   },
   {
    "id": "2026-12-09-WUSH-buy-volume",
@@ -2215,9 +2215,9 @@
    "comment": "Объём ×3.8 нормы, покупатели 63%",
    "status": "открыт",
    "days": 0,
-   "last_price": 28.99,
+   "last_price": 28.92,
    "last_date": "2026-12-10",
-   "current_pct": 0.69
+   "current_pct": 0.45
   },
   {
    "id": "2026-12-09-GLRX-buy-volume",
@@ -2237,9 +2237,9 @@
    "comment": "Объём ×8.0 нормы, покупатели 62%",
    "status": "открыт",
    "days": 0,
-   "last_price": 29.01,
+   "last_price": 28.99,
    "last_date": "2026-12-10",
-   "current_pct": 6.65
+   "current_pct": 6.58
   },
   {
    "id": "2026-12-09-SMLT-buy-volume",
@@ -2259,9 +2259,9 @@
    "comment": "Объём ×3.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 0,
-   "last_price": 225.5,
+   "last_price": 225.4,
    "last_date": "2026-12-10",
-   "current_pct": -2.8
+   "current_pct": -2.84
   },
   {
    "id": "2026-12-10-TRMK-buy-volume",
@@ -2281,9 +2281,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 63%",
    "status": "открыт",
    "days": 0,
-   "last_price": 54.32,
+   "last_price": 54.34,
    "last_date": "2026-12-10",
-   "current_pct": -2.2
+   "current_pct": -2.16
   },
   {
    "id": "2026-12-10-ASTR-buy-volume",
@@ -2303,9 +2303,9 @@
    "comment": "Объём ×3.4 нормы, покупатели 60%",
    "status": "открыт",
    "days": 0,
-   "last_price": 180.4,
+   "last_price": 180.1,
    "last_date": "2026-12-10",
-   "current_pct": -1.45
+   "current_pct": -1.61
   },
   {
    "id": "2026-12-10-MTLRP-buy-volume",
@@ -2325,9 +2325,9 @@
    "comment": "Объём ×6.5 нормы, покупатели 71%",
    "status": "открыт",
    "days": 0,
-   "last_price": 33.7,
+   "last_price": 33.75,
    "last_date": "2026-12-10",
-   "current_pct": -1.46
+   "current_pct": -1.32
   },
   {
    "id": "2026-12-10-YDEX-buy-volume",
@@ -2347,9 +2347,9 @@
    "comment": "Объём ×4.3 нормы, покупатели 58%",
    "status": "открыт",
    "days": 0,
-   "last_price": 3181,
+   "last_price": 3176,
    "last_date": "2026-12-10",
-   "current_pct": -0.76
+   "current_pct": -0.92
   },
   {
    "id": "2026-12-10-BAZA-buy-volume",
@@ -2369,9 +2369,9 @@
    "comment": "Объём ×3.3 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 150.32,
+   "last_price": 149.7,
    "last_date": "2026-12-10",
-   "current_pct": -0.16
+   "current_pct": -0.57
   }
  ],
  "stats": {
@@ -2405,5 +2405,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-10 13:26"
+ "updated": "2026-12-10 13:36"
 }
