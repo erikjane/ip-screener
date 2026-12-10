@@ -1749,9 +1749,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 38%",
    "status": "открыт",
    "days": 8,
-   "last_price": 666.8,
+   "last_price": 666.9,
    "last_date": "2026-12-10",
-   "current_pct": 2.07,
+   "current_pct": 2.06,
    "processed": "2026-12-09",
    "best_close": 658.9,
    "trailing": true
@@ -1971,9 +1971,9 @@
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
    "days": 4,
-   "last_price": 816.4,
+   "last_price": 817.4,
    "last_date": "2026-12-10",
-   "current_pct": 5.07,
+   "current_pct": 5.2,
    "processed": "2026-12-09",
    "best_close": 826.8
   },
@@ -1995,9 +1995,9 @@
    "comment": "Объём ×6.3 нормы, покупатели 29%",
    "status": "открыт",
    "days": 2,
-   "last_price": 77.64,
+   "last_price": 77.6,
    "last_date": "2026-12-10",
-   "current_pct": 2.87,
+   "current_pct": 2.92,
    "processed": "2026-12-09",
    "best_close": 76.74
   },
@@ -2045,9 +2045,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 1,
-   "last_price": 250.2,
+   "last_price": 250,
    "last_date": "2026-12-10",
-   "current_pct": 0.32,
+   "current_pct": 0.4,
    "processed": "2026-12-09",
    "best_close": 247.6
   },
@@ -2095,9 +2095,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 1,
-   "last_price": 923.4,
+   "last_price": 922.2,
    "last_date": "2026-12-10",
-   "current_pct": -2.94,
+   "current_pct": -2.81,
    "processed": "2026-12-09",
    "best_close": 897
   },
@@ -2119,9 +2119,9 @@
    "comment": "Объём ×392.7 нормы, покупатели 66%",
    "status": "открыт",
    "days": 0,
-   "last_price": 25.65,
+   "last_price": 25.7,
    "last_date": "2026-12-10",
-   "current_pct": 5.12
+   "current_pct": 5.33
   },
   {
    "id": "2026-12-09-LKOH-sell-volume",
@@ -2141,9 +2141,9 @@
    "comment": "Объём ×29.4 нормы, покупатели 34%",
    "status": "открыт",
    "days": 0,
-   "last_price": 5352,
+   "last_price": 5364,
    "last_date": "2026-12-10",
-   "current_pct": -0.55
+   "current_pct": -0.78
   },
   {
    "id": "2026-12-09-X5-buy-volume",
@@ -2189,9 +2189,9 @@
    "comment": "Объём ×8.7 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 545,
+   "last_price": 544,
    "last_date": "2026-12-10",
-   "current_pct": 0.59
+   "current_pct": 0.41
   },
   {
    "id": "2026-12-09-WUSH-buy-volume",
@@ -2233,9 +2233,9 @@
    "comment": "Объём ×8.0 нормы, покупатели 62%",
    "status": "открыт",
    "days": 0,
-   "last_price": 29.62,
+   "last_price": 29.46,
    "last_date": "2026-12-10",
-   "current_pct": 8.9
+   "current_pct": 8.31
   },
   {
    "id": "2026-12-09-SMLT-buy-volume",
@@ -2255,9 +2255,9 @@
    "comment": "Объём ×3.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 0,
-   "last_price": 227.3,
+   "last_price": 226.7,
    "last_date": "2026-12-10",
-   "current_pct": -2.03
+   "current_pct": -2.28
   },
   {
    "id": "2026-12-10-TRMK-buy-volume",
@@ -2277,9 +2277,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 63%",
    "status": "открыт",
    "days": 0,
-   "last_price": 54.74,
+   "last_price": 54.84,
    "last_date": "2026-12-10",
-   "current_pct": -1.44
+   "current_pct": -1.26
   },
   {
    "id": "2026-12-10-ASTR-buy-volume",
@@ -2299,14 +2299,58 @@
    "comment": "Объём ×3.4 нормы, покупатели 60%",
    "status": "открыт",
    "days": 0,
-   "last_price": 183.55,
+   "last_price": 183.4,
    "last_date": "2026-12-10",
-   "current_pct": 0.27
+   "current_pct": 0.19
+  },
+  {
+   "id": "2026-12-10-MTLRP-buy-volume",
+   "strategy": "volume",
+   "ticker": "MTLRP",
+   "name": "Мечел ап",
+   "side": "buy",
+   "opened": "2026-12-10",
+   "opened_at": "2026-12-10 11:06",
+   "entry": 34.2,
+   "stop": 32.78525,
+   "stop_pct": -4.1,
+   "target": null,
+   "ratio": 6.5,
+   "buy_share": 71,
+   "change_pct": 2.86,
+   "comment": "Объём ×6.5 нормы, покупатели 71%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 34.2,
+   "last_date": "2026-12-10",
+   "current_pct": 0.0
+  },
+  {
+   "id": "2026-12-10-YDEX-buy-volume",
+   "strategy": "volume",
+   "ticker": "YDEX",
+   "name": "Яндекс",
+   "side": "buy",
+   "opened": "2026-12-10",
+   "opened_at": "2026-12-10 11:06",
+   "entry": 3205.5,
+   "stop": 3032.76,
+   "stop_pct": -5.4,
+   "target": null,
+   "ratio": 4.3,
+   "buy_share": 58,
+   "change_pct": 5.22,
+   "comment": "Объём ×4.3 нормы, покупатели 58%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 3205.5,
+   "last_date": "2026-12-10",
+   "current_pct": 0.0
   }
  ],
  "stats": {
-  "total": 85,
-  "open": 13,
+  "total": 87,
+  "open": 15,
   "closed": 72,
   "win_rate": 34.7,
   "avg_result": 0.39,
@@ -2335,5 +2379,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-10 10:56"
+ "updated": "2026-12-10 11:06"
 }
