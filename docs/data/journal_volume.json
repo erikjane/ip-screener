@@ -1975,9 +1975,9 @@
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
    "days": 5,
-   "last_price": 833,
+   "last_price": 834,
    "last_date": "2026-12-11",
-   "current_pct": 7.21,
+   "current_pct": 7.34,
    "processed": "2026-12-10",
    "best_close": 826.8,
    "trailing": true
@@ -2000,9 +2000,9 @@
    "comment": "Объём ×6.3 нормы, покупатели 29%",
    "status": "открыт",
    "days": 3,
-   "last_price": 76.56,
+   "last_price": 76.57,
    "last_date": "2026-12-11",
-   "current_pct": 4.22,
+   "current_pct": 4.2,
    "processed": "2026-12-10",
    "best_close": 76.74
   },
@@ -2050,9 +2050,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 2,
-   "last_price": 245,
+   "last_price": 244.8,
    "last_date": "2026-12-11",
-   "current_pct": 2.39,
+   "current_pct": 2.47,
    "processed": "2026-12-10",
    "best_close": 246.2
   },
@@ -2100,9 +2100,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 2,
-   "last_price": 878.6,
+   "last_price": 878.2,
    "last_date": "2026-12-11",
-   "current_pct": 2.05,
+   "current_pct": 2.1,
    "processed": "2026-12-10",
    "best_close": 897
   },
@@ -2152,9 +2152,9 @@
    "comment": "Объём ×29.4 нормы, покупатели 34%",
    "status": "открыт",
    "days": 1,
-   "last_price": 5306.5,
+   "last_price": 5307,
    "last_date": "2026-12-11",
-   "current_pct": 0.3,
+   "current_pct": 0.29,
    "processed": "2026-12-10",
    "best_close": 5319
   },
@@ -2202,9 +2202,9 @@
    "comment": "Объём ×8.7 нормы, покупатели 65%",
    "status": "открыт",
    "days": 1,
-   "last_price": 526,
+   "last_price": 526.6,
    "last_date": "2026-12-11",
-   "current_pct": -2.92,
+   "current_pct": -2.81,
    "processed": "2026-12-10",
    "best_close": 541.8
   },
@@ -2226,9 +2226,9 @@
    "comment": "Объём ×3.8 нормы, покупатели 63%",
    "status": "открыт",
    "days": 1,
-   "last_price": 28.31,
+   "last_price": 28.36,
    "last_date": "2026-12-11",
-   "current_pct": -1.67,
+   "current_pct": -1.49,
    "processed": "2026-12-10",
    "best_close": 28.79
   },
@@ -2250,9 +2250,9 @@
    "comment": "Объём ×8.0 нормы, покупатели 62%",
    "status": "открыт",
    "days": 1,
-   "last_price": 27.93,
+   "last_price": 27.87,
    "last_date": "2026-12-11",
-   "current_pct": 2.68,
+   "current_pct": 2.46,
    "processed": "2026-12-10",
    "best_close": 28.74
   },
@@ -2274,9 +2274,9 @@
    "comment": "Объём ×3.3 нормы, покупатели 59%",
    "status": "открыт",
    "days": 1,
-   "last_price": 223.3,
+   "last_price": 222.9,
    "last_date": "2026-12-11",
-   "current_pct": -3.75,
+   "current_pct": -3.92,
    "processed": "2026-12-10",
    "best_close": 232
   },
@@ -2376,9 +2376,9 @@
    "comment": "Объём ×4.3 нормы, покупатели 58%",
    "status": "открыт",
    "days": 0,
-   "last_price": 3282.5,
+   "last_price": 3283.5,
    "last_date": "2026-12-11",
-   "current_pct": 2.4
+   "current_pct": 2.43
   },
   {
    "id": "2026-12-10-BAZA-buy-volume",
@@ -2398,9 +2398,9 @@
    "comment": "Объём ×3.3 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 151.8,
+   "last_price": 152.1,
    "last_date": "2026-12-11",
-   "current_pct": 0.82
+   "current_pct": 1.02
   },
   {
    "id": "2026-12-11-LSRG-buy-volume",
@@ -2418,11 +2418,15 @@
    "buy_share": 65,
    "change_pct": 6.21,
    "comment": "Объём ×4.6 нормы, покупатели 65%",
-   "status": "открыт",
+   "status": "стоп",
    "days": 0,
    "last_price": 943.6,
    "last_date": "2026-12-11",
-   "current_pct": -5.83
+   "current_pct": -5.83,
+   "closed": "2026-12-11",
+   "closed_at": "2026-12-11 15:20",
+   "close_price": 940.474,
+   "result_pct": -6.14
   },
   {
    "id": "2026-12-11-DELI-sell-volume",
@@ -2453,12 +2457,12 @@
  ],
  "stats": {
   "total": 90,
-  "open": 12,
-  "closed": 78,
-  "win_rate": 33.3,
-  "avg_result": 0.05,
-  "sum_result": 4.09,
-  "стоп": 44,
+  "open": 11,
+  "closed": 79,
+  "win_rate": 32.9,
+  "avg_result": -0.03,
+  "sum_result": -2.05,
+  "стоп": 45,
   "трейлинг": 31,
   "объём против": 3,
   "истёк": 0
@@ -2482,5 +2486,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-11 15:17"
+ "updated": "2026-12-11 15:27"
 }
