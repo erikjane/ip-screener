@@ -2112,8 +2112,8 @@
     "пробой EMA200 292.22 вниз, 5 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 3.37,
-   "last_price": 278.0,
+   "current_pct": 3.38,
+   "last_price": 277.99,
    "last_date": "2026-12-11",
    "days": 11,
    "last_time": "23:48"
@@ -2253,8 +2253,8 @@
     "пробой сопротивления 41.71 2026-11-25 на объёме ×2.1, был ретест уровня"
    ],
    "status": "открыт",
-   "current_pct": 0.61,
-   "last_price": 41.995,
+   "current_pct": 0.63,
+   "last_price": 42.005,
    "last_date": "2026-12-11",
    "days": 10,
    "last_time": "23:48"
@@ -2279,8 +2279,8 @@
     "пробой EMA200 10.87 вниз, 3 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 1.7,
-   "last_price": 10.39,
+   "current_pct": 1.94,
+   "last_price": 10.365,
    "last_date": "2026-12-11",
    "days": 10,
    "last_time": "23:48"
@@ -2389,8 +2389,8 @@
     "рост +5.6% за день — первый за 20 дней, объём ×6.0"
    ],
    "status": "открыт",
-   "current_pct": 9.1,
-   "last_price": 832.0,
+   "current_pct": 8.6,
+   "last_price": 828.2,
    "last_date": "2026-12-11",
    "days": 9,
    "last_time": "23:48"
@@ -2778,8 +2778,8 @@
     "рост +6.6% за день — первый за 20 дней, объём ×2.7"
    ],
    "status": "открыт",
-   "current_pct": -2.5,
-   "last_price": 175.35,
+   "current_pct": -2.67,
+   "last_price": 175.05,
    "last_date": "2026-12-11",
    "days": 2,
    "last_time": "23:49"
@@ -2803,8 +2803,8 @@
     "рост +5.6% за день — первый за 20 дней, объём ×2.6"
    ],
    "status": "открыт",
-   "current_pct": -3.73,
-   "last_price": 232.31,
+   "current_pct": -3.57,
+   "last_price": 232.69,
    "last_date": "2026-12-11",
    "days": 2,
    "last_time": "23:49"
@@ -2912,8 +2912,8 @@
     "пробой поддержки 2233.25 2026-12-10 на объёме ×5.0"
    ],
    "status": "открыт",
-   "current_pct": 9.02,
-   "last_price": 2006.5,
+   "current_pct": 9.09,
+   "last_price": 2005.0,
    "last_date": "2026-12-11",
    "days": 1,
    "last_time": "23:49"
@@ -2937,16 +2937,141 @@
     "рост +7.0% за день — первый за 20 дней, объём ×5.0"
    ],
    "status": "открыт",
-   "current_pct": 0.52,
-   "last_price": 3278.0,
+   "current_pct": 0.35,
+   "last_price": 3272.5,
    "last_date": "2026-12-11",
    "days": 1,
    "last_time": "23:49"
+  },
+  {
+   "id": "2026-12-11-ASTR-buy-ta",
+   "strategy": "ta",
+   "ticker": "ASTR",
+   "name": "iАстра ао",
+   "side": "buy",
+   "opened": "2026-12-11",
+   "opened_at": "2026-12-11 23:59",
+   "entry": 175.05,
+   "stop": 171.8145,
+   "target": 210.06,
+   "stop_pct": -1.8,
+   "target_pct": 20.0,
+   "rating": "⭐⭐",
+   "comment": "поддержка + разворот RSI",
+   "signals": [
+    "на поддержке 173.55 (2 касания, до уровня 0.9%)",
+    "RSI вышел из перепроданности (17 → 33, 2026-12-09)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 175.05,
+   "last_date": "2026-12-11",
+   "days": 0
+  },
+  {
+   "id": "2026-12-11-SFIN-buy-ta",
+   "strategy": "ta",
+   "ticker": "SFIN",
+   "name": "ЭсЭфАй ао",
+   "side": "buy",
+   "opened": "2026-12-11",
+   "opened_at": "2026-12-11 23:59",
+   "entry": 525.4,
+   "stop": 519.255,
+   "target": 582.35,
+   "stop_pct": -1.2,
+   "target_pct": 10.8,
+   "rating": "⭐⭐",
+   "comment": "поддержка + разворот RSI",
+   "signals": [
+    "на поддержке 524.50 (2 касания, до уровня 0.2%)",
+    "RSI вышел из перепроданности (24 → 36, 2026-12-09)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 525.4,
+   "last_date": "2026-12-11",
+   "days": 0
+  },
+  {
+   "id": "2026-12-11-TATNP-sell-ta",
+   "strategy": "ta",
+   "ticker": "TATNP",
+   "name": "Татнфт 3ап",
+   "side": "sell",
+   "opened": "2026-12-11",
+   "opened_at": "2026-12-11 23:59",
+   "entry": 519.4,
+   "stop": 535.7377,
+   "target": 415.52,
+   "stop_pct": -3.1,
+   "target_pct": 20.0,
+   "rating": "⭐⭐",
+   "comment": "пробой поддержки",
+   "signals": [
+    "пробой поддержки 530.43 2026-12-08 на объёме ×1.8",
+    "пробой поддержки 530.43 2026-12-11 на объёме ×1.5"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 519.4,
+   "last_date": "2026-12-11",
+   "days": 0
+  },
+  {
+   "id": "2026-12-11-ALRS-buy-ta",
+   "strategy": "ta",
+   "ticker": "ALRS",
+   "name": "АЛРОСА ао",
+   "side": "buy",
+   "opened": "2026-12-11",
+   "opened_at": "2026-12-11 23:59",
+   "entry": 20.3,
+   "stop": 19.8099,
+   "target": 21.66,
+   "stop_pct": -2.4,
+   "target_pct": 6.7,
+   "rating": "⭐⭐",
+   "comment": "поддержка + дивергенция RSI",
+   "signals": [
+    "на поддержке 20.01 (2 касания, до уровня 1.4%)",
+    "бычья дивергенция (2026-12-02 → 2026-12-11)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 20.3,
+   "last_date": "2026-12-11",
+   "days": 0
+  },
+  {
+   "id": "2026-12-11-PHOR-sell-ta",
+   "strategy": "ta",
+   "ticker": "PHOR",
+   "name": "ФосАгро ао",
+   "side": "sell",
+   "opened": "2026-12-11",
+   "opened_at": "2026-12-11 23:59",
+   "entry": 4880.0,
+   "stop": 5138.88,
+   "target": 4402.0,
+   "stop_pct": -5.3,
+   "target_pct": 9.8,
+   "rating": "⭐⭐",
+   "comment": "пробой поддержки",
+   "signals": [
+    "пробой поддержки 5088.00 2026-12-08 на объёме ×2.7",
+    "пробой поддержки 5009.00 2026-12-11 на объёме ×1.9"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 4880.0,
+   "last_date": "2026-12-11",
+   "days": 0
   }
  ],
  "stats": {
-  "total": 104,
-  "open": 12,
+  "total": 109,
+  "open": 17,
   "closed": 92,
   "win_rate": 13.0,
   "avg_result": -1.62,
@@ -2958,8 +3083,8 @@
   "win_rate_sell": 25.8,
   "by_strategy": {
    "ta": {
-    "total": 93,
-    "open": 8,
+    "total": 98,
+    "open": 13,
     "closed": 85,
     "win_rate": 12.9,
     "avg_result": -1.25,
@@ -2984,6 +3109,6 @@
    }
   }
  },
- "updated_utc": "2026-12-10 21:09",
+ "updated_utc": "2026-12-11 21:30",
  "updated_live": "2026-12-11 23:49"
 }
