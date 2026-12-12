@@ -931,13 +931,13 @@
    "opened": "2026-12-09",
    "entry": 5368.5,
    "stop": 5179.392857,
-   "days": 2,
+   "days": 3,
    "stop_pct": -3.5,
    "best": 5368.5,
-   "last_price": 5336.5,
-   "current_pct": -0.6,
-   "processed": "2026-12-11",
-   "last_date": "2026-12-11"
+   "last_price": 5318.5,
+   "current_pct": -0.93,
+   "processed": "2026-12-12",
+   "last_date": "2026-12-12"
   },
   {
    "ref_price": 33.41,
@@ -960,13 +960,13 @@
    "opened": "2026-12-10",
    "entry": 33.47,
    "stop": 35.094286,
-   "days": 1,
+   "days": 2,
    "stop_pct": -4.9,
    "best": 33.2,
-   "last_price": 33.39,
-   "current_pct": 0.24,
-   "processed": "2026-12-11",
-   "last_date": "2026-12-11"
+   "last_price": 33.28,
+   "current_pct": 0.57,
+   "processed": "2026-12-12",
+   "last_date": "2026-12-12"
   },
   {
    "ref_price": 280.52,
@@ -989,13 +989,13 @@
    "opened": "2026-12-10",
    "entry": 280.52,
    "stop": 286.238214,
-   "days": 1,
+   "days": 2,
    "stop_pct": -2.0,
    "best": 276.73,
-   "last_price": 278.59,
-   "current_pct": 0.69,
-   "processed": "2026-12-11",
-   "last_date": "2026-12-11"
+   "last_price": 278.16,
+   "current_pct": 0.84,
+   "processed": "2026-12-12",
+   "last_date": "2026-12-12"
   },
   {
    "ref_price": 2205.5,
@@ -1018,13 +1018,13 @@
    "opened": "2026-12-11",
    "entry": 2012,
    "stop": 1946.321429,
-   "days": 0,
+   "days": 1,
    "stop_pct": -3.3,
    "best": 2012,
-   "last_price": 2005,
-   "current_pct": -0.35,
-   "processed": "2026-12-11",
-   "last_date": "2026-12-11"
+   "last_price": 2006,
+   "current_pct": -0.3,
+   "processed": "2026-12-12",
+   "last_date": "2026-12-12"
   },
   {
    "ref_price": 3261,
@@ -1047,16 +1047,16 @@
    "opened": "2026-12-11",
    "entry": 3261,
    "stop": 3123.321429,
-   "days": 0,
+   "days": 1,
    "stop_pct": -4.2,
    "best": 3279,
-   "last_price": 3272.5,
-   "current_pct": 0.35,
-   "processed": "2026-12-11",
-   "last_date": "2026-12-11"
+   "last_price": 3268,
+   "current_pct": 0.21,
+   "processed": "2026-12-12",
+   "last_date": "2026-12-12"
   }
  ],
- "updated_night": "2026-12-12 00:32",
+ "updated_night": "2026-12-12 14:18",
  "stats": {
   "total": 33,
   "open": 5,
