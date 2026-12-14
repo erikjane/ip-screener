@@ -1966,7 +1966,7 @@
    "opened": "2026-12-03",
    "opened_at": "2026-12-03 07:17",
    "entry": 777,
-   "stop": 817.9856,
+   "stop": 826.4652,
    "stop_pct": -2.4,
    "target": null,
    "ratio": 30.4,
@@ -1974,12 +1974,12 @@
    "change_pct": 5.43,
    "comment": "Объём ×30.4 нормы, покупатели 65%",
    "status": "открыт",
-   "days": 6,
+   "days": 7,
    "last_price": 838.2,
    "last_date": "2026-12-14",
    "current_pct": 7.88,
-   "processed": "2026-12-11",
-   "best_close": 829.6,
+   "processed": "2026-12-14",
+   "best_close": 838.2,
    "trailing": true
   },
   {
@@ -1991,7 +1991,7 @@
    "opened": "2026-12-07",
    "opened_at": "2026-12-07 07:12",
    "entry": 79.93,
-   "stop": 82.5909,
+   "stop": 77.571,
    "stop_pct": -3.3,
    "target": null,
    "ratio": 6.3,
@@ -1999,12 +1999,13 @@
    "change_pct": -9.81,
    "comment": "Объём ×6.3 нормы, покупатели 29%",
    "status": "открыт",
-   "days": 4,
+   "days": 5,
    "last_price": 77,
    "last_date": "2026-12-14",
    "current_pct": 3.67,
-   "processed": "2026-12-11",
-   "best_close": 76.5
+   "processed": "2026-12-14",
+   "best_close": 76.5,
+   "trailing": true
   },
   {
    "id": "2026-12-07-IVAT-buy-volume",
@@ -2049,11 +2050,11 @@
    "change_pct": -2.26,
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
-   "days": 3,
+   "days": 4,
    "last_price": 245,
    "last_date": "2026-12-14",
    "current_pct": 2.39,
-   "processed": "2026-12-11",
+   "processed": "2026-12-14",
    "best_close": 244
   },
   {
@@ -2099,11 +2100,11 @@
    "change_pct": -6.83,
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
-   "days": 3,
+   "days": 4,
    "last_price": 885,
    "last_date": "2026-12-14",
    "current_pct": 1.34,
-   "processed": "2026-12-11",
+   "processed": "2026-12-14",
    "best_close": 885
   },
   {
@@ -2205,12 +2206,12 @@
    "change_pct": 3.67,
    "comment": "Объём ×8.7 нормы, покупатели 65%",
    "status": "открыт",
-   "days": 2,
+   "days": 3,
    "last_price": 543.6,
    "last_date": "2026-12-14",
    "current_pct": 0.33,
-   "processed": "2026-12-11",
-   "best_close": 541.8
+   "processed": "2026-12-14",
+   "best_close": 543.6
   },
   {
    "id": "2026-12-09-WUSH-buy-volume",
@@ -2257,11 +2258,11 @@
    "change_pct": 8.07,
    "comment": "Объём ×8.0 нормы, покупатели 62%",
    "status": "открыт",
-   "days": 2,
+   "days": 3,
    "last_price": 27.76,
    "last_date": "2026-12-14",
    "current_pct": 2.06,
-   "processed": "2026-12-11",
+   "processed": "2026-12-14",
    "best_close": 28.74
   },
   {
@@ -2281,11 +2282,11 @@
    "change_pct": 8.16,
    "comment": "Объём ×3.3 нормы, покупатели 59%",
    "status": "открыт",
-   "days": 2,
+   "days": 3,
    "last_price": 219.3,
    "last_date": "2026-12-14",
    "current_pct": -5.47,
-   "processed": "2026-12-11",
+   "processed": "2026-12-14",
    "best_close": 232
   },
   {
@@ -2383,12 +2384,12 @@
    "change_pct": 5.22,
    "comment": "Объём ×4.3 нормы, покупатели 58%",
    "status": "открыт",
-   "days": 1,
+   "days": 2,
    "last_price": 3289,
    "last_date": "2026-12-14",
    "current_pct": 2.6,
-   "processed": "2026-12-11",
-   "best_close": 3272.5
+   "processed": "2026-12-14",
+   "best_close": 3289
   },
   {
    "id": "2026-12-10-BAZA-buy-volume",
@@ -2407,12 +2408,12 @@
    "change_pct": 3.81,
    "comment": "Объём ×3.3 нормы, покупатели 65%",
    "status": "открыт",
-   "days": 1,
+   "days": 2,
    "last_price": 154.4,
    "last_date": "2026-12-14",
    "current_pct": 2.55,
-   "processed": "2026-12-11",
-   "best_close": 152.38
+   "processed": "2026-12-14",
+   "best_close": 154.4
   },
   {
    "id": "2026-12-11-LSRG-buy-volume",
@@ -2483,10 +2484,12 @@
    "change_pct": -21.83,
    "comment": "Объём ×4.9 нормы, покупатели 41%",
    "status": "открыт",
-   "days": 0,
+   "days": 1,
    "last_price": 0.1312,
    "last_date": "2026-12-14",
-   "current_pct": 5.07
+   "current_pct": 5.07,
+   "processed": "2026-12-14",
+   "best_close": 0.1312
   },
   {
    "id": "2026-12-14-VKCO-buy-volume",
@@ -2586,5 +2589,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-14 23:49"
+ "updated": "2026-12-15 00:32"
 }
