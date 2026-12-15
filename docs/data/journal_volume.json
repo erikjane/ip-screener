@@ -2105,9 +2105,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 4,
-   "last_price": 884.2,
+   "last_price": 884.4,
    "last_date": "2026-12-15",
-   "current_pct": 1.43,
+   "current_pct": 1.4,
    "processed": "2026-12-14",
    "best_close": 885
   },
@@ -2211,9 +2211,9 @@
    "comment": "Объём ×8.7 нормы, покупатели 65%",
    "status": "открыт",
    "days": 3,
-   "last_price": 534,
+   "last_price": 534.2,
    "last_date": "2026-12-15",
-   "current_pct": -1.44,
+   "current_pct": -1.4,
    "processed": "2026-12-14",
    "best_close": 543.6
   },
@@ -2263,9 +2263,9 @@
    "comment": "Объём ×8.0 нормы, покупатели 62%",
    "status": "открыт",
    "days": 3,
-   "last_price": 27.3,
+   "last_price": 27.37,
    "last_date": "2026-12-15",
-   "current_pct": 0.37,
+   "current_pct": 0.63,
    "processed": "2026-12-14",
    "best_close": 28.74
   },
@@ -2393,9 +2393,9 @@
    "comment": "Объём ×4.3 нормы, покупатели 58%",
    "status": "открыт",
    "days": 2,
-   "last_price": 3244.5,
+   "last_price": 3243.5,
    "last_date": "2026-12-15",
-   "current_pct": 1.22,
+   "current_pct": 1.19,
    "processed": "2026-12-14",
    "best_close": 3289
   },
@@ -2417,9 +2417,9 @@
    "comment": "Объём ×3.3 нормы, покупатели 65%",
    "status": "открыт",
    "days": 2,
-   "last_price": 154.28,
+   "last_price": 153.66,
    "last_date": "2026-12-15",
-   "current_pct": 2.47,
+   "current_pct": 2.06,
    "processed": "2026-12-14",
    "best_close": 154.4
   },
@@ -2517,9 +2517,9 @@
    "comment": "Объём ×4.9 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 233.75,
+   "last_price": 233.7,
    "last_date": "2026-12-15",
-   "current_pct": 3.54
+   "current_pct": 3.52
   },
   {
    "id": "2026-12-14-SOFL-buy-volume",
@@ -2561,9 +2561,9 @@
    "comment": "Объём ×5.2 нормы, покупатели 38%",
    "status": "открыт",
    "days": 0,
-   "last_price": 63.55,
+   "last_price": 63.5,
    "last_date": "2026-12-15",
-   "current_pct": 20.46
+   "current_pct": 20.53
   },
   {
    "id": "2026-12-15-FIXR-buy-volume",
@@ -2619,5 +2619,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-15 21:36"
+ "updated": "2026-12-15 21:45"
 }
