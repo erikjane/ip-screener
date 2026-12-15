@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated": "2026-12-15 10:55",
+ "updated": "2026-12-15 11:05",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -69,35 +69,35 @@
    "ticker": "AQUA",
    "name": "Инарктика",
    "side": null,
-   "ratio": 5.1,
+   "ratio": 5.0,
    "buy_share": 52,
-   "change_pct": -1.01,
-   "range_pos": 55,
-   "price": 312.7,
-   "value_mln": 77.9,
-   "net_today_mln": 3.3,
-   "net30_mln": -35.3,
+   "change_pct": -1.11,
+   "range_pos": 51,
+   "price": 312.4,
+   "value_mln": 78.8,
+   "net_today_mln": 3.8,
+   "net30_mln": -34.9,
    "day_high": 315.6,
    "day_low": 309.1,
-   "time": "10:55",
-   "updated": "10:55"
+   "time": "11:05",
+   "updated": "11:05"
   },
   {
    "ticker": "MGNT",
    "name": "Магнит",
    "side": null,
-   "ratio": 3.8,
+   "ratio": 3.2,
    "buy_share": 53,
-   "change_pct": 0.06,
-   "range_pos": 55,
-   "price": 1697,
-   "value_mln": 667.0,
-   "net_today_mln": 39.9,
-   "net30_mln": -1789.8,
+   "change_pct": -0.77,
+   "range_pos": 30,
+   "price": 1683,
+   "value_mln": 708.6,
+   "net_today_mln": 37.9,
+   "net30_mln": -1791.8,
    "day_high": 1722,
    "day_low": 1666,
-   "time": "10:55",
-   "updated": "10:55"
+   "time": "11:05",
+   "updated": "11:05"
   }
  ]
 }
