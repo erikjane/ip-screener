@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated": "2026-12-15 07:05",
+ "updated": "2026-12-15 07:14",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -22,6 +22,113 @@
   "cooldown": 7
  },
  "norm_days": 25,
- "signals": [],
- "anomalies": []
+ "signals": [
+  {
+   "ticker": "FIXR",
+   "name": "Фикс Прайс",
+   "side": "buy",
+   "ratio": 4.7,
+   "buy_share": 60,
+   "change_pct": 1.8,
+   "range_pos": 97,
+   "price": 0.6271,
+   "value_mln": 61.4,
+   "net_today_mln": 8.8,
+   "net30_mln": -379.7,
+   "day_high": 0.6275,
+   "day_low": 0.6146,
+   "time": "07:10",
+   "updated": "07:15",
+   "first_time": "07:14",
+   "first_price": 0.6271,
+   "first_ratio": 4.7
+  }
+ ],
+ "anomalies": [
+  {
+   "ticker": "AQUA",
+   "name": "Инарктика",
+   "side": null,
+   "ratio": 26.9,
+   "buy_share": 52,
+   "change_pct": -1.55,
+   "range_pos": 49,
+   "price": 311,
+   "value_mln": 30.8,
+   "net_today_mln": 1.0,
+   "net30_mln": -37.6,
+   "day_high": 313,
+   "day_low": 309.1,
+   "time": "07:10",
+   "updated": "07:15"
+  },
+  {
+   "ticker": "MGNT",
+   "name": "Магнит",
+   "side": null,
+   "ratio": 7.6,
+   "buy_share": 56,
+   "change_pct": -0.88,
+   "range_pos": 27,
+   "price": 1681,
+   "value_mln": 68.6,
+   "net_today_mln": 6.9,
+   "net30_mln": -1822.8,
+   "day_high": 1696,
+   "day_low": 1675.5,
+   "time": "07:10",
+   "updated": "07:15"
+  },
+  {
+   "ticker": "VKCO",
+   "name": "ВК",
+   "side": null,
+   "ratio": 5.0,
+   "buy_share": 44,
+   "change_pct": -1.32,
+   "range_pos": 20,
+   "price": 235.3,
+   "value_mln": 321.1,
+   "net_today_mln": -31.6,
+   "net30_mln": -886.8,
+   "day_high": 238.95,
+   "day_low": 234.4,
+   "time": "07:10",
+   "updated": "07:15"
+  },
+  {
+   "ticker": "FIXR",
+   "name": "Фикс Прайс",
+   "side": "buy",
+   "ratio": 4.7,
+   "buy_share": 60,
+   "change_pct": 1.8,
+   "range_pos": 97,
+   "price": 0.6271,
+   "value_mln": 61.4,
+   "net_today_mln": 8.8,
+   "net30_mln": -379.7,
+   "day_high": 0.6275,
+   "day_low": 0.6146,
+   "time": "07:10",
+   "updated": "07:15"
+  },
+  {
+   "ticker": "ROSN",
+   "name": "Роснефть",
+   "side": null,
+   "ratio": 4.0,
+   "buy_share": 31,
+   "change_pct": -0.26,
+   "range_pos": 75,
+   "price": 322.55,
+   "value_mln": 85.3,
+   "net_today_mln": -31.9,
+   "net30_mln": 92.7,
+   "day_high": 323.4,
+   "day_low": 320,
+   "time": "07:10",
+   "updated": "07:15"
+  }
+ ]
 }
