@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated": "2026-12-15 11:15",
+ "updated": "2026-12-15 11:25",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -71,33 +71,33 @@
    "side": null,
    "ratio": 4.9,
    "buy_share": 52,
-   "change_pct": -1.27,
-   "range_pos": 43,
-   "price": 311.9,
-   "value_mln": 80.8,
-   "net_today_mln": 3.9,
+   "change_pct": -1.2,
+   "range_pos": 46,
+   "price": 312.1,
+   "value_mln": 81.0,
+   "net_today_mln": 4.0,
    "net30_mln": -34.7,
    "day_high": 315.6,
    "day_low": 309.1,
-   "time": "11:15",
-   "updated": "11:15"
+   "time": "11:25",
+   "updated": "11:25"
   },
   {
    "ticker": "MGNT",
    "name": "Магнит",
    "side": null,
-   "ratio": 3.9,
+   "ratio": 4.1,
    "buy_share": 50,
-   "change_pct": -2,
-   "range_pos": 14,
-   "price": 1662,
-   "value_mln": 878.2,
-   "net_today_mln": -0.4,
-   "net30_mln": -1830.1,
+   "change_pct": -1.8,
+   "range_pos": 19,
+   "price": 1665.5,
+   "value_mln": 930.8,
+   "net_today_mln": 2.1,
+   "net30_mln": -1827.5,
    "day_high": 1722,
    "day_low": 1652.5,
-   "time": "11:15",
-   "updated": "11:15"
+   "time": "11:25",
+   "updated": "11:25"
   }
  ]
 }
