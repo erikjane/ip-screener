@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated": "2026-12-15 22:55",
+ "updated": "2026-12-15 23:06",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -67,17 +67,17 @@
    "ticker": "SOFL",
    "name": "Софтлайн",
    "side": "buy",
-   "ratio": 4.4,
+   "ratio": 4.3,
    "buy_share": 48,
    "change_pct": 0.87,
    "range_pos": 57,
    "price": 53.14,
-   "value_mln": 170.6,
+   "value_mln": 170.7,
    "net_today_mln": -7.8,
    "net30_mln": -94.5,
    "day_high": 54.2,
    "day_low": 51.76,
-   "time": "22:55",
+   "time": "23:05",
    "updated": "13:05",
    "first_time": "13:05",
    "first_price": 53.78,
@@ -89,18 +89,18 @@
    "ticker": "SOFL",
    "name": "Софтлайн",
    "side": null,
-   "ratio": 4.4,
+   "ratio": 4.3,
    "buy_share": 48,
    "change_pct": 0.87,
    "range_pos": 57,
    "price": 53.14,
-   "value_mln": 170.6,
+   "value_mln": 170.7,
    "net_today_mln": -7.8,
    "net30_mln": -94.5,
    "day_high": 54.2,
    "day_low": 51.76,
-   "time": "22:55",
-   "updated": "22:56"
+   "time": "23:05",
+   "updated": "23:06"
   }
  ]
 }
