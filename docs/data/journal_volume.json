@@ -2004,9 +2004,9 @@
    "comment": "Объём ×6.3 нормы, покупатели 29%",
    "status": "открыт",
    "days": 5,
-   "last_price": 76.98,
+   "last_price": 76.99,
    "last_date": "2026-12-15",
-   "current_pct": 3.69,
+   "current_pct": 3.68,
    "processed": "2026-12-14",
    "best_close": 76.5,
    "trailing": true
@@ -2211,9 +2211,9 @@
    "comment": "Объём ×8.7 нормы, покупатели 65%",
    "status": "открыт",
    "days": 3,
-   "last_price": 534,
+   "last_price": 534.2,
    "last_date": "2026-12-15",
-   "current_pct": -1.44,
+   "current_pct": -1.4,
    "processed": "2026-12-14",
    "best_close": 543.6
   },
@@ -2393,9 +2393,9 @@
    "comment": "Объём ×4.3 нормы, покупатели 58%",
    "status": "открыт",
    "days": 2,
-   "last_price": 3247,
+   "last_price": 3245,
    "last_date": "2026-12-15",
-   "current_pct": 1.29,
+   "current_pct": 1.23,
    "processed": "2026-12-14",
    "best_close": 3289
   },
@@ -2417,9 +2417,9 @@
    "comment": "Объём ×3.3 нормы, покупатели 65%",
    "status": "открыт",
    "days": 2,
-   "last_price": 154.8,
+   "last_price": 154.86,
    "last_date": "2026-12-15",
-   "current_pct": 2.82,
+   "current_pct": 2.86,
    "processed": "2026-12-14",
    "best_close": 154.4
   },
@@ -2493,9 +2493,9 @@
    "comment": "Объём ×4.9 нормы, покупатели 41%",
    "status": "открыт",
    "days": 1,
-   "last_price": 0.1349,
+   "last_price": 0.135,
    "last_date": "2026-12-15",
-   "current_pct": 2.39,
+   "current_pct": 2.32,
    "processed": "2026-12-14",
    "best_close": 0.1312
   },
@@ -2517,9 +2517,9 @@
    "comment": "Объём ×4.9 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 233.9,
+   "last_price": 233.8,
    "last_date": "2026-12-15",
-   "current_pct": 3.61
+   "current_pct": 3.57
   },
   {
    "id": "2026-12-14-SOFL-buy-volume",
@@ -2539,9 +2539,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 62%",
    "status": "открыт",
    "days": 0,
-   "last_price": 53.1,
+   "last_price": 53.12,
    "last_date": "2026-12-15",
-   "current_pct": 4.32
+   "current_pct": 4.36
   },
   {
    "id": "2026-12-14-LPSB-sell-volume",
@@ -2619,5 +2619,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-15 20:15"
+ "updated": "2026-12-15 20:25"
 }
