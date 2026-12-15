@@ -930,14 +930,14 @@
    "comment": "Физлица нарастили шорт: -16 179 контр. (-34.8% позиции)",
    "opened": "2026-12-09",
    "entry": 5368.5,
-   "stop": 5293.341,
-   "days": 5,
+   "stop": 5315.033,
+   "days": 6,
    "stop_pct": -3.5,
-   "best": 5368.5,
-   "last_price": 5396,
-   "current_pct": 0.51,
-   "processed": "2026-12-14",
-   "last_date": "2026-12-14",
+   "best": 5390.5,
+   "last_price": 5390.5,
+   "current_pct": 0.41,
+   "processed": "2026-12-15",
+   "last_date": "2026-12-15",
    "trailing": true
   },
   {
@@ -960,14 +960,15 @@
    "comment": "Физлица нарастили лонг: +13 174 контр. (+20.0% позиции)",
    "opened": "2026-12-10",
    "entry": 33.47,
-   "stop": 35.094286,
-   "days": 4,
+   "stop": 33.6648,
+   "days": 5,
    "stop_pct": -4.9,
    "best": 33.2,
-   "last_price": 33.72,
-   "current_pct": -0.75,
-   "processed": "2026-12-14",
-   "last_date": "2026-12-14"
+   "last_price": 33.68,
+   "current_pct": -0.63,
+   "processed": "2026-12-15",
+   "last_date": "2026-12-15",
+   "trailing": true
   },
   {
    "ref_price": 280.52,
@@ -989,14 +990,15 @@
    "comment": "Физлица нарастили лонг: +1 001 контр. (+16.1% позиции)",
    "opened": "2026-12-10",
    "entry": 280.52,
-   "stop": 286.238214,
-   "days": 4,
+   "stop": 280.60422,
+   "days": 5,
    "stop_pct": -2.0,
    "best": 276.73,
-   "last_price": 277.2,
-   "current_pct": 1.18,
-   "processed": "2026-12-14",
-   "last_date": "2026-12-14"
+   "last_price": 277.25,
+   "current_pct": 1.17,
+   "processed": "2026-12-15",
+   "last_date": "2026-12-15",
+   "trailing": true
   },
   {
    "ref_price": 2205.5,
@@ -1019,13 +1021,13 @@
    "opened": "2026-12-11",
    "entry": 2012,
    "stop": 1946.321429,
-   "days": 3,
+   "days": 4,
    "stop_pct": -3.3,
    "best": 2012,
-   "last_price": 2002,
-   "current_pct": -0.5,
-   "processed": "2026-12-14",
-   "last_date": "2026-12-14"
+   "last_price": 2001,
+   "current_pct": -0.55,
+   "processed": "2026-12-15",
+   "last_date": "2026-12-15"
   },
   {
    "ref_price": 3261,
@@ -1048,13 +1050,13 @@
    "opened": "2026-12-11",
    "entry": 3261,
    "stop": 3123.321429,
-   "days": 3,
+   "days": 4,
    "stop_pct": -4.2,
    "best": 3289,
-   "last_price": 3256.5,
-   "current_pct": -0.14,
-   "processed": "2026-12-14",
-   "last_date": "2026-12-14"
+   "last_price": 3254,
+   "current_pct": -0.21,
+   "processed": "2026-12-15",
+   "last_date": "2026-12-15"
   },
   {
    "ref_price": 159.39,
@@ -1080,8 +1082,10 @@
    "days": 0,
    "stop_pct": -2.9,
    "best": 159,
-   "last_price": 159.49,
-   "current_pct": -0.31
+   "last_price": 159.33,
+   "current_pct": -0.21,
+   "processed": "2026-12-15",
+   "last_date": "2026-12-15"
   },
   {
    "ref_price": 138.4,
@@ -1107,11 +1111,13 @@
    "days": 0,
    "stop_pct": -6.9,
    "best": 138.5,
-   "last_price": 137.4,
-   "current_pct": -0.79
+   "last_price": 137.3,
+   "current_pct": -0.87,
+   "processed": "2026-12-15",
+   "last_date": "2026-12-15"
   }
  ],
- "updated_night": "2026-12-15 00:32",
+ "updated_night": "2026-12-15 18:32",
  "stats": {
   "total": 35,
   "open": 7,
