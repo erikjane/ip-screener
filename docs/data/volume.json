@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16 10:26",
+ "updated": "2026-12-16 10:36",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -28,18 +28,18 @@
    "ticker": "MBNK",
    "name": "МТС Банк",
    "side": null,
-   "ratio": 6.4,
-   "buy_share": 65,
-   "change_pct": 1.04,
-   "range_pos": 38,
-   "price": 874,
-   "value_mln": 32.9,
-   "net_today_mln": 9.9,
-   "net30_mln": -79.2,
+   "ratio": 5.7,
+   "buy_share": 68,
+   "change_pct": 1.21,
+   "range_pos": 46,
+   "price": 875.5,
+   "value_mln": 35.3,
+   "net_today_mln": 12.5,
+   "net30_mln": -76.6,
    "day_high": 886,
    "day_low": 866.5,
-   "time": "10:25",
-   "updated": "10:26"
+   "time": "10:35",
+   "updated": "10:36"
   }
  ]
 }
