@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:08",
+ "updated": "2026-12-16 07:06",
  "params": {
   "window": 3,
   "threshold": 10000,
@@ -15,27 +15,27 @@
   "start": "2026-12-10",
   "entry": 2238.3,
   "live": true,
-  "current": 0.81
+  "current": 0.65
  },
  "live": null,
- "total": 149.94,
- "live_return": -5.5,
+ "total": 149.54,
+ "live_return": -5.65,
  "maxdd": -16.1,
  "by_year": {
   "2023": 10.8,
   "2024": 53.8,
   "2025": 49.0,
-  "2026": -1.6
+  "2026": -1.8
  },
- "index_change": 2.9,
- "index": 2220.17,
+ "index_change": 3.1,
+ "index": 2223.72,
  "flips": [
   {
    "side": "short",
    "start": "2026-12-10",
    "entry": 2238.3,
    "live": true,
-   "current": 0.81
+   "current": 0.65
   },
   {
    "side": "long",
@@ -535,6 +535,20 @@
  ],
  "rows": [
   {
+   "date": "2026-12-16",
+   "intraday": true,
+   "net": 23200,
+   "d1": 497,
+   "d3": -4841,
+   "long": 98500,
+   "short": 75300,
+   "long_num": 4441,
+   "short_num": 2797,
+   "index": 2223.72,
+   "pos": -1,
+   "signal": null
+  },
+  {
    "date": "2026-12-15",
    "intraday": false,
    "net": 22703,
@@ -937,20 +951,6 @@
    "long_num": 4079,
    "short_num": 3194,
    "index": 2458.46,
-   "pos": -1,
-   "signal": null
-  },
-  {
-   "date": "2026-11-04",
-   "intraday": false,
-   "net": 25855,
-   "d1": 1587,
-   "d3": -9906,
-   "long": 100824,
-   "short": 74969,
-   "long_num": 3962,
-   "short_num": 3306,
-   "index": 2442.1,
    "pos": -1,
    "signal": null
   }
@@ -6090,6 +6090,11 @@
    "2026-12-15",
    149.94,
    -1
+  ],
+  [
+   "2026-12-16",
+   149.54,
+   -1
   ]
  ],
  "live_journal": {
@@ -6241,16 +6246,16 @@
     "result": -2.49
    }
   ],
-  "last_price": 222150,
-  "last_time": "23:50",
+  "last_price": 222400,
+  "last_time": "07:06",
   "contract_now": "MXZ6",
-  "current": -0.26,
-  "d3_now": -1768,
-  "snap_time": "23:50",
+  "current": -0.37,
+  "d3_now": -4841,
+  "snap_time": "07:05",
   "closed_return": -3.61,
-  "total_return": -3.86,
-  "updated": "2026-12-16 00:09",
+  "total_return": -3.96,
+  "updated": "2026-12-16 07:06",
   "blocked": null,
-  "d1_now": -7072
+  "d1_now": 497
  }
 }
