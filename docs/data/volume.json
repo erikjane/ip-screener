@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16 14:39",
+ "updated": "2026-12-16 14:49",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -22,24 +22,45 @@
   "cooldown": 7
  },
  "norm_days": 25,
- "signals": [],
+ "signals": [
+  {
+   "ticker": "MVID",
+   "name": "М.Видео",
+   "side": "buy",
+   "ratio": 3.1,
+   "buy_share": 65,
+   "change_pct": 4.26,
+   "range_pos": 69,
+   "price": 42.85,
+   "value_mln": 86.1,
+   "net_today_mln": 22.9,
+   "net30_mln": -46.4,
+   "day_high": 43.9,
+   "day_low": 40.55,
+   "time": "14:45",
+   "updated": "14:49",
+   "first_time": "14:49",
+   "first_price": 42.85,
+   "first_ratio": 3.1
+  }
+ ],
  "anomalies": [
   {
-   "ticker": "BTBR",
-   "name": "iВ2В-РТС",
-   "side": null,
+   "ticker": "MVID",
+   "name": "М.Видео",
+   "side": "buy",
    "ratio": 3.1,
-   "buy_share": 43,
-   "change_pct": 0.41,
-   "range_pos": 65,
-   "price": 137.81,
-   "value_mln": 37.3,
-   "net_today_mln": -5.2,
-   "net30_mln": 59.1,
-   "day_high": 138.75,
-   "day_low": 136.06,
-   "time": "14:35",
-   "updated": "14:39"
+   "buy_share": 65,
+   "change_pct": 4.26,
+   "range_pos": 69,
+   "price": 42.85,
+   "value_mln": 86.1,
+   "net_today_mln": 22.9,
+   "net30_mln": -46.4,
+   "day_high": 43.9,
+   "day_low": 40.55,
+   "time": "14:45",
+   "updated": "14:49"
   }
  ]
 }
