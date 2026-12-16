@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16 14:19",
+ "updated": "2026-12-16 14:29",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -30,16 +30,16 @@
    "side": null,
    "ratio": 3.4,
    "buy_share": 43,
-   "change_pct": 0.5,
-   "range_pos": 70,
-   "price": 137.94,
+   "change_pct": 0.43,
+   "range_pos": 66,
+   "price": 137.84,
    "value_mln": 37.2,
    "net_today_mln": -5.2,
-   "net30_mln": 59.0,
+   "net30_mln": 59.1,
    "day_high": 138.75,
    "day_low": 136.06,
-   "time": "14:15",
-   "updated": "14:19"
+   "time": "14:25",
+   "updated": "14:29"
   }
  ]
 }
