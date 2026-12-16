@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 20:37",
+ "updated": "2026-12-16 20:47",
  "params": {
   "window": 3,
   "threshold": 10000,
@@ -537,13 +537,13 @@
   {
    "date": "2026-12-16",
    "intraday": true,
-   "net": 19983,
-   "d1": -2720,
-   "d3": -8058,
-   "long": 91729,
-   "short": 71746,
-   "long_num": 4156,
-   "short_num": 2930,
+   "net": 20003,
+   "d1": -2700,
+   "d3": -8038,
+   "long": 91404,
+   "short": 71401,
+   "long_num": 4148,
+   "short_num": 2922,
    "index": 2230.35,
    "pos": -1,
    "signal": null
@@ -6272,16 +6272,16 @@
     "result": -0.24
    }
   ],
-  "last_price": 223425,
-  "last_time": "20:37",
+  "last_price": 223250,
+  "last_time": "20:47",
   "contract_now": "MXZ6",
-  "current": 0.6,
-  "d3_now": -8058,
-  "snap_time": "20:35",
+  "current": 0.52,
+  "d3_now": -8038,
+  "snap_time": "20:45",
   "closed_return": -3.84,
-  "total_return": -3.26,
-  "updated": "2026-12-16 20:37",
+  "total_return": -3.34,
+  "updated": "2026-12-16 20:48",
   "blocked": null,
-  "d1_now": -2720
+  "d1_now": -2700
  }
 }
