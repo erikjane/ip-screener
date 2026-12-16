@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16 07:16",
+ "updated": "2026-12-16 07:26",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -23,5 +23,23 @@
  },
  "norm_days": 25,
  "signals": [],
- "anomalies": []
+ "anomalies": [
+  {
+   "ticker": "SBER",
+   "name": "Сбербанк",
+   "side": null,
+   "ratio": 3.3,
+   "buy_share": 72,
+   "change_pct": 0.44,
+   "range_pos": 73,
+   "price": 278.23,
+   "value_mln": 365.2,
+   "net_today_mln": 162.3,
+   "net30_mln": -7992.7,
+   "day_high": 278.69,
+   "day_low": 276.96,
+   "time": "07:25",
+   "updated": "07:26"
+  }
+ ]
 }
