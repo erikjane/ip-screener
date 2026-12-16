@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16 10:06",
+ "updated": "2026-12-16 10:16",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -25,21 +25,21 @@
  "signals": [],
  "anomalies": [
   {
-   "ticker": "TATNP",
-   "name": "Татнефть-п",
+   "ticker": "MBNK",
+   "name": "МТС Банк",
    "side": null,
-   "ratio": 3.0,
-   "buy_share": 54,
-   "change_pct": 0.82,
-   "range_pos": 60,
-   "price": 531.5,
-   "value_mln": 126.1,
-   "net_today_mln": 11.0,
-   "net30_mln": 83.2,
-   "day_high": 534.2,
-   "day_low": 527.5,
-   "time": "10:05",
-   "updated": "10:06"
+   "ratio": 6.0,
+   "buy_share": 65,
+   "change_pct": 0.75,
+   "range_pos": 26,
+   "price": 871.5,
+   "value_mln": 30.6,
+   "net_today_mln": 9.0,
+   "net30_mln": -80.1,
+   "day_high": 886,
+   "day_low": 866.5,
+   "time": "10:15",
+   "updated": "10:16"
   }
  ]
 }
