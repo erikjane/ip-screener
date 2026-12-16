@@ -152,6 +152,14 @@ body.club #btnFull{display:inline-block}
 #posStats .kpi .v small{font-size:13px;font-weight:500;color:var(--muted);margin-left:6px}
 .learn .lnkrow+.lnkrow{margin-top:10px}
 @media(max-width:600px){.lnk{padding:6px 10px;font-size:12px}.attn{font-size:13px;padding:10px 12px}}
+/* Club layout for portfolio pages embedded in GetCourse. */
+body.club > header,
+body.club > main {
+  box-sizing: border-box;
+  max-width: 1140px;
+  margin-inline: 0 auto;
+  padding-inline: 12px;
+}
 </style>
 </head>
 <body>
@@ -198,6 +206,7 @@ body.club #btnFull{display:inline-block}
     <div class="card" style="margin-top:14px" id="stockCard"><h3>Акции</h3><div class="tw" id="stockTable" style="max-height:none"></div>
       <div class="fn">Цена — котировка Московской биржи на момент открытия страницы.<br>¹ Дивидендная доходность, полная доходность с учётом дивидендов и дивидендный рейтинг (0–100, выше — надёжнее) — данные Snowball.</div>
     </div>
+    <div class="card hide" style="margin-top:14px" id="fundCard"><h3>Фонды</h3><div class="tw" id="fundTable" style="max-height:none"></div></div>
     <div class="fn" id="sbNote2" style="margin-top:14px"></div>
   </section>
 
@@ -310,21 +319,26 @@ function msg(t){ $('#msg').innerHTML = t?`<div class="warn">${t}</div>`:''; }
 
 /* ===== разбор листов ===== */
 function hdrIdx(h, ...keys){ for(const k of keys){ const i=h.findIndex(x=>String(x||'').toLowerCase().startsWith(k.toLowerCase())); if(i>=0) return i; } return -1; }
+function assetKind(ticker, type, defaultKind='stock'){
+  const label=String(type||'').trim();
+  if(ticker.toUpperCase()==='LQDT'||/фонд|пиф|\betf\b/i.test(label)) return 'fund';
+  return /облиг/i.test(label)?'bond':defaultKind;
+}
 function parse(raw){
   const S=raw.sheets||{}; const p={updated:raw.updated};
   // Snowball по бумагам
   const sb={}; const SP=S['Сайт · позиции']||[];
   if(SP.length){ const h=SP[0]; const ix=k=>hdrIdx(h,k);
     const I={t:ix('Тикер'),n:ix('Название'),ct:ix('Тип купона'),val:ix('Стоимость'),ret:ix('Полная доходность'),got:ix('Получено'),fc:ix('Прогноз'),dy:ix('Доходность выплат'),y:ix('Доходность (Snowball)'),mat:ix('Погашение'),off:ix('Оферта'),rt:ix('Рейтинг'),dr:ix('Дивидендный'),pr:ix('Цена'),chg:ix('Изменение')};
-    for(const r of SP.slice(1)){ const t=String(r[I.t]||'').trim(); if(!t) continue;
+    for(const r of SP.slice(1)){ const t=String(r[I.t]||'').trim().toUpperCase(); if(!t) continue;
       sb[t]={name:r[I.n]||'', ctype:String(r[I.ct]||'').trim().toLowerCase(), val:num(r[I.val]), ret:num(r[I.ret]), got:num(r[I.got]), fc:num(r[I.fc]), dy:num(r[I.dy]), y:num(r[I.y]),
         mat:normDate(r[I.mat]), off:normDate(r[I.off]), rating:r[I.rt]||'', drate:num(r[I.dr]), price:num(r[I.pr]), chg:num(r[I.chg])}; } }
   p.sb=sb;
   // состав из «Портфель для гк»
   const G=S[CFG.sheets.gk]||[]; p.pos=[];
   if(G.length){ const h=G[0]; const iK=hdrIdx(h,'Вид'), iN=hdrIdx(h,'Название'), iT=hdrIdx(h,'Тикер'), iA=hdrIdx(h,'Средняя'), iQ=hdrIdx(h,'Кол-во'), iI=hdrIdx(h,'Вложено'), iS=hdrIdx(h,'Статус');
-    for(const r of G.slice(1)){ const t=String(r[iT]||'').trim(); const q=num(r[iQ]); if(!t||!(q>0)) continue;
-      const kind=iK>=0?(/облиг/i.test(String(r[iK]||''))?'bond':'stock'):(/^(RU|SU)/.test(t)?'bond':'stock');
+    for(const r of G.slice(1)){ const t=String(r[iT]||'').trim().toUpperCase(); const q=num(r[iQ]); if(!t||!(q>0)) continue;
+      const kind=assetKind(t,r[iK],iK<0&&/^(RU|SU)/.test(t)?'bond':'stock');
       p.pos.push({t, name:String(r[iN]||'').trim(), kind, q, avg:num(r[iA]), inv:num(r[iI]), status:String(r[iS]||'').trim(), sb:sb[t]||{}}); } }
   // итоги
   const Ig=S['Сайт · итоги']||[]; const it={}; p.contrib=[];
@@ -354,14 +368,14 @@ function parse(raw){
       const iOp=I.kind+1;
       for(const r of T.slice(hi+1)){ const t=String(r[I.t]||'').trim(), n=String(r[I.n]||'').trim(); const d=normDate(r[I.d]); if(!d||!(t||n)) continue;
         const op=String(r[iOp]||'').trim().toLowerCase(); const q=num(r[I.q]); if(!isFinite(q)||q===0) continue;
-        const kindTxt=String(r[I.kind]||'').toLowerCase(); const kind=/облиг/.test(kindTxt)?'bond':(/фонд/.test(kindTxt)?'fund':'stock');
+        const kind=assetKind(t,r[I.kind]);
         let price=num(r[I.p]); if(kind==='bond' && isFinite(price) && price<5) price*=100;
         const sell=/прод/.test(op)||(!op&&q<0);
         p.tx.push({t:t||n, name:n||t, kind, q:Math.abs(q), price, sum:Math.abs(num(r[I.sum])), d, op:op||(sell?'продажа':'покупка'), sell, cur:String(r[I.cur]||'').trim()}); } }
   } else if(T.length){ const h=T[0]; const iK=hdrIdx(h,'Актив'), iN=hdrIdx(h,'Наименование'), iT=hdrIdx(h,'Тикер'), iQ=hdrIdx(h,'Кол-во'), iP=hdrIdx(h,'Цена'), iS=hdrIdx(h,'Сумма'), iD=hdrIdx(h,'Дата');
     let cur=null;
     for(const r of T.slice(1)){ const t=String(r[iT]||'').trim();
-      if(t) cur={t, name:String(r[iN]||'').trim(), kind:/облиг/i.test(String(r[iK]||''))?'bond':'stock'};
+      if(t) cur={t, name:String(r[iN]||'').trim(), kind:assetKind(t,r[iK])};
       const q=num(r[iQ]); if(!cur||!(q>0)) continue;
       p.tx.push({...cur, q, price:num(r[iP]), sum:num(r[iS]), d:normDate(r[iD])}); } }
   // справочник облигаций
@@ -408,7 +422,7 @@ const fin = (...a) => { for(const v of a){ if(v==null||v==='') continue; const n
 async function issJson(u){ const r=await fetch(u); if(!r.ok) throw new Error('ISS '+r.status); return r.json(); }
 async function loadMarket(){
   const today0=iso(new Date());
-  const bonds=[...new Set(P.pos.filter(x=>x.kind==='bond').map(x=>x.t).concat(P.ref.filter(r=>!r.mat||r.mat>=today0).map(r=>r.t)))], stocks=P.pos.filter(x=>x.kind==='stock').map(x=>x.t);
+  const bonds=[...new Set(P.pos.filter(x=>x.kind==='bond').map(x=>x.t).concat(P.ref.filter(r=>!r.mat||r.mat>=today0).map(r=>r.t)))];
   const out={};
   const chunks=(a,n)=>{ const r=[]; for(let i=0;i<a.length;i+=n) r.push(a.slice(i,i+n)); return r; };
   for(const ch of chunks(bonds,10)){
@@ -420,11 +434,15 @@ async function loadMarket(){
       out[t]={cur:fu, price:fin(md.LAST,md.LCURRENTPRICE,md.MARKETPRICETODAY,md.MARKETPRICE,s.PREVPRICE), prev:fin(s.PREVPRICE), nkd:fin(s.ACCRUEDINT), face:fin(s.FACEVALUE)||1000,
         cpn:fin(s.COUPONVALUE), cpnPct:fin(s.COUPONPERCENT), nextCpn:okDate(s.NEXTCOUPON), period:fin(s.COUPONPERIOD), mat:okDate(s.MATDATE), offer,
         y:fin(y.EFFECTIVEYIELD,md.YIELD,s.YIELDATPREVWAPRICE), yDate:okDate(y.YIELDDATE), yType:String(y.YIELDDATETYPE||''), dur:fin(y.DURATION,md.DURATION)}; } }
-  for(const ch of chunks(stocks,10)){
-    const j=await issJson(`https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities.json?iss.meta=off&iss.only=securities,marketdata&securities=${ch.join(',')}`);
-    const S=issRows(j.securities), Md=issRows(j.marketdata);
-    for(const t of ch){ const s=S.find(r=>r.SECID===t)||{}; const md=Md.find(r=>r.SECID===t)||{};
-      const price=fin(md.LAST,md.LCURRENTPRICE,md.MARKETPRICE,s.PREVPRICE); if(isFinite(price)) out[t]={price, prev:fin(s.PREVPRICE)}; } }
+  for(const [kind,board] of [['stock','TQBR'],['fund','TQTF']]){
+    const tickers=P.pos.filter(x=>x.kind===kind).map(x=>x.t);
+    for(const ch of chunks(tickers,10)){
+      const j=await issJson(`https://iss.moex.com/iss/engines/stock/markets/shares/boards/${board}/securities.json?iss.meta=off&iss.only=securities,marketdata&securities=${ch.join(',')}`);
+      const S=issRows(j.securities), Md=issRows(j.marketdata);
+      for(const t of ch){ const s=S.find(r=>r.SECID===t)||{}; const md=Md.find(r=>r.SECID===t)||{};
+        const price=fin(md.LAST,md.LCURRENTPRICE,md.MARKETPRICE,s.PREVPRICE); if(isFinite(price)) out[t]={price, prev:fin(s.PREVPRICE)}; }
+    }
+  }
   // курсы валют для облигаций в валюте
   const curs=[...new Set(Object.values(out).map(m=>m.cur).concat(bonds.filter(t=>!out[t]).map(refCur)).filter(c=>c&&c!=='RUB'))];
   out.__fx={RUB:1};
@@ -525,8 +543,8 @@ function metrics(){
   const avgY=wy.reduce((s,x)=>s+x.y*x.val,0)/wy.reduce((s,x)=>s+x.val,0);
   const avgD=wd.reduce((s,x)=>s+x.dur*x.val,0)/wd.reduce((s,x)=>s+x.val,0);
   const by=k=>P.pos.filter(x=>x.kind==='bond'&&x.cat===k).reduce((s,x)=>s+x.val,0);
-  const sv=P.pos.filter(x=>x.kind==='stock').reduce((s,x)=>s+x.val,0);
-  return {today,invested,cur,profit,xirr:x,periods,bv,sv,avgY,avgD,ofz:by('ОФЗ'),corp:by('Корпоративные'),reg:by('Субфедеральные'),fxb:by('Валютные')};
+  const sumKind=kind=>P.pos.filter(x=>x.kind===kind&&isFinite(x.val)).reduce((s,x)=>s+x.val,0);
+  return {today,invested,cur,profit,xirr:x,periods,bv,sv:sumKind('stock'),fv:sumKind('fund'),avgY,avgD,ofz:by('ОФЗ'),corp:by('Корпоративные'),reg:by('Субфедеральные'),fxb:by('Валютные')};
 }
 function couponPlan(){ // события на 12 месяцев вперёд
   const today=iso(new Date()); const end=new Date(); end.setFullYear(end.getFullYear()+1); const e=iso(end);
@@ -547,7 +565,7 @@ function couponPlan(){ // события на 12 месяцев вперёд
 /* ===== отрисовка ===== */
 const charts={};
 function chart(id,cfgc){ if(charts[id]) charts[id].destroy(); charts[id]=new Chart(document.getElementById(id),cfgc); }
-const PAL=['#1F5CFF','#0F2042','#93AEFF','#B6F03A','#64748B','#CBD5E1'];
+const FUND_COLOR='#008C7A';
 Chart.defaults.font.family='Inter, system-ui, sans-serif'; Chart.defaults.color='#475569'; Chart.defaults.animation=false;
 function sortable(el, cols, rows, def){
   let key=def.k, dir=def.d;
@@ -597,7 +615,7 @@ function renderOverview(){ const m=M, it=P.it;
    <div class="card kpi hero"><div class="l">Текущая стоимость</div><div class="v">${fmt(m.cur)} ₽</div><div class="s">${P.pos.length} позиций${P.live?' · цены биржи':' · цены Snowball'}</div></div>
    <div class="card kpi"><div class="l">Внесено за весь период</div><div class="v">${fmt(m.invested)} ₽</div><div class="s">пополнения минус выводы</div></div>
    <div class="card kpi"><div class="l">Прибыль</div><div class="v ${cls(m.profit)}">${m.profit>0?'+':''}${fmt(m.profit)} ₽</div><div class="s">${fmtP(m.profit/m.invested*100)} к внесённому</div></div>
-   <div class="card kpi"><div class="l">Среднегодовая доходность (XIRR)</div><div class="v ${cls(m.xirr)}">${fmtP(m.xirr)}</div><div class="s">облигации ${fmt(m.bv/m.cur*100,0)}%${m.sv>0?' · акции '+fmt(m.sv/m.cur*100,0)+'%':(m.fxb>0?' · в т.ч. валютные '+fmt(m.fxb/m.cur*100,0)+'%':'')}</div></div>`;
+   <div class="card kpi"><div class="l">Среднегодовая доходность (XIRR)</div><div class="v ${cls(m.xirr)}">${fmtP(m.xirr)}</div><div class="s">облигации ${fmt(m.bv/m.cur*100,0)}%${m.sv>0?' · акции '+fmt(m.sv/m.cur*100,0)+'%':(m.fxb>0?' · в т.ч. валютные '+fmt(m.fxb/m.cur*100,0)+'%':'')}${m.fv>0?' · фонды '+fmt(m.fv/m.cur*100,0)+'%':''}</div></div>`;
   $('#kpis2').innerHTML=`
    <div class="card kpi"><div class="l">Получено купонов и дивидендов¹</div><div class="v">${fmt(it.got)} ₽</div><div class="s">за весь период</div></div>
    <div class="card kpi"><div class="l">Прогноз выплат на 12 месяцев¹</div><div class="v">${fmt(it.fc)} ₽</div><div class="s">${isFinite(it.fcY)?fmt(it.fcY,2)+'% к стоимости портфеля':''}</div></div>
@@ -606,8 +624,8 @@ function renderOverview(){ const m=M, it=P.it;
   $('#perf').innerHTML=`<table><tr><th class="l">Период</th><th>Портфель</th><th>${CFG.bench.code}</th><th>Разница</th></tr>`+
     m.periods.map(p=>`<tr><td class="l">${p.label}${p.sb?'¹':''}<div class="muted" style="font-size:11px">с ${ruDate(p.d0)}</div></td><td>${badge(p.port,fmtP(p.port))}</td><td>${IDX?fmtP(p.idx):'<span class="muted">загрузка…</span>'}</td><td>${IDX&&isFinite(p.alpha)?badge(p.alpha,fmtP(p.alpha)):'—'}</td></tr>`).join('')+'</table>';
   $('#perfNote').innerHTML=(P.contrib.length>1?'Портфель с даты открытия — доходность во времени по помесячной стоимости портфеля с поправкой на пополнения.':'Портфель с даты открытия — текущая стоимость к внесённым средствам (купоны реинвестируются и уже в стоимости).')+' XIRR — среднегодовая доходность с учётом дат взносов.<br>¹ За 12 месяцев и с начала года — расчёт Snowball с учётом выплат.';
-  const parts=[['ОФЗ',m.ofz],['Корпоративные облигации',m.corp],['Субфедеральные облигации',m.reg],['Валютные облигации',m.fxb],['Акции',m.sv],['Деньги',P.cash]].filter(x=>x[1]>0);
-  chart('chStruct',{type:'doughnut',data:{labels:parts.map(x=>x[0]),datasets:[{data:parts.map(x=>Math.round(x[1])),backgroundColor:PAL,borderWidth:2,borderColor:'#fff'}]},
+  const parts=[['ОФЗ',m.ofz,'#1F5CFF'],['Корпоративные облигации',m.corp,'#0F2042'],['Субфедеральные облигации',m.reg,'#93AEFF'],['Валютные облигации',m.fxb,'#B6F03A'],['Акции',m.sv,'#64748B'],['Фонды',m.fv,FUND_COLOR],['Деньги',P.cash,'#CBD5E1']].filter(x=>x[1]>0);
+  chart('chStruct',{type:'doughnut',data:{labels:parts.map(x=>x[0]),datasets:[{data:parts.map(x=>Math.round(x[1])),backgroundColor:parts.map(x=>x[2]),borderWidth:2,borderColor:'#fff'}]},
     options:{maintainAspectRatio:false,plugins:{legend:{position:'right'},tooltip:{callbacks:{label:c=>`${c.label}: ${fmt(c.raw)} ₽ (${fmt(c.raw/m.cur*100,1)}%)`}}}}});
   $('#structTbl').innerHTML='<table>'+parts.map(x=>`<tr><td class="l">${x[0]}</td><td>${fmt(x[1])} ₽</td><td>${fmt(x[1]/m.cur*100,1)}%</td></tr>`).join('')+'</table>';
   // купоны по месяцам
@@ -669,21 +687,28 @@ function renderPositions(){
     {k:'_rate',h:'Рейтинг¹',l:1,c:'c-rt',f:o=>esc(o._rate)},
     {k:'_ret',h:'Полная дох.¹',f:o=>isFinite(o._ret)?badge(o._ret,fmtP(o._ret)):'—'}
   ], bonds, {k:'share',d:-1});
-  $('#stockCard').classList.toggle('hide',!P.pos.some(x=>x.kind==='stock'));
-  const st=P.pos.filter(x=>x.kind==='stock').map(x=>Object.assign(x,{_ret:x.sb.ret,_dy:x.sb.dy,_dr:x.sb.drate}));
-  sortable($('#stockTable'),[
-    {k:'name',h:'Акция',l:1,c:'c-name',f:o=>`<b>${esc(o.name)}</b><span class="sub">${esc(o.t)}</span>`},
+  const nonBondCols=label=>[
+    {k:'name',h:label,l:1,c:'c-name',f:o=>`<b>${esc(o.name)}</b><span class="sub">${esc(o.t)}</span>`},
     {k:'status',h:'Статус',l:1,f:o=>stBadge(o.status)},
     {k:'q',h:'Шт',f:o=>fmt(o.q)},
     {k:'avg',h:'Ср. цена, ₽',f:o=>fmtPrice(o.avg)},
     {k:'price',h:'Цена, ₽',f:o=>fmtPrice(o.price)},
     {k:'chg',h:'Изм. цены',f:o=>badge(o.chg,fmtP(o.chg))},
     {k:'val',h:'Стоимость, ₽',f:o=>fmt(o.val)},
-    {k:'share',h:'Доля',f:o=>fmt(o.share,2)+'%'},
+    {k:'share',h:'Доля',f:o=>fmt(o.share,2)+'%'}
+  ];
+  const st=P.pos.filter(x=>x.kind==='stock').map(x=>Object.assign(x,{_ret:x.sb.ret,_dy:x.sb.dy,_dr:x.sb.drate}));
+  $('#stockCard').classList.toggle('hide',!st.length);
+  sortable($('#stockTable'),[...nonBondCols('Акция'),
     {k:'_dy',h:'Див. дох.¹',f:o=>isFinite(o._dy)?fmt(o._dy,2)+'%':'—'},
     {k:'_ret',h:'Полная дох.¹',f:o=>isFinite(o._ret)?badge(o._ret,fmtP(o._ret)):'—'},
     {k:'_dr',h:'Див. рейтинг¹',f:o=>isFinite(o._dr)?fmt(o._dr):'—'}
   ], st, {k:'share',d:-1});
+  const funds=P.pos.filter(x=>x.kind==='fund');
+  $('#fundCard').classList.toggle('hide',!funds.length);
+  sortable($('#fundTable'),[...nonBondCols('Фонд'),
+    {k:'_ret',h:'Полная дох.¹',f:o=>isFinite(o.sb.ret)?badge(o.sb.ret,fmtP(o.sb.ret)):'—'}
+  ], funds.map(x=>({...x,_ret:x.sb.ret})), {k:'share',d:-1});
   $('#sbNote2').textContent=sbLine();
 }
 function renderRef(){
@@ -744,17 +769,19 @@ function renderTx(){
      <div class="card kpi"><div class="l">Продажи</div><div class="v">${fmt(S(sells))} ₽</div><div class="s">${sells.length} сделок</div></div>
      <div class="card kpi"><div class="l">Бумаг в истории</div><div class="v">${new Set(tx.map(x=>x.t)).size}</div><div class="s">сейчас в портфеле ${P.pos.length}</div></div>`;
   } else {
-    const sum=S(tx), bs=S(tx.filter(x=>x.kind==='bond'));
+    const sum=S(tx), bs=S(tx.filter(x=>x.kind==='bond')), fs=S(tx.filter(x=>x.kind==='fund'));
     $('#txKpi').innerHTML=`
      <div class="card kpi hero"><div class="l">Покупок</div><div class="v">${tx.length}</div><div class="s">по текущим позициям</div></div>
      <div class="card kpi"><div class="l">Сумма покупок</div><div class="v">${fmt(sum)} ₽</div><div class="s">без НКД</div></div>
      <div class="card kpi"><div class="l">В облигации</div><div class="v">${fmt(bs)} ₽</div><div class="s">${fmt(bs/sum*100,0)}%</div></div>
-     <div class="card kpi"><div class="l">В акции (реинвестиция купонов)</div><div class="v">${fmt(sum-bs)} ₽</div><div class="s">${fmt((sum-bs)/sum*100,0)}%</div></div>`;
+     <div class="card kpi"><div class="l">В акции (реинвестиция купонов)</div><div class="v">${fmt(sum-bs-fs)} ₽</div><div class="s">${fmt((sum-bs-fs)/sum*100,0)}%</div></div>`
+     + (fs>0?`<div class="card kpi"><div class="l">В фонды</div><div class="v">${fmt(fs)} ₽</div><div class="s">${fmt(fs/sum*100,0)}%</div></div>`:'');
   }
   const months=[...new Set(tx.map(x=>x.d.slice(0,7)))].sort();
   const sm=f=>months.map(m=>Math.round(tx.filter(x=>f(x)&&x.d.slice(0,7)===m).reduce((s,x)=>s+(x.sum||0),0)));
   const ds=deals?[{label:'Покупки',data:sm(x=>!x.sell),backgroundColor:'#1F5CFF',borderRadius:3},{label:'Продажи',data:sm(x=>x.sell),backgroundColor:'#0F2042',borderRadius:3}]
-    :[{label:'Облигации',data:sm(x=>x.kind==='bond'),backgroundColor:'#1F5CFF',stack:'s',borderRadius:3},{label:'Акции',data:sm(x=>x.kind!=='bond'),backgroundColor:'#0F2042',stack:'s',borderRadius:3}];
+    :[{label:'Облигации',data:sm(x=>x.kind==='bond'),backgroundColor:'#1F5CFF',stack:'s',borderRadius:3},{label:'Акции',data:sm(x=>x.kind==='stock'),backgroundColor:'#0F2042',stack:'s',borderRadius:3}];
+  if(!deals&&tx.some(x=>x.kind==='fund')) ds.push({label:'Фонды',data:sm(x=>x.kind==='fund'),backgroundColor:FUND_COLOR,stack:'s',borderRadius:3});
   chart('chTx',{type:'bar',data:{labels:months.map(monLabel),datasets:ds},
     options:{maintainAspectRatio:false,plugins:{tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${fmt(c.raw)} ₽`}}},scales:{x:{stacked:!deals},y:{stacked:!deals,ticks:{callback:v=>fmt(v)}}}}});
   const q=($('#txQ').value||'').toLowerCase();
