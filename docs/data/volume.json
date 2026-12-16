@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16 08:36",
+ "updated": "2026-12-16 08:46",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -28,18 +28,18 @@
    "ticker": "TATNP",
    "name": "Татнефть-п",
    "side": null,
-   "ratio": 3.5,
-   "buy_share": 66,
-   "change_pct": 1.01,
-   "range_pos": 96,
-   "price": 532.5,
-   "value_mln": 58.5,
-   "net_today_mln": 17.0,
-   "net30_mln": 89.2,
-   "day_high": 532.7,
+   "ratio": 3.1,
+   "buy_share": 69,
+   "change_pct": 0.95,
+   "range_pos": 85,
+   "price": 532.2,
+   "value_mln": 59.8,
+   "net_today_mln": 22.7,
+   "net30_mln": 94.9,
+   "day_high": 533,
    "day_low": 527.5,
-   "time": "08:35",
-   "updated": "08:36"
+   "time": "08:45",
+   "updated": "08:46"
   }
  ]
 }
