@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 14:10",
+ "updated": "2026-12-16 14:20",
  "params": {
   "window": 3,
   "threshold": 10000,
@@ -9,17 +9,17 @@
   "alert_1d": 7500
  },
  "position": "short",
- "pending": null,
+ "pending": "long",
  "current": {
   "side": "short",
   "start": "2026-12-10",
   "entry": 2238.3,
   "live": true,
-  "current": 0.85
+  "current": 0.84
  },
  "live": null,
- "total": 150.04,
- "live_return": -5.46,
+ "total": 150.02,
+ "live_return": -5.47,
  "maxdd": -16.1,
  "by_year": {
   "2023": 10.8,
@@ -28,14 +28,14 @@
   "2026": -1.6
  },
  "index_change": 2.9,
- "index": 2219.28,
+ "index": 2219.41,
  "flips": [
   {
    "side": "short",
    "start": "2026-12-10",
    "entry": 2238.3,
    "live": true,
-   "current": 0.85
+   "current": 0.84
   },
   {
    "side": "long",
@@ -537,16 +537,16 @@
   {
    "date": "2026-12-16",
    "intraday": true,
-   "net": 18095,
-   "d1": -4608,
-   "d3": -9946,
-   "long": 97003,
-   "short": 78908,
-   "long_num": 4475,
-   "short_num": 2918,
-   "index": 2219.28,
+   "net": 17982,
+   "d1": -4721,
+   "d3": -10059,
+   "long": 96937,
+   "short": 78955,
+   "long_num": 4462,
+   "short_num": 2923,
+   "index": 2219.41,
    "pos": -1,
-   "signal": null
+   "signal": "long"
   },
   {
    "date": "2026-12-15",
@@ -6093,15 +6093,15 @@
   ],
   [
    "2026-12-16",
-   150.04,
+   150.02,
    -1
   ]
  ],
  "live_journal": {
-  "position": "short",
+  "position": "long",
   "contract": "MXZ6",
-  "entry": 221575,
-  "entry_time": "2026-12-09 12:55",
+  "entry": 222100,
+  "entry_time": "2026-12-16 14:20",
   "events": [
    {
     "time": "2026-11-12 09:00",
@@ -6195,6 +6195,23 @@
     "price": 221575,
     "contract": "MXZ6",
     "reason": "физлица за 3 дня нарастили лонг: +10 026 контр. (порог 10 000)"
+   },
+   {
+    "time": "2026-12-16 14:20",
+    "action": "Закрываем шорт MX",
+    "side": "short",
+    "price": 222100,
+    "contract": "MXZ6",
+    "result": -0.24,
+    "reason": "физлица за 3 дня нарастили шорт: -10 059 контр. (порог 10 000)"
+   },
+   {
+    "time": "2026-12-16 14:20",
+    "action": "Открываем лонг MX",
+    "side": "long",
+    "price": 222100,
+    "contract": "MXZ6",
+    "reason": "физлица за 3 дня нарастили шорт: -10 059 контр. (порог 10 000)"
    }
   ],
   "trades": [
@@ -6244,18 +6261,27 @@
     "close_time": "2026-12-09 12:55",
     "close_price": 221575,
     "result": -2.49
+   },
+   {
+    "side": "short",
+    "contract": "MXZ6",
+    "open_time": "2026-12-09 12:55",
+    "open_price": 221575,
+    "close_time": "2026-12-16 14:20",
+    "close_price": 222100,
+    "result": -0.24
    }
   ],
-  "last_price": 222000,
-  "last_time": "14:11",
+  "last_price": 222100,
+  "last_time": "14:21",
   "contract_now": "MXZ6",
-  "current": -0.19,
-  "d3_now": -9946,
-  "snap_time": "14:10",
-  "closed_return": -3.61,
-  "total_return": -3.79,
-  "updated": "2026-12-16 14:10",
+  "current": 0.0,
+  "d3_now": -10059,
+  "snap_time": "14:20",
+  "closed_return": -3.84,
+  "total_return": -3.84,
+  "updated": "2026-12-16 14:20",
   "blocked": null,
-  "d1_now": -4608
+  "d1_now": -4721
  }
 }

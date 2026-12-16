@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16 14:09",
+ "updated": "2026-12-16 14:19",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -28,18 +28,18 @@
    "ticker": "BTBR",
    "name": "iВ2В-РТС",
    "side": null,
-   "ratio": 3.5,
+   "ratio": 3.4,
    "buy_share": 43,
-   "change_pct": 0.55,
-   "range_pos": 72,
-   "price": 138,
-   "value_mln": 37.0,
+   "change_pct": 0.5,
+   "range_pos": 70,
+   "price": 137.94,
+   "value_mln": 37.2,
    "net_today_mln": -5.2,
    "net30_mln": 59.0,
    "day_high": 138.75,
    "day_low": 136.06,
-   "time": "14:05",
-   "updated": "14:09"
+   "time": "14:15",
+   "updated": "14:19"
   }
  ]
 }
