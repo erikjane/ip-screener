@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updated": "2026-12-17 12:38",
+ "updated": "2026-12-17 12:48",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -102,25 +102,45 @@
    "first_time": "10:38",
    "first_price": 158,
    "first_ratio": 3.2
+  },
+  {
+   "ticker": "ELFV",
+   "name": "ЭЛ5-Энерго",
+   "side": "buy",
+   "ratio": 16.5,
+   "buy_share": 62,
+   "change_pct": 4.69,
+   "range_pos": 61,
+   "price": 0.339,
+   "value_mln": 32.7,
+   "net_today_mln": 7.5,
+   "net30_mln": -12.4,
+   "day_high": 0.3506,
+   "day_low": 0.3212,
+   "time": "12:45",
+   "updated": "12:48",
+   "first_time": "12:48",
+   "first_price": 0.339,
+   "first_ratio": 16.5
   }
  ],
  "anomalies": [
   {
    "ticker": "ELFV",
    "name": "ЭЛ5-Энерго",
-   "side": null,
-   "ratio": 16.3,
-   "buy_share": 63,
-   "change_pct": 4.51,
-   "range_pos": 59,
-   "price": 0.3384,
-   "value_mln": 31.1,
-   "net_today_mln": 7.7,
-   "net30_mln": -12.2,
+   "side": "buy",
+   "ratio": 16.5,
+   "buy_share": 62,
+   "change_pct": 4.69,
+   "range_pos": 61,
+   "price": 0.339,
+   "value_mln": 32.7,
+   "net_today_mln": 7.5,
+   "net30_mln": -12.4,
    "day_high": 0.3506,
    "day_low": 0.3212,
-   "time": "12:35",
-   "updated": "12:38"
+   "time": "12:45",
+   "updated": "12:48"
   }
  ]
 }

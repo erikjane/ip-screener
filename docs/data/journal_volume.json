@@ -2110,9 +2110,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 6,
-   "last_price": 878.2,
+   "last_price": 880.6,
    "last_date": "2026-12-17",
-   "current_pct": 2.1,
+   "current_pct": 1.83,
    "processed": "2026-12-16",
    "best_close": 878.2,
    "trailing": true
@@ -2409,9 +2409,9 @@
    "comment": "Объём ×4.3 нормы, покупатели 58%",
    "status": "открыт",
    "days": 4,
-   "last_price": 3272,
+   "last_price": 3264.5,
    "last_date": "2026-12-17",
-   "current_pct": 2.07,
+   "current_pct": 1.84,
    "processed": "2026-12-16",
    "best_close": 3289
   },
@@ -2533,9 +2533,9 @@
    "comment": "Объём ×4.9 нормы, покупатели 65%",
    "status": "открыт",
    "days": 2,
-   "last_price": 241.75,
+   "last_price": 242,
    "last_date": "2026-12-17",
-   "current_pct": 7.09,
+   "current_pct": 7.2,
    "processed": "2026-12-16",
    "best_close": 236.05
   },
@@ -2557,9 +2557,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 62%",
    "status": "открыт",
    "days": 2,
-   "last_price": 55.08,
+   "last_price": 55.14,
    "last_date": "2026-12-17",
-   "current_pct": 8.21,
+   "current_pct": 8.33,
    "processed": "2026-12-16",
    "best_close": 55.66
   },
@@ -2631,9 +2631,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 43.65,
+   "last_price": 43.6,
    "last_date": "2026-12-17",
-   "current_pct": 1.87
+   "current_pct": 1.75
   },
   {
    "id": "2026-12-17-RNFT-buy-volume",
@@ -2653,14 +2653,36 @@
    "comment": "Объём ×5.0 нормы, покупатели 60%",
    "status": "открыт",
    "days": 0,
-   "last_price": 70.15,
+   "last_price": 70,
    "last_date": "2026-12-17",
-   "current_pct": 0.57
+   "current_pct": 0.36
+  },
+  {
+   "id": "2026-12-17-ELFV-buy-volume",
+   "strategy": "volume",
+   "ticker": "ELFV",
+   "name": "ЭЛ5-Энерго",
+   "side": "buy",
+   "opened": "2026-12-17",
+   "opened_at": "2026-12-17 12:48",
+   "entry": 0.339,
+   "stop": 0.319594,
+   "stop_pct": -5.7,
+   "target": null,
+   "ratio": 16.5,
+   "buy_share": 62,
+   "change_pct": 4.69,
+   "comment": "Объём ×16.5 нормы, покупатели 62%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 0.339,
+   "last_date": "2026-12-17",
+   "current_pct": 0.0
   }
  ],
  "stats": {
-  "total": 97,
-  "open": 10,
+  "total": 98,
+  "open": 11,
   "closed": 87,
   "win_rate": 33.3,
   "avg_result": -0.06,
@@ -2689,5 +2711,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-17 12:38"
+ "updated": "2026-12-17 12:48"
 }
