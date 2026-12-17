@@ -3141,7 +3141,7 @@
    "last_price": 69.05,
    "last_date": "2026-12-17",
    "days": 3,
-   "last_time": "23:38"
+   "last_time": "23:59"
   },
   {
    "id": "2026-12-14-DATA-sell-ta",
@@ -3167,7 +3167,7 @@
    "last_price": 88.72,
    "last_date": "2026-12-17",
    "days": 3,
-   "last_time": "23:38"
+   "last_time": "23:59"
   },
   {
    "id": "2026-12-14-OZON-sell-ta",
@@ -3216,11 +3216,11 @@
     "рост +7.3% за день — первый за 20 дней, объём ×4.1"
    ],
    "status": "открыт",
-   "current_pct": -1.53,
-   "last_price": 234.8,
+   "current_pct": -1.32,
+   "last_price": 235.3,
    "last_date": "2026-12-17",
    "days": 3,
-   "last_time": "23:38"
+   "last_time": "23:59"
   },
   {
    "id": "2026-12-15-IRAO-buy-ta",
@@ -3326,11 +3326,11 @@
     "бычья дивергенция (2026-11-25 → 2026-12-09)"
    ],
    "status": "открыт",
-   "current_pct": -0.06,
-   "last_price": 36.2,
+   "current_pct": -0.03,
+   "last_price": 36.21,
    "last_date": "2026-12-17",
    "days": 1,
-   "last_time": "23:38"
+   "last_time": "23:59"
   },
   {
    "id": "2026-12-16-AQUA-sell-ta",
@@ -3356,7 +3356,7 @@
    "last_price": 312.1,
    "last_date": "2026-12-17",
    "days": 1,
-   "last_time": "23:38"
+   "last_time": "23:59"
   },
   {
    "id": "2026-12-16-RENI-buy-ta",
@@ -3456,5 +3456,5 @@
   }
  },
  "updated_utc": "2026-12-16 21:09",
- "updated_live": "2026-12-17 23:38"
+ "updated_live": "2026-12-17 23:59"
 }
