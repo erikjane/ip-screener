@@ -2059,9 +2059,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 6,
-   "last_price": 245.2,
+   "last_price": 245.6,
    "last_date": "2026-12-17",
-   "current_pct": 2.31,
+   "current_pct": 2.15,
    "processed": "2026-12-16",
    "best_close": 244,
    "trailing": true
@@ -2110,9 +2110,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 6,
-   "last_price": 877.2,
+   "last_price": 875.8,
    "last_date": "2026-12-17",
-   "current_pct": 2.21,
+   "current_pct": 2.36,
    "processed": "2026-12-16",
    "best_close": 878.2,
    "trailing": true
@@ -2409,9 +2409,9 @@
    "comment": "Объём ×4.3 нормы, покупатели 58%",
    "status": "открыт",
    "days": 4,
-   "last_price": 3262,
+   "last_price": 3264,
    "last_date": "2026-12-17",
-   "current_pct": 1.76,
+   "current_pct": 1.82,
    "processed": "2026-12-16",
    "best_close": 3289
   },
@@ -2433,9 +2433,9 @@
    "comment": "Объём ×3.3 нормы, покупатели 65%",
    "status": "открыт",
    "days": 4,
-   "last_price": 157.76,
+   "last_price": 157.66,
    "last_date": "2026-12-17",
-   "current_pct": 4.78,
+   "current_pct": 4.72,
    "processed": "2026-12-16",
    "best_close": 155.44
   },
@@ -2533,9 +2533,9 @@
    "comment": "Объём ×4.9 нормы, покупатели 65%",
    "status": "открыт",
    "days": 2,
-   "last_price": 240.75,
+   "last_price": 240.2,
    "last_date": "2026-12-17",
-   "current_pct": 6.64,
+   "current_pct": 6.4,
    "processed": "2026-12-16",
    "best_close": 236.05
   },
@@ -2557,9 +2557,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 62%",
    "status": "открыт",
    "days": 2,
-   "last_price": 55.22,
+   "last_price": 55.2,
    "last_date": "2026-12-17",
-   "current_pct": 8.49,
+   "current_pct": 8.45,
    "processed": "2026-12-16",
    "best_close": 55.66
   },
@@ -2631,9 +2631,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 65%",
    "status": "открыт",
    "days": 0,
-   "last_price": 43.6,
+   "last_price": 43.65,
    "last_date": "2026-12-17",
-   "current_pct": 1.75
+   "current_pct": 1.87
   },
   {
    "id": "2026-12-17-RNFT-buy-volume",
@@ -2653,9 +2653,9 @@
    "comment": "Объём ×5.0 нормы, покупатели 60%",
    "status": "открыт",
    "days": 0,
-   "last_price": 69.9,
+   "last_price": 70,
    "last_date": "2026-12-17",
-   "current_pct": 0.22
+   "current_pct": 0.36
   },
   {
    "id": "2026-12-17-ELFV-buy-volume",
@@ -2675,9 +2675,9 @@
    "comment": "Объём ×16.5 нормы, покупатели 62%",
    "status": "открыт",
    "days": 0,
-   "last_price": 0.34,
+   "last_price": 0.3404,
    "last_date": "2026-12-17",
-   "current_pct": 0.29
+   "current_pct": 0.41
   }
  ],
  "stats": {
@@ -2711,5 +2711,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-17 13:08"
+ "updated": "2026-12-17 13:18"
 }
