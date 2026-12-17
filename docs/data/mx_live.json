@@ -199,15 +199,15 @@
    "result": 3.13
   }
  ],
- "last_price": 229250,
- "last_time": "12:28",
+ "last_price": 229625,
+ "last_time": "12:38",
  "contract_now": "MXH7",
- "current": 0.09,
- "d3_now": -10089,
- "snap_time": "12:25",
+ "current": 0.25,
+ "d3_now": -9899,
+ "snap_time": "12:35",
  "closed_return": -0.83,
- "total_return": -0.74,
- "updated": "2026-12-17 12:28",
+ "total_return": -0.58,
+ "updated": "2026-12-17 12:38",
  "blocked": null,
- "d1_now": -804
+ "d1_now": -614
 }
