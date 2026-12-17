@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updated": "2026-12-17 11:08",
+ "updated": "2026-12-17 11:18",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -104,23 +104,5 @@
    "first_ratio": 3.2
   }
  ],
- "anomalies": [
-  {
-   "ticker": "BAZA",
-   "name": "Базис",
-   "side": null,
-   "ratio": 3.3,
-   "buy_share": 87,
-   "change_pct": 1.47,
-   "range_pos": 64,
-   "price": 157.72,
-   "value_mln": 39.0,
-   "net_today_mln": 29.1,
-   "net30_mln": 16.0,
-   "day_high": 158.9,
-   "day_low": 155.6,
-   "time": "11:05",
-   "updated": "11:08"
-  }
- ]
+ "anomalies": []
 }
