@@ -2115,8 +2115,8 @@
     "пробой EMA200 292.22 вниз, 5 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 4.94,
-   "last_price": 273.5,
+   "current_pct": 4.96,
+   "last_price": 273.43,
    "last_date": "2026-12-17",
    "days": 17,
    "last_time": "23:38"
@@ -2285,8 +2285,8 @@
     "пробой EMA200 10.87 вниз, 3 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 3.78,
-   "last_price": 10.17,
+   "current_pct": 3.88,
+   "last_price": 10.16,
    "last_date": "2026-12-17",
    "days": 16,
    "last_time": "23:38"
@@ -2395,8 +2395,8 @@
     "рост +5.6% за день — первый за 20 дней, объём ×6.0"
    ],
    "status": "открыт",
-   "current_pct": 10.25,
-   "last_price": 840.8,
+   "current_pct": 10.04,
+   "last_price": 839.2,
    "last_date": "2026-12-17",
    "days": 15,
    "last_time": "23:38"
@@ -2421,8 +2421,8 @@
     "пробой EMA200 46.15 вниз, 2 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 4.13,
-   "last_price": 42.47,
+   "current_pct": 4.15,
+   "last_price": 42.46,
    "last_date": "2026-12-17",
    "days": 14,
    "last_time": "23:38"
@@ -2617,8 +2617,8 @@
     "у сопротивления 261.00 (2 касания, до уровня 1.6%)"
    ],
    "status": "открыт",
-   "current_pct": 5.61,
-   "last_price": 242.4,
+   "current_pct": 5.45,
+   "last_price": 242.8,
    "last_date": "2026-12-17",
    "days": 10,
    "last_time": "23:38"
@@ -2784,8 +2784,8 @@
     "рост +6.6% за день — первый за 20 дней, объём ×2.7"
    ],
    "status": "открыт",
-   "current_pct": -4.36,
-   "last_price": 172.0,
+   "current_pct": -4.7,
+   "last_price": 171.4,
    "last_date": "2026-12-17",
    "days": 8,
    "last_time": "23:38"
@@ -2810,7 +2810,7 @@
    ],
    "status": "открыт",
    "current_pct": -3.21,
-   "last_price": 233.55,
+   "last_price": 233.56,
    "last_date": "2026-12-17",
    "days": 8,
    "last_time": "23:38"
@@ -2921,8 +2921,8 @@
     "пробой поддержки 2233.25 2026-12-10 на объёме ×5.0"
    ],
    "status": "открыт",
-   "current_pct": 9.86,
-   "last_price": 1988.0,
+   "current_pct": 9.82,
+   "last_price": 1989.0,
    "last_date": "2026-12-17",
    "days": 7,
    "last_time": "23:38"
@@ -2946,8 +2946,8 @@
     "рост +7.0% за день — первый за 20 дней, объём ×5.0"
    ],
    "status": "открыт",
-   "current_pct": -2.22,
-   "last_price": 3188.5,
+   "current_pct": -2.48,
+   "last_price": 3180.0,
    "last_date": "2026-12-17",
    "days": 7,
    "last_time": "23:38"
@@ -3056,8 +3056,8 @@
     "бычья дивергенция (2026-12-02 → 2026-12-11)"
    ],
    "status": "открыт",
-   "current_pct": -1.63,
-   "last_price": 19.97,
+   "current_pct": -1.53,
+   "last_price": 19.99,
    "last_date": "2026-12-17",
    "days": 6,
    "last_time": "23:38"
@@ -3082,8 +3082,8 @@
     "пробой поддержки 5009.00 2026-12-11 на объёме ×1.9"
    ],
    "status": "открыт",
-   "current_pct": 2.07,
-   "last_price": 4779.0,
+   "current_pct": 2.05,
+   "last_price": 4780.0,
    "last_date": "2026-12-17",
    "days": 6,
    "last_time": "23:38"
@@ -3413,11 +3413,109 @@
    "closed": "2026-12-17",
    "close_price": 102.2472,
    "result_pct": -2.34
+  },
+  {
+   "id": "2026-12-17-FLOT-buy-ta",
+   "strategy": "ta",
+   "ticker": "FLOT",
+   "name": "FLOT",
+   "side": "buy",
+   "opened": "2026-12-17",
+   "opened_at": "2026-12-17 23:59",
+   "entry": 70.8,
+   "stop": 69.7851,
+   "target": 80.535,
+   "stop_pct": -1.4,
+   "target_pct": 13.7,
+   "rating": "⭐⭐",
+   "comment": "поддержка + дивергенция RSI",
+   "signals": [
+    "на поддержке 70.49 (2 касания, до уровня 0.4%)",
+    "бычья дивергенция (2026-12-08 → 2026-12-17)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 70.8,
+   "last_date": "2026-12-17",
+   "days": 0
+  },
+  {
+   "id": "2026-12-17-NVTK-buy-ta",
+   "strategy": "ta",
+   "ticker": "NVTK",
+   "name": "NVTK",
+   "side": "buy",
+   "opened": "2026-12-17",
+   "opened_at": "2026-12-17 23:59",
+   "entry": 912.1,
+   "stop": 894.762,
+   "target": 998.4,
+   "stop_pct": -1.9,
+   "target_pct": 9.5,
+   "rating": "⭐⭐",
+   "comment": "поддержка + дивергенция RSI",
+   "signals": [
+    "на поддержке 903.80 (2 касания, до уровня 0.9%)",
+    "бычья дивергенция (2026-12-08 → 2026-12-17)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 912.1,
+   "last_date": "2026-12-17",
+   "days": 0
+  },
+  {
+   "id": "2026-12-17-VTBR-sell-ta",
+   "strategy": "ta",
+   "ticker": "VTBR",
+   "name": "VTBR",
+   "side": "sell",
+   "opened": "2026-12-17",
+   "opened_at": "2026-12-17 23:59",
+   "entry": 53.05,
+   "stop": 53.9138,
+   "target": 49.4975,
+   "stop_pct": -1.6,
+   "target_pct": 6.7,
+   "rating": "⭐",
+   "comment": "сопротивление",
+   "signals": [
+    "у сопротивления 53.38 (3 касания, до уровня 0.6%)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 53.05,
+   "last_date": "2026-12-17",
+   "days": 0
+  },
+  {
+   "id": "2026-12-17-GMKN-sell-ta",
+   "strategy": "ta",
+   "ticker": "GMKN",
+   "name": "GMKN",
+   "side": "sell",
+   "opened": "2026-12-17",
+   "opened_at": "2026-12-17 23:59",
+   "entry": 101.96,
+   "stop": 104.3128,
+   "target": 95.66,
+   "stop_pct": -2.3,
+   "target_pct": 6.2,
+   "rating": "⭐",
+   "comment": "пробой поддержки",
+   "signals": [
+    "пробой поддержки 103.28 2026-12-17 на объёме ×2.0"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 101.96,
+   "last_date": "2026-12-17",
+   "days": 0
   }
  ],
  "stats": {
-  "total": 121,
-  "open": 17,
+  "total": 125,
+  "open": 21,
   "closed": 104,
   "win_rate": 13.5,
   "avg_result": -1.52,
@@ -3429,8 +3527,8 @@
   "win_rate_sell": 26.5,
   "by_strategy": {
    "ta": {
-    "total": 109,
-    "open": 12,
+    "total": 113,
+    "open": 16,
     "closed": 97,
     "win_rate": 13.4,
     "avg_result": -1.19,
@@ -3455,6 +3553,6 @@
    }
   }
  },
- "updated_utc": "2026-12-16 21:09",
+ "updated_utc": "2026-12-17 21:19",
  "updated_live": "2026-12-17 23:59"
 }
