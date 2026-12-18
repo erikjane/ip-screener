@@ -2401,10 +2401,10 @@
     "рост +5.6% за день — первый за 20 дней, объём ×6.0"
    ],
    "status": "открыт",
-   "current_pct": 10.18,
-   "last_price": 840.2,
+   "current_pct": 10.28,
+   "last_price": 841.0,
    "last_date": "2026-12-18",
-   "days": 14,
+   "days": 16,
    "last_time": "23:44"
   },
   {
@@ -2427,10 +2427,10 @@
     "пробой EMA200 46.15 вниз, 2 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 5.37,
-   "last_price": 41.92,
+   "current_pct": 5.35,
+   "last_price": 41.93,
    "last_date": "2026-12-18",
-   "days": 17,
+   "days": 13,
    "last_time": "23:44"
   },
   {
@@ -2623,8 +2623,8 @@
     "у сопротивления 261.00 (2 касания, до уровня 1.6%)"
    ],
    "status": "открыт",
-   "current_pct": 5.69,
-   "last_price": 242.2,
+   "current_pct": 5.76,
+   "last_price": 242.0,
    "last_date": "2026-12-18",
    "days": 11,
    "last_time": "23:44"
@@ -2790,8 +2790,8 @@
     "рост +6.6% за день — первый за 20 дней, объём ×2.7"
    ],
    "status": "открыт",
-   "current_pct": -6.67,
-   "last_price": 167.85,
+   "current_pct": -6.62,
+   "last_price": 167.95,
    "last_date": "2026-12-18",
    "days": 9,
    "last_time": "23:44"
@@ -2815,8 +2815,8 @@
     "рост +5.6% за день — первый за 20 дней, объём ×2.6"
    ],
    "status": "открыт",
-   "current_pct": -4.21,
-   "last_price": 231.13,
+   "current_pct": -4.25,
+   "last_price": 231.05,
    "last_date": "2026-12-18",
    "days": 9,
    "last_time": "23:44"
@@ -2927,8 +2927,8 @@
     "пробой поддержки 2233.25 2026-12-10 на объёме ×5.0"
    ],
    "status": "открыт",
-   "current_pct": 11.04,
-   "last_price": 1962.0,
+   "current_pct": 10.97,
+   "last_price": 1963.5,
    "last_date": "2026-12-18",
    "days": 8,
    "last_time": "23:44"
@@ -2952,8 +2952,8 @@
     "рост +7.0% за день — первый за 20 дней, объём ×5.0"
    ],
    "status": "открыт",
-   "current_pct": -2.59,
-   "last_price": 3176.5,
+   "current_pct": -2.61,
+   "last_price": 3176.0,
    "last_date": "2026-12-18",
    "days": 8,
    "last_time": "23:44"
@@ -3007,8 +3007,8 @@
     "RSI вышел из перепроданности (24 → 36, 2026-12-09)"
    ],
    "status": "открыт",
-   "current_pct": 2.13,
-   "last_price": 536.6,
+   "current_pct": 2.02,
+   "last_price": 536.0,
    "last_date": "2026-12-18",
    "days": 7,
    "last_time": "23:44"
@@ -3091,8 +3091,8 @@
     "пробой поддержки 5009.00 2026-12-11 на объёме ×1.9"
    ],
    "status": "открыт",
-   "current_pct": 2.6,
-   "last_price": 4753.0,
+   "current_pct": 2.62,
+   "last_price": 4752.0,
    "last_date": "2026-12-18",
    "days": 7,
    "last_time": "23:44"
@@ -3172,8 +3172,8 @@
     "пробой EMA200 91.97 вниз, 4 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 4.21,
-   "last_price": 86.52,
+   "current_pct": 4.25,
+   "last_price": 86.48,
    "last_date": "2026-12-18",
    "days": 4,
    "last_time": "23:44"
@@ -3225,8 +3225,8 @@
     "рост +7.3% за день — первый за 20 дней, объём ×4.1"
    ],
    "status": "открыт",
-   "current_pct": -3.0,
-   "last_price": 231.3,
+   "current_pct": -3.1,
+   "last_price": 231.05,
    "last_date": "2026-12-18",
    "days": 4,
    "last_time": "23:44"
@@ -3364,8 +3364,8 @@
     "пробой поддержки 316.40 2026-12-15 на объёме ×2.1"
    ],
    "status": "открыт",
-   "current_pct": 1.13,
-   "last_price": 306.2,
+   "current_pct": 1.16,
+   "last_price": 306.1,
    "last_date": "2026-12-18",
    "days": 2,
    "last_time": "23:44"
@@ -3500,8 +3500,8 @@
     "у сопротивления 53.38 (3 касания, до уровня 0.6%)"
    ],
    "status": "открыт",
-   "current_pct": 1.89,
-   "last_price": 52.045,
+   "current_pct": 1.98,
+   "last_price": 52.0,
    "last_date": "2026-12-18",
    "days": 1,
    "last_time": "23:44"
@@ -3530,11 +3530,111 @@
    "last_date": "2026-12-18",
    "days": 1,
    "last_time": "23:44"
+  },
+  {
+   "id": "2026-12-18-SOFL-buy-ta",
+   "strategy": "ta",
+   "ticker": "SOFL",
+   "name": "iСофтлайн",
+   "side": "buy",
+   "opened": "2026-12-18",
+   "opened_at": "2026-12-18 23:59",
+   "entry": 56.76,
+   "stop": 52.4799,
+   "target": 66.56,
+   "stop_pct": -7.5,
+   "target_pct": 17.3,
+   "rating": "⭐⭐⭐",
+   "comment": "пробой на объёме + дивергенция RSI",
+   "signals": [
+    "пробой сопротивления 53.01 2026-12-16 на объёме ×2.7",
+    "пробой сопротивления 55.95 2026-12-18 на объёме ×3.0",
+    "бычья дивергенция (2026-12-03 → 2026-12-09)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 56.76,
+   "last_date": "2026-12-18",
+   "days": 0
+  },
+  {
+   "id": "2026-12-18-FEES-sell-ta",
+   "strategy": "ta",
+   "ticker": "FEES",
+   "name": "Россети",
+   "side": "sell",
+   "opened": "2026-12-18",
+   "opened_at": "2026-12-18 23:59",
+   "entry": 0.0546,
+   "stop": 0.0561,
+   "target": 0.0437,
+   "stop_pct": -2.7,
+   "target_pct": 20.0,
+   "rating": "⭐⭐",
+   "comment": "сопротивление + ниже EMA200",
+   "signals": [
+    "у сопротивления 0.06 (2 касания, до уровня 1.7%)",
+    "пробой EMA200 0.06 вниз, 4 закрытия ниже"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 0.0546,
+   "last_date": "2026-12-18",
+   "days": 0
+  },
+  {
+   "id": "2026-12-18-AFLT-buy-ta",
+   "strategy": "ta",
+   "ticker": "AFLT",
+   "name": "Аэрофлот",
+   "side": "buy",
+   "opened": "2026-12-18",
+   "opened_at": "2026-12-18 23:59",
+   "entry": 32.08,
+   "stop": 31.7344,
+   "target": 33.545,
+   "stop_pct": -1.1,
+   "target_pct": 4.6,
+   "rating": "⭐⭐",
+   "comment": "поддержка + дивергенция RSI",
+   "signals": [
+    "на поддержке 32.05 (2 касания, до уровня 0.1%)",
+    "бычья дивергенция (2026-12-07 → 2026-12-18)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 32.08,
+   "last_date": "2026-12-18",
+   "days": 0
+  },
+  {
+   "id": "2026-12-18-SGZH-sell-ta",
+   "strategy": "ta",
+   "ticker": "SGZH",
+   "name": "Сегежа",
+   "side": "sell",
+   "opened": "2026-12-18",
+   "opened_at": "2026-12-18 23:59",
+   "entry": 0.618,
+   "stop": 0.6369,
+   "target": 0.4944,
+   "stop_pct": -3.1,
+   "target_pct": 20.0,
+   "rating": "⭐",
+   "comment": "пробой поддержки",
+   "signals": [
+    "пробой поддержки 0.63 2026-12-18 на объёме ×3.1"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 0.618,
+   "last_date": "2026-12-18",
+   "days": 0
   }
  ],
  "stats": {
-  "total": 125,
-  "open": 16,
+  "total": 129,
+  "open": 20,
   "closed": 109,
   "win_rate": 14.7,
   "avg_result": -1.42,
@@ -3546,8 +3646,8 @@
   "win_rate_sell": 30.6,
   "by_strategy": {
    "ta": {
-    "total": 113,
-    "open": 11,
+    "total": 117,
+    "open": 15,
     "closed": 102,
     "win_rate": 14.7,
     "avg_result": -1.1,
@@ -3572,6 +3672,6 @@
    }
   }
  },
- "updated_utc": "2026-12-17 21:19",
+ "updated_utc": "2026-12-18 21:15",
  "updated_live": "2026-12-18 23:44"
 }
