@@ -2059,9 +2059,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 7,
-   "last_price": 241,
+   "last_price": 240.8,
    "last_date": "2026-12-18",
-   "current_pct": 3.98,
+   "current_pct": 4.06,
    "processed": "2026-12-17",
    "best_close": 242.8,
    "trailing": true
@@ -2110,9 +2110,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 7,
-   "last_price": 834.2,
+   "last_price": 834.6,
    "last_date": "2026-12-18",
-   "current_pct": 7.0,
+   "current_pct": 6.96,
    "processed": "2026-12-17",
    "best_close": 847.6,
    "trailing": true
@@ -2519,9 +2519,9 @@
    "comment": "Объём ×4.9 нормы, покупатели 41%",
    "status": "открыт",
    "days": 4,
-   "last_price": 0.137,
+   "last_price": 0.1365,
    "last_date": "2026-12-18",
-   "current_pct": 0.87,
+   "current_pct": 1.23,
    "processed": "2026-12-17",
    "best_close": 0.1312
   },
@@ -2543,9 +2543,9 @@
    "comment": "Объём ×4.9 нормы, покупатели 65%",
    "status": "открыт",
    "days": 3,
-   "last_price": 233.55,
+   "last_price": 234.2,
    "last_date": "2026-12-18",
-   "current_pct": 3.46,
+   "current_pct": 3.74,
    "processed": "2026-12-17",
    "best_close": 236.05
   },
@@ -2567,9 +2567,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 62%",
    "status": "открыт",
    "days": 3,
-   "last_price": 54.44,
+   "last_price": 54.2,
    "last_date": "2026-12-18",
-   "current_pct": 6.95,
+   "current_pct": 6.48,
    "processed": "2026-12-17",
    "best_close": 55.66
   },
@@ -2591,9 +2591,9 @@
    "comment": "Объём ×5.2 нормы, покупатели 38%",
    "status": "открыт",
    "days": 3,
-   "last_price": 60.35,
+   "last_price": 60.4,
    "last_date": "2026-12-18",
-   "current_pct": 24.47,
+   "current_pct": 24.41,
    "processed": "2026-12-17",
    "best_close": 60.55
   },
@@ -2641,9 +2641,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 65%",
    "status": "открыт",
    "days": 1,
-   "last_price": 42.5,
+   "last_price": 42.4,
    "last_date": "2026-12-18",
-   "current_pct": -0.82,
+   "current_pct": -1.05,
    "processed": "2026-12-17",
    "best_close": 42.85
   },
@@ -2691,9 +2691,9 @@
    "comment": "Объём ×16.5 нормы, покупатели 62%",
    "status": "открыт",
    "days": 0,
-   "last_price": 0.3354,
+   "last_price": 0.335,
    "last_date": "2026-12-18",
-   "current_pct": -1.06
+   "current_pct": -1.18
   },
   {
    "id": "2026-12-17-TRMK-buy-volume",
@@ -2713,9 +2713,9 @@
    "comment": "Объём ×4.8 нормы, покупатели 60%",
    "status": "открыт",
    "days": 0,
-   "last_price": 53.72,
+   "last_price": 54,
    "last_date": "2026-12-18",
-   "current_pct": 0.6
+   "current_pct": 1.12
   },
   {
    "id": "2026-12-17-UGLD-sell-volume",
@@ -2735,14 +2735,36 @@
    "comment": "Объём ×3.1 нормы, покупатели 41%",
    "status": "открыт",
    "days": 0,
-   "last_price": 0.527,
+   "last_price": 0.5274,
    "last_date": "2026-12-18",
-   "current_pct": 3.16
+   "current_pct": 3.09
+  },
+  {
+   "id": "2026-12-18-FLOT-sell-volume",
+   "strategy": "volume",
+   "ticker": "FLOT",
+   "name": "Совкомфлот",
+   "side": "sell",
+   "opened": "2026-12-18",
+   "opened_at": "2026-12-18 08:33",
+   "entry": 69.62,
+   "stop": 71.38515,
+   "stop_pct": -2.5,
+   "target": null,
+   "ratio": 3.1,
+   "buy_share": 28,
+   "change_pct": -1.67,
+   "comment": "Объём ×3.1 нормы, покупатели 28%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 69.62,
+   "last_date": "2026-12-18",
+   "current_pct": 0.0
   }
  ],
  "stats": {
-  "total": 100,
-  "open": 10,
+  "total": 101,
+  "open": 11,
   "closed": 90,
   "win_rate": 34.4,
   "avg_result": -0.04,
@@ -2771,5 +2793,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-18 08:23"
+ "updated": "2026-12-18 08:33"
 }
