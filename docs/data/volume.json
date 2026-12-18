@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updated": "2026-12-18 07:13",
+ "updated": "2026-12-18 07:23",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -23,5 +23,40 @@
  },
  "norm_days": 25,
  "signals": [],
- "anomalies": []
+ "anomalies": [
+  {
+   "ticker": "TATNP",
+   "name": "Татнефть-п",
+   "side": null,
+   "ratio": 5.9,
+   "buy_share": 55,
+   "change_pct": 0.69,
+   "range_pos": 98,
+   "price": 543,
+   "value_mln": 35.8,
+   "net_today_mln": 3.2,
+   "net30_mln": 147.5,
+   "day_high": 543.2,
+   "day_low": 531.6,
+   "time": "07:20",
+   "updated": "07:23"
+  },
+  {
+   "ticker": "POSI",
+   "name": "Positive Technologies",
+   "side": null,
+   "ratio": 3.0,
+   "buy_share": 87,
+   "change_pct": 0.73,
+   "range_pos": 59,
+   "price": 1270.2,
+   "value_mln": 44.8,
+   "net_today_mln": 32.7,
+   "net30_mln": 271.9,
+   "day_high": 1277,
+   "day_low": 1260.4,
+   "time": "07:20",
+   "updated": "07:23"
+  }
+ ]
 }
