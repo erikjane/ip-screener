@@ -2059,9 +2059,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 8,
-   "last_price": 241.4,
+   "last_price": 241,
    "last_date": "2026-12-21",
-   "current_pct": 3.82,
+   "current_pct": 3.98,
    "processed": "2026-12-18",
    "best_close": 242,
    "trailing": true
@@ -2110,9 +2110,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 8,
-   "last_price": 817.4,
+   "last_price": 817.8,
    "last_date": "2026-12-21",
-   "current_pct": 8.87,
+   "current_pct": 8.83,
    "processed": "2026-12-18",
    "best_close": 825.2,
    "trailing": true
@@ -2519,9 +2519,9 @@
    "comment": "Объём ×4.9 нормы, покупатели 41%",
    "status": "открыт",
    "days": 5,
-   "last_price": 0.1334,
+   "last_price": 0.1331,
    "last_date": "2026-12-21",
-   "current_pct": 3.47,
+   "current_pct": 3.69,
    "processed": "2026-12-18",
    "best_close": 0.1312,
    "trailing": true
@@ -2544,9 +2544,9 @@
    "comment": "Объём ×4.9 нормы, покупатели 65%",
    "status": "открыт",
    "days": 4,
-   "last_price": 228.55,
+   "last_price": 229.65,
    "last_date": "2026-12-21",
-   "current_pct": 1.24,
+   "current_pct": 1.73,
    "processed": "2026-12-18",
    "best_close": 236.05
   },
@@ -2568,9 +2568,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 62%",
    "status": "открыт",
    "days": 4,
-   "last_price": 57.1,
+   "last_price": 57.32,
    "last_date": "2026-12-21",
-   "current_pct": 12.18,
+   "current_pct": 12.61,
    "processed": "2026-12-18",
    "best_close": 56.76
   },
@@ -2642,9 +2642,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 65%",
    "status": "открыт",
    "days": 2,
-   "last_price": 41.9,
+   "last_price": 41.8,
    "last_date": "2026-12-21",
-   "current_pct": -2.22,
+   "current_pct": -2.45,
    "processed": "2026-12-18",
    "best_close": 42.85
   },
@@ -2720,9 +2720,9 @@
    "comment": "Объём ×4.8 нормы, покупатели 60%",
    "status": "открыт",
    "days": 1,
-   "last_price": 52.4,
+   "last_price": 52.56,
    "last_date": "2026-12-21",
-   "current_pct": -1.87,
+   "current_pct": -1.57,
    "processed": "2026-12-18",
    "best_close": 53.4
   },
@@ -2744,9 +2744,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 41%",
    "status": "открыт",
    "days": 1,
-   "last_price": 0.5267,
+   "last_price": 0.5266,
    "last_date": "2026-12-21",
-   "current_pct": 3.22,
+   "current_pct": 3.23,
    "processed": "2026-12-18",
    "best_close": 0.532
   },
@@ -2794,14 +2794,36 @@
    "comment": "Объём ×3.2 нормы, покупатели 35%",
    "status": "открыт",
    "days": 0,
-   "last_price": 0.592,
+   "last_price": 0.5955,
    "last_date": "2026-12-21",
-   "current_pct": 5.36
+   "current_pct": 4.8
+  },
+  {
+   "id": "2026-12-21-MTLR-sell-volume",
+   "strategy": "volume",
+   "ticker": "MTLR",
+   "name": "Мечел",
+   "side": "sell",
+   "opened": "2026-12-21",
+   "opened_at": "2026-12-21 07:28",
+   "entry": 34.26,
+   "stop": 35.2956,
+   "stop_pct": -3.0,
+   "target": null,
+   "ratio": 4.6,
+   "buy_share": 33,
+   "change_pct": -2.42,
+   "comment": "Объём ×4.6 нормы, покупатели 33%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 34.26,
+   "last_date": "2026-12-21",
+   "current_pct": 0.0
   }
  ],
  "stats": {
-  "total": 102,
-  "open": 10,
+  "total": 103,
+  "open": 11,
   "closed": 92,
   "win_rate": 33.7,
   "avg_result": -0.13,
@@ -2830,5 +2852,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-21 07:18"
+ "updated": "2026-12-21 07:28"
 }
