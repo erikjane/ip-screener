@@ -2059,9 +2059,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 8,
-   "last_price": 235.4,
+   "last_price": 235.2,
    "last_date": "2026-12-21",
-   "current_pct": 6.22,
+   "current_pct": 6.29,
    "processed": "2026-12-18",
    "best_close": 242,
    "trailing": true
@@ -2110,9 +2110,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 41%",
    "status": "открыт",
    "days": 8,
-   "last_price": 780,
+   "last_price": 779.4,
    "last_date": "2026-12-21",
-   "current_pct": 13.04,
+   "current_pct": 13.11,
    "processed": "2026-12-18",
    "best_close": 825.2,
    "trailing": true
@@ -2519,9 +2519,9 @@
    "comment": "Объём ×4.9 нормы, покупатели 41%",
    "status": "открыт",
    "days": 5,
-   "last_price": 0.1305,
+   "last_price": 0.1302,
    "last_date": "2026-12-21",
-   "current_pct": 5.57,
+   "current_pct": 5.79,
    "processed": "2026-12-18",
    "best_close": 0.1312,
    "trailing": true
@@ -2572,9 +2572,9 @@
    "comment": "Объём ×3.0 нормы, покупатели 62%",
    "status": "открыт",
    "days": 4,
-   "last_price": 56.5,
+   "last_price": 56.3,
    "last_date": "2026-12-21",
-   "current_pct": 11.0,
+   "current_pct": 10.61,
    "processed": "2026-12-18",
    "best_close": 56.76
   },
@@ -2596,9 +2596,9 @@
    "comment": "Объём ×5.2 нормы, покупатели 38%",
    "status": "открыт",
    "days": 4,
-   "last_price": 54,
+   "last_price": 53.55,
    "last_date": "2026-12-21",
-   "current_pct": 32.42,
+   "current_pct": 32.98,
    "processed": "2026-12-18",
    "best_close": 58.75
   },
@@ -2756,9 +2756,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 41%",
    "status": "открыт",
    "days": 1,
-   "last_price": 0.5067,
+   "last_price": 0.506,
    "last_date": "2026-12-21",
-   "current_pct": 6.89,
+   "current_pct": 7.02,
    "processed": "2026-12-18",
    "best_close": 0.532
   },
@@ -2806,9 +2806,9 @@
    "comment": "Объём ×3.2 нормы, покупатели 35%",
    "status": "открыт",
    "days": 0,
-   "last_price": 0.5685,
+   "last_price": 0.568,
    "last_date": "2026-12-21",
-   "current_pct": 9.11
+   "current_pct": 9.19
   },
   {
    "id": "2026-12-21-MTLR-sell-volume",
@@ -2828,9 +2828,9 @@
    "comment": "Объём ×4.6 нормы, покупатели 33%",
    "status": "открыт",
    "days": 0,
-   "last_price": 33.4,
+   "last_price": 33.37,
    "last_date": "2026-12-21",
-   "current_pct": 2.51
+   "current_pct": 2.6
   },
   {
    "id": "2026-12-21-DIAS-buy-volume",
@@ -2876,9 +2876,9 @@
    "comment": "Объём ×21.2 нормы, покупатели 42%",
    "status": "открыт",
    "days": 0,
-   "last_price": 124.2,
+   "last_price": 124.56,
    "last_date": "2026-12-21",
-   "current_pct": 1.65
+   "current_pct": 1.36
   },
   {
    "id": "2026-12-21-BSPB-sell-volume",
@@ -2898,9 +2898,9 @@
    "comment": "Объём ×3.2 нормы, покупатели 25%",
    "status": "открыт",
    "days": 0,
-   "last_price": 227.05,
+   "last_price": 227.03,
    "last_date": "2026-12-21",
-   "current_pct": -0.29
+   "current_pct": -0.28
   },
   {
    "id": "2026-12-21-MTLRP-sell-volume",
@@ -2920,9 +2920,9 @@
    "comment": "Объём ×8.3 нормы, покупатели 40%",
    "status": "открыт",
    "days": 0,
-   "last_price": 30.5,
+   "last_price": 30.4,
    "last_date": "2026-12-21",
-   "current_pct": 0.0
+   "current_pct": 0.33
   },
   {
    "id": "2026-12-21-UNAC-sell-volume",
@@ -2968,9 +2968,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 29%",
    "status": "открыт",
    "days": 0,
-   "last_price": 6.05,
+   "last_price": 6.06,
    "last_date": "2026-12-21",
-   "current_pct": 0.17
+   "current_pct": 0.0
   },
   {
    "id": "2026-12-21-AQUA-sell-volume",
@@ -2990,9 +2990,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 32%",
    "status": "открыт",
    "days": 0,
-   "last_price": 292.6,
+   "last_price": 292,
    "last_date": "2026-12-21",
-   "current_pct": -0.21
+   "current_pct": 0.0
   },
   {
    "id": "2026-12-21-IVAT-sell-volume",
@@ -3012,9 +3012,9 @@
    "comment": "Объём ×3.2 нормы, покупатели 41%",
    "status": "открыт",
    "days": 0,
-   "last_price": 44.55,
+   "last_price": 44.5,
    "last_date": "2026-12-21",
-   "current_pct": 2.73
+   "current_pct": 2.84
   }
  ],
  "stats": {
@@ -3048,5 +3048,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-21 21:30"
+ "updated": "2026-12-21 21:39"
 }
