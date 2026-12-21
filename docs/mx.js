@@ -1,4 +1,4 @@
-// Вкладка «MX против физлиц»: позиция всегда против физлиц, переворот при изменении их позиции за 3 дня ≥ порога.
+// Вкладка «MX против физлиц»: позиция всегда против физлиц, переворот при изменении их позиции за 1 или 3 дня ≥ порога.
 (function () {
   const f = (x, d) => x == null ? "—" : Number(x).toLocaleString("ru-RU", { minimumFractionDigits: d ?? 0, maximumFractionDigits: d ?? 0 });
   const sg = (x, d) => x == null ? "—" : (x > 0 ? "+" : x < 0 ? "−" : "") + f(Math.abs(x), d ?? 0);
@@ -43,7 +43,7 @@
     const prog = Math.min(100, Math.abs(d3 || 0) / P.threshold * 100);
     const AL = P.alert_1d || 7500, d1 = L.d1_now ?? last.d1, hot = Math.abs(d1 || 0) >= AL;
     const d1card = ["Физлица за день", `<span class="${cl(d1)}">${sg(d1)}</span>` +
-      (hot ? `<div class="alert1d">⚠ резкий сдвиг: физлица ${d1 > 0 ? "покупают" : "продают"} индекс — возможен разворот${L.position ? ", оцените ручной выход" : ""}</div>`
+      (Math.abs(d1) >= P.threshold ? `<div class="nm">Дневной сигнал на ${d1 > 0 ? "шорт" : "лонг"}</div>` : hot ? `<div class="alert1d">⚠ резкий сдвиг: физлица ${d1 > 0 ? "покупают" : "продают"} индекс — возможен разворот${L.position ? ", оцените ручной выход" : ""}</div>`
            : `<div class="nm">внимание при ±${f(AL)} контр. за день</div>`), false, hot];
     document.getElementById("mx-events").innerHTML = events(L, 50);
     const top = document.getElementById("mx-events-top"); if (top) top.innerHTML = events(L, 4);
@@ -52,7 +52,7 @@
       ["Позиция сейчас", `${pos(L.position)}<div class="nm" style="margin-top:6px">${L.position ? `${L.contract || ""} с ${tm(L.entry_time)}` : "после ручного выхода — вход по следующему сигналу"}</div>`, true],
       ["Вход → цена сейчас", `${f(L.entry)} → ${f(L.last_price)}<div class="nm" style="margin-top:6px">на ${L.last_time || ""}</div>`, true],
       ["Текущая сделка", `<span class="${cl(L.current)}">${pc(L.current)}</span>${L.position && window.ipCloseBtn ? `<div style="font-size:13px">${window.ipCloseBtn("mx", L.entry_time, L.last_price, L.contract)}</div>` : ""}`],
-      ["Физлица за 3 дня", `<span class="${cl(d3)}">${sg(d3)}</span><div style="height:6px;background:#E2E8F0;border-radius:3px;margin-top:8px;overflow:hidden"><i style="display:block;height:100%;width:${prog}%;background:${prog >= 100 ? "#DC2626" : "#1F5CFF"}"></i></div><div class="nm">${L.position ? `переворот при ${d3 >= 0 ? "+" : "−"}${f(P.threshold)}` : `вход при ±${f(P.threshold)}`} · на ${L.snap_time || ""}</div>`],
+      ["Физлица за 3 дня", `<span class="${cl(d3)}">${sg(d3)}</span><div style="height:6px;background:#E2E8F0;border-radius:3px;margin-top:8px;overflow:hidden"><i style="display:block;height:100%;width:${prog}%;background:${prog >= 100 ? "#DC2626" : "#1F5CFF"}"></i></div><div class="nm">${L.position ? `порог ±${f(P.threshold)}` : `вход при ±${f(P.threshold)}`} · на ${L.snap_time || ""}</div>`],
       d1card,
     ].map(([k, v, h, a]) => `<div class="card${a ? " hot" : ""}"><div class="k">${k}</div><div class="v" style="font-size:${h ? 20 : 24}px">${v}</div></div>`).join("");
     const tr = (L.trades || []).slice().reverse();
@@ -92,8 +92,8 @@
         <td>${t.exit ? dt(t.exit) : "открыта"}</td><td class="num">${t.exit_price ? f(t.exit_price, 2) : "—"}</td>
         <td class="num ${cl(t.result ?? t.current)}">${pc(t.result ?? t.current)}</td></tr>`).join("");
     document.getElementById("mx-rules").textContent =
-      `Правило: если чистая позиция физлиц во фьючерсе MX за ${P.window} торговых дня выросла на ${f(P.threshold)} контрактов и больше — стоим в шорте; снизилась на ${f(P.threshold)} и больше — в лонге; иначе держим текущую позицию. ` +
-      `С ${dt(P.live_from)} (наблюдение) переворот делается сразу внутри дня, как только изменение за 3 дня (включая сегодня) пересекает порог, по текущей цене ближнего фьючерса MX; данные обновляются каждые 10 минут. ` +
+      `Правило: если чистая позиция физлиц во фьючерсе MX за 1 или ${P.window} торговых дня выросла на ${f(P.threshold)} контрактов и больше — стоим в шорте; снизилась на ${f(P.threshold)} и больше — в лонге; иначе держим текущую позицию. При конфликте сигналов приоритет у дневного. ` +
+      `С ${dt(P.live_from)} (наблюдение) переворот делается сразу внутри дня, как только изменение за 1 или 3 дня (включая сегодня) пересекает порог, по текущей цене ближнего фьючерса MX; данные обновляются каждые 10 минут. ` +
       `График и итог «с 2023 года» — расчёт на истории: смена позиции по открытию следующего дня, по индексу Мосбиржи, 0,03% на переворот.`;
   };
 
@@ -102,14 +102,15 @@
     const L = m && m.live_journal;
     if (!L || !L.position) return [];
     const buy = L.position === "long", e = L.last_price || L.entry, P = m.params;
-    const d3 = L.d3_now;
+    const daily = Math.abs(L.d1_now) >= P.threshold;
+    const change = daily ? L.d1_now : L.d3_now;
     return [{
       ticker: L.contract, name: "Фьючерс на индекс Мосбиржи MX", side: buy ? "buy" : "sell", strategy: "mx",
       date: (L.entry_time || "").slice(0, 10), top: true, count: 1, rating: "",
       close: L.entry, last: e, entry_limit: e, stop: null, take1: null, take2: null,
       comment: `${buy ? "лонг" : "шорт"} против физлиц`,
       idea: [
-        `Физлица за 3 дня ${d3 < 0 ? "сократили" : "нарастили"} чистую позицию во фьючерсе MX на ${Math.abs(d3 || 0).toLocaleString("ru-RU")} контрактов${Math.abs(d3 || 0) >= P.threshold ? " — это выше нашего порога 10 000" : ""}.`,
+        `Физлица за ${daily ? "день" : "3 дня"} ${change < 0 ? "сократили" : "нарастили"} чистую позицию во фьючерсе MX на ${Math.abs(change || 0).toLocaleString("ru-RU")} контрактов.`,
         `Работаем против толпы: физлица ${buy ? "продают индекс" : "покупают индекс"}, мы — ${buy ? "в лонге" : "в шорте"}. На истории с 2023 года такой подход дал +${Math.round(m.total)}% при просадке ${Math.abs(m.maxdd).toLocaleString("ru-RU", { maximumFractionDigits: 1 })}%.`,
       ],
       risk: "физлица могут оказаться правы на сильной новости; стоп не ставим — на истории он ухудшал результат, выходим только переворотом.",

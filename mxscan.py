@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 MX — всегда против физлиц (правило Евгении, 12.11.2026):
-изменение чистой позиции физлиц во фьючерсе MX за 3 торговых дня ≥ +10 000 контрактов → шорт MX,
-≤ −10 000 → лонг MX; иначе держим текущую позицию. Смена позиции — по открытию следующего дня.
+изменение чистой позиции физлиц во фьючерсе MX за 1 или 3 торговых дня ≥ +10 000 контрактов → шорт MX,
+≤ −10 000 → лонг MX; иначе держим текущую позицию. В историческом расчёте смена позиции — по открытию следующего дня.
 Результат считаем по индексу Мосбиржи (MX ходит вместе с ним), с учётом 0,03% на каждую смену позиции.
 
 Файл: docs/data/mx.json
@@ -19,6 +19,14 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "docs" / "data" / "mx.json"
 LIVE = ROOT / "docs" / "data" / "mx_live.json"
 M = {"window": 3, "threshold": 10000, "since": "2023-01-01", "live_from": "2026-11-12", "comm": 0.0003, "alert_1d": 7500}
+
+
+def mx_signal(d1, d3):
+    """При противоположных сигналах приоритет у дневного."""
+    for change in (d1, d3):
+        if change is not None and abs(change) >= M["threshold"]:
+            return "short" if change > 0 else "long"
+    return None
 
 
 def msk_now():
@@ -71,7 +79,7 @@ def mx_open(secid, date):
 
 
 def update_live(net_closed, closed_days, snap):
-    """Живой журнал MX: перевороты внутри дня по изменению позиции физлиц за 3 дня (вкл. сегодня)."""
+    """Живой журнал MX: перевороты внутри дня по изменению позиции физлиц за 1 или 3 дня (вкл. сегодня)."""
     now = msk_now()
     j = json.loads(LIVE.read_text(encoding="utf-8")) if LIVE.exists() else None
     secid, last, utime = front_mx()
@@ -106,20 +114,23 @@ def update_live(net_closed, closed_days, snap):
                                 contract=j["contract"], result=res, reason=mc.get("note") or "ручной выход из позиции"))
         j.update(position=None, entry=None, entry_time=None, blocked=old)
     d3 = d1 = None
-    if snap and closed_days:
-        d1 = snap["pos"] - net_closed[closed_days[-1] if snap["tradedate"] not in net_closed else closed_days[-2]]
-    if snap and len(closed_days) >= M["window"]:
-        base = closed_days[-M["window"]] if snap["tradedate"] not in net_closed else closed_days[-M["window"] - 1]
-        d3 = snap["pos"] - net_closed[base]
-        want = "short" if d3 >= M["threshold"] else "long" if d3 <= -M["threshold"] else None
+    if snap:
+        prior = [day for day in closed_days if day < snap["tradedate"]]
+        if prior:
+            d1 = snap["pos"] - net_closed[prior[-1]]
+        if len(prior) >= M["window"]:
+            d3 = snap["pos"] - net_closed[prior[-M["window"]]]
+    if d1 is not None:
+        want = mx_signal(d1, d3)
         if j.get("blocked"):  # после ручного выхода не возвращаемся в ту же сторону, пока сигнал не обновится
             if want is None or want != j["blocked"]:
                 j["blocked"] = None
             else:
                 want = None
         if want and want != j["position"]:
-            crowd = "нарастили лонг" if d3 > 0 else "нарастили шорт"
-            close_open(want, last, f"физлица за 3 дня {crowd}: {d3:+,} контр. (порог {M['threshold']:,})".replace(",", " "))
+            daily = abs(d1) >= M["threshold"]
+            period, change = ("день", d1) if daily else ("3 дня", d3)
+            close_open(want, last, f"изменение чистой позиции физлиц за {period}: {change:+,} контр.".replace(",", " "))
     cur = round(((last / j["entry"] - 1) if j["position"] == "long" else (1 - last / j["entry"])) * 100, 2) if j["position"] else None
     eq = 1.0
     for t in j["trades"]:
@@ -137,7 +148,7 @@ def main():
     oi, px = futoi_mx(frm), index_daily(frm)
     ds = sorted(d for d in oi if d in px)
     net = {d: oi[d]["FIZ"]["pos"] for d in ds}
-    w, thr = M["window"], M["threshold"]
+    w = M["window"]
     days = [d for d in sorted(px) if d >= M["since"]]
     pos, eq, pending, cur = 0, 1.0, None, None
     curve, flips, rows = [], [], []
@@ -160,24 +171,23 @@ def main():
         if d in net:
             i = ds.index(d)
             ch = net[d] - net[ds[i - w]] if i >= w else None
-            if ch is not None and ch >= thr:
-                pending = -1
-            elif ch is not None and ch <= -thr:
-                pending = 1
-            rows.append(dict(date=d, intraday=(d == msk_now().strftime("%Y-%m-%d") and msk_now().strftime("%H:%M") < "23:55"), net=net[d], d1=net[d] - net[ds[i - 1]] if i else None, d3=ch,
+            daily_change = net[d] - net[ds[i - 1]] if i else None
+            signal = mx_signal(daily_change, ch)
+            if signal:
+                pending = -1 if signal == "short" else 1
+            rows.append(dict(date=d, intraday=(d == msk_now().strftime("%Y-%m-%d") and msk_now().strftime("%H:%M") < "23:55"), net=net[d], d1=daily_change, d3=ch,
                              long=oi[d]["FIZ"]["pos_long"], short=-oi[d]["FIZ"]["pos_short"],
                              long_num=oi[d]["FIZ"]["pos_long_num"], short_num=oi[d]["FIZ"]["pos_short_num"],
-                             index=c, pos=pos, signal=("short" if ch is not None and ch >= thr else "long" if ch is not None and ch <= -thr else None)))
+                             index=c, pos=pos, signal=signal))
     # текущий (внутридневной) снимок: кандидат на переворот завтра
     live = None
     try:
         snap = {r["clgroup"]: r for r in table(iss("analyticalproducts/futoi/securities/mx.json", {"latest": 1}), "futoi")}
         if "FIZ" in snap and snap["FIZ"]["tradedate"] not in net:
-            base = ds[-w] if len(ds) >= w else ds[0]
-            ch = snap["FIZ"]["pos"] - net[base]
+            ch = snap["FIZ"]["pos"] - net[ds[-w]] if len(ds) >= w else None
             live = dict(date=snap["FIZ"]["tradedate"], time=str(snap["FIZ"]["tradetime"])[:5], net=snap["FIZ"]["pos"],
                         d1=snap["FIZ"]["pos"] - net[ds[-1]], d3=ch,
-                        signal=("short" if ch >= thr else "long" if ch <= -thr else None))
+                        signal=mx_signal(snap["FIZ"]["pos"] - net[ds[-1]], ch))
     except Exception as e:  # noqa
         print("снимок:", e, file=sys.stderr)
     last_c = px[days[-1]]["c"]
