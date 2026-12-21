@@ -1,8 +1,8 @@
 {
- "position": "long",
+ "position": "short",
  "contract": "MXH7",
- "entry": 229050,
- "entry_time": "2026-12-17 00:09",
+ "entry": 219400,
+ "entry_time": "2026-12-21 19:43",
  "events": [
   {
    "time": "2026-11-12 09:00",
@@ -130,6 +130,23 @@
    "price": 229050,
    "contract": "MXH7",
    "reason": "перенос позиции MXZ6 → MXH7"
+  },
+  {
+   "time": "2026-12-21 19:43",
+   "action": "Закрываем лонг MX",
+   "side": "long",
+   "price": 219400,
+   "contract": "MXH7",
+   "result": -4.21,
+   "reason": "изменение чистой позиции физлиц за день: +12 026 контр."
+  },
+  {
+   "time": "2026-12-21 19:43",
+   "action": "Открываем шорт MX",
+   "side": "short",
+   "price": 219400,
+   "contract": "MXH7",
+   "reason": "изменение чистой позиции физлиц за день: +12 026 контр."
   }
  ],
  "trades": [
@@ -197,17 +214,26 @@
    "close_time": "2026-12-17 00:09",
    "close_price": 229050,
    "result": 3.13
+  },
+  {
+   "side": "long",
+   "contract": "MXH7",
+   "open_time": "2026-12-17 00:09",
+   "open_price": 229050,
+   "close_time": "2026-12-21 19:43",
+   "close_price": 219400,
+   "result": -4.21
   }
  ],
- "last_price": 219275,
- "last_time": "19:34",
+ "last_price": 219400,
+ "last_time": "19:44",
  "contract_now": "MXH7",
- "current": -4.27,
- "d3_now": -16688,
- "snap_time": "19:30",
- "closed_return": -0.83,
- "total_return": -5.06,
- "updated": "2026-12-21 19:33",
+ "current": 0.0,
+ "d3_now": -16706,
+ "snap_time": "19:40",
+ "closed_return": -5.0,
+ "total_return": -5.0,
+ "updated": "2026-12-21 19:43",
  "blocked": null,
- "d1_now": 12044
+ "d1_now": 12026
 }
