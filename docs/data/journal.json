@@ -2401,8 +2401,8 @@
     "рост +5.6% за день — первый за 20 дней, объём ×6.0"
    ],
    "status": "открыт",
-   "current_pct": 9.83,
-   "last_price": 837.6,
+   "current_pct": 9.76,
+   "last_price": 837.0,
    "last_date": "2026-12-21",
    "days": 19,
    "last_time": "23:49"
@@ -2427,8 +2427,8 @@
     "пробой EMA200 46.15 вниз, 2 закрытия ниже"
    ],
    "status": "открыт",
-   "current_pct": 8.35,
-   "last_price": 40.6,
+   "current_pct": 8.37,
+   "last_price": 40.59,
    "last_date": "2026-12-21",
    "days": 18,
    "last_time": "23:49"
@@ -2933,8 +2933,8 @@
     "пробой поддержки 2233.25 2026-12-10 на объёме ×5.0"
    ],
    "status": "открыт",
-   "current_pct": 13.69,
-   "last_price": 1903.5,
+   "current_pct": 13.83,
+   "last_price": 1900.5,
    "last_date": "2026-12-21",
    "days": 11,
    "last_time": "23:49"
@@ -2958,8 +2958,8 @@
     "рост +7.0% за день — первый за 20 дней, объём ×5.0"
    ],
    "status": "открыт",
-   "current_pct": -6.29,
-   "last_price": 3056.0,
+   "current_pct": -6.44,
+   "last_price": 3051.0,
    "last_date": "2026-12-21",
    "days": 11,
    "last_time": "23:49"
@@ -3013,8 +3013,8 @@
     "RSI вышел из перепроданности (24 → 36, 2026-12-09)"
    ],
    "status": "открыт",
-   "current_pct": 2.17,
-   "last_price": 536.8,
+   "current_pct": 2.28,
+   "last_price": 537.4,
    "last_date": "2026-12-21",
    "days": 10,
    "last_time": "23:49"
@@ -3655,11 +3655,87 @@
    "last_date": "2026-12-21",
    "days": 3,
    "last_time": "23:50"
+  },
+  {
+   "id": "2026-12-21-T-sell-ta",
+   "strategy": "ta",
+   "ticker": "T",
+   "name": "Т-Техно ао",
+   "side": "sell",
+   "opened": "2026-12-21",
+   "opened_at": "2026-12-21 23:59",
+   "entry": 262.6,
+   "stop": 270.0538,
+   "target": 247.46,
+   "stop_pct": -2.8,
+   "target_pct": 5.8,
+   "rating": "⭐⭐⭐",
+   "comment": "сопротивление + ниже EMA200 + пробой поддержки",
+   "signals": [
+    "у сопротивления 267.38 (2 касания, до уровня 1.8%)",
+    "пробой EMA200 278.69 вниз, 5 закрытия ниже",
+    "пробой поддержки 274.38 2026-12-18 на объёме ×1.7",
+    "пробой поддержки 267.91 2026-12-21 на объёме ×2.7"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 262.6,
+   "last_date": "2026-12-21",
+   "days": 0
+  },
+  {
+   "id": "2026-12-21-VSEH-sell-ta",
+   "strategy": "ta",
+   "ticker": "VSEH",
+   "name": "ВИ.ру",
+   "side": "sell",
+   "opened": "2026-12-21",
+   "opened_at": "2026-12-21 23:59",
+   "entry": 73.29,
+   "stop": 74.4117,
+   "target": 70.89,
+   "stop_pct": -1.5,
+   "target_pct": 3.3,
+   "rating": "⭐⭐",
+   "comment": "сопротивление + ниже EMA200",
+   "signals": [
+    "у сопротивления 73.67 (2 касания, до уровня 0.5%)",
+    "пробой EMA200 76.90 вниз, 4 закрытия ниже"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 73.29,
+   "last_date": "2026-12-21",
+   "days": 0
+  },
+  {
+   "id": "2026-12-21-HYDR-buy-ta",
+   "strategy": "ta",
+   "ticker": "HYDR",
+   "name": "РусГидро",
+   "side": "buy",
+   "opened": "2026-12-21",
+   "opened_at": "2026-12-21 23:59",
+   "entry": 0.4374,
+   "stop": 0.413,
+   "target": 0.5125,
+   "stop_pct": -5.6,
+   "target_pct": 17.2,
+   "rating": "⭐",
+   "comment": "EMA200 ↑",
+   "signals": [
+    "откат к EMA200 0.43 (+1.4%), наклон вверх — откат в восходящем тренде"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 0.4374,
+   "last_date": "2026-12-21",
+   "days": 0
   }
  ],
  "stats": {
-  "total": 129,
-  "open": 13,
+  "total": 132,
+  "open": 16,
   "closed": 116,
   "win_rate": 14.7,
   "avg_result": -1.52,
@@ -3671,8 +3747,8 @@
   "win_rate_sell": 32.4,
   "by_strategy": {
    "ta": {
-    "total": 117,
-    "open": 11,
+    "total": 120,
+    "open": 14,
     "closed": 106,
     "win_rate": 15.1,
     "avg_result": -1.05,
@@ -3697,6 +3773,6 @@
    }
   }
  },
- "updated_utc": "2026-12-18 21:15",
+ "updated_utc": "2026-12-21 21:34",
  "updated_live": "2026-12-21 23:50"
 }
