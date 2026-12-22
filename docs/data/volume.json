@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated": "2026-12-22 07:00",
+ "updated": "2026-12-22 07:10",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -22,6 +22,96 @@
   "cooldown": 7
  },
  "norm_days": 25,
- "signals": [],
- "anomalies": []
+ "signals": [
+  {
+   "ticker": "SPBE",
+   "name": "СПБ Биржа",
+   "side": "sell",
+   "ratio": 4.4,
+   "buy_share": 31,
+   "change_pct": -1.77,
+   "range_pos": 18,
+   "price": 121.9,
+   "value_mln": 44.8,
+   "net_today_mln": -15.8,
+   "net30_mln": -440.3,
+   "day_high": 125.2,
+   "day_low": 121.2,
+   "time": "07:10",
+   "updated": "07:10",
+   "first_time": "07:10",
+   "first_price": 121.9,
+   "first_ratio": 4.4
+  }
+ ],
+ "anomalies": [
+  {
+   "ticker": "MGNT",
+   "name": "Магнит",
+   "side": null,
+   "ratio": 10.9,
+   "buy_share": 54,
+   "change_pct": 0.44,
+   "range_pos": 75,
+   "price": 1494.5,
+   "value_mln": 59.0,
+   "net_today_mln": 4.4,
+   "net30_mln": -1721.9,
+   "day_high": 1499,
+   "day_low": 1481,
+   "time": "07:10",
+   "updated": "07:10"
+  },
+  {
+   "ticker": "SPBE",
+   "name": "СПБ Биржа",
+   "side": "sell",
+   "ratio": 4.4,
+   "buy_share": 31,
+   "change_pct": -1.77,
+   "range_pos": 18,
+   "price": 121.9,
+   "value_mln": 44.8,
+   "net_today_mln": -15.8,
+   "net30_mln": -440.3,
+   "day_high": 125.2,
+   "day_low": 121.2,
+   "time": "07:10",
+   "updated": "07:10"
+  },
+  {
+   "ticker": "SMLT",
+   "name": "Самолёт",
+   "side": null,
+   "ratio": 3.9,
+   "buy_share": 41,
+   "change_pct": -3.17,
+   "range_pos": 46,
+   "price": 192.7,
+   "value_mln": 202.5,
+   "net_today_mln": -34.2,
+   "net30_mln": -982.1,
+   "day_high": 196.9,
+   "day_low": 189.1,
+   "time": "07:10",
+   "updated": "07:10"
+  },
+  {
+   "ticker": "GAZP",
+   "name": "Газпром",
+   "side": null,
+   "ratio": 3.0,
+   "buy_share": 47,
+   "change_pct": -0.8,
+   "range_pos": 33,
+   "price": 86.49,
+   "value_mln": 328.0,
+   "net_today_mln": -20.3,
+   "net30_mln": -5113.3,
+   "day_high": 87.18,
+   "day_low": 86.15,
+   "time": "07:10",
+   "updated": "07:10"
+  }
+ ]
 }
