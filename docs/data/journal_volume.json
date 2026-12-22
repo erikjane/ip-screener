@@ -2612,9 +2612,9 @@
    "comment": "Объём ×5.2 нормы, покупатели 38%",
    "status": "открыт",
    "days": 5,
-   "last_price": 50.75,
+   "last_price": 50.85,
    "last_date": "2026-12-22",
-   "current_pct": 36.48,
+   "current_pct": 36.36,
    "processed": "2026-12-21",
    "best_close": 51.75,
    "trailing": true
@@ -2773,9 +2773,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 41%",
    "status": "открыт",
    "days": 2,
-   "last_price": 0.5167,
+   "last_price": 0.517,
    "last_date": "2026-12-22",
-   "current_pct": 5.05,
+   "current_pct": 5.0,
    "processed": "2026-12-21",
    "best_close": 0.502
   },
@@ -2847,9 +2847,9 @@
    "comment": "Объём ×4.6 нормы, покупатели 33%",
    "status": "открыт",
    "days": 0,
-   "last_price": 33.49,
+   "last_price": 33.41,
    "last_date": "2026-12-22",
-   "current_pct": 2.25
+   "current_pct": 2.48
   },
   {
    "id": "2026-12-21-DIAS-buy-volume",
@@ -2895,9 +2895,9 @@
    "comment": "Объём ×21.2 нормы, покупатели 42%",
    "status": "открыт",
    "days": 0,
-   "last_price": 123.9,
+   "last_price": 123.88,
    "last_date": "2026-12-22",
-   "current_pct": 1.88
+   "current_pct": 1.9
   },
   {
    "id": "2026-12-21-BSPB-sell-volume",
@@ -3013,9 +3013,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 32%",
    "status": "открыт",
    "days": 0,
-   "last_price": 299.8,
+   "last_price": 299.1,
    "last_date": "2026-12-22",
-   "current_pct": -2.67
+   "current_pct": -2.43
   },
   {
    "id": "2026-12-21-IVAT-sell-volume",
@@ -3187,9 +3187,9 @@
    "comment": "Объём ×5.0 нормы, покупатели 40%",
    "status": "открыт",
    "days": 0,
-   "last_price": 1470,
+   "last_price": 1466.5,
    "last_date": "2026-12-22",
-   "current_pct": -0.79
+   "current_pct": -0.55
   },
   {
    "id": "2026-12-22-UWGN-buy-volume",
@@ -3209,9 +3209,9 @@
    "comment": "Объём ×4.8 нормы, покупатели 59%",
    "status": "открыт",
    "days": 0,
-   "last_price": 18.72,
+   "last_price": 18.7,
    "last_date": "2026-12-22",
-   "current_pct": -0.95
+   "current_pct": -1.06
   }
  ],
  "stats": {
@@ -3245,5 +3245,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-22 22:11"
+ "updated": "2026-12-22 22:21"
 }
