@@ -2059,9 +2059,9 @@
    "comment": "Объём ×4.2 нормы, покупатели 29%",
    "status": "открыт",
    "days": 9,
-   "last_price": 233.2,
+   "last_price": 233.8,
    "last_date": "2026-12-22",
-   "current_pct": 7.09,
+   "current_pct": 6.85,
    "processed": "2026-12-21",
    "best_close": 235.2,
    "trailing": true
@@ -2769,9 +2769,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 41%",
    "status": "открыт",
    "days": 2,
-   "last_price": 0.5038,
+   "last_price": 0.5035,
    "last_date": "2026-12-22",
-   "current_pct": 7.42,
+   "current_pct": 7.48,
    "processed": "2026-12-21",
    "best_close": 0.502
   },
@@ -2819,9 +2819,9 @@
    "comment": "Объём ×3.2 нормы, покупатели 35%",
    "status": "открыт",
    "days": 1,
-   "last_price": 0.5405,
+   "last_price": 0.543,
    "last_date": "2026-12-22",
-   "current_pct": 13.59,
+   "current_pct": 13.19,
    "processed": "2026-12-21",
    "best_close": 0.5535
   },
@@ -2843,9 +2843,9 @@
    "comment": "Объём ×4.6 нормы, покупатели 33%",
    "status": "открыт",
    "days": 0,
-   "last_price": 33.14,
+   "last_price": 33.11,
    "last_date": "2026-12-22",
-   "current_pct": 3.27
+   "current_pct": 3.36
   },
   {
    "id": "2026-12-21-DIAS-buy-volume",
@@ -2891,9 +2891,9 @@
    "comment": "Объём ×21.2 нормы, покупатели 42%",
    "status": "открыт",
    "days": 0,
-   "last_price": 123.37,
+   "last_price": 123.52,
    "last_date": "2026-12-22",
-   "current_pct": 2.3
+   "current_pct": 2.19
   },
   {
    "id": "2026-12-21-BSPB-sell-volume",
@@ -2913,9 +2913,9 @@
    "comment": "Объём ×3.2 нормы, покупатели 25%",
    "status": "открыт",
    "days": 0,
-   "last_price": 228.02,
+   "last_price": 228,
    "last_date": "2026-12-22",
-   "current_pct": -0.72
+   "current_pct": -0.71
   },
   {
    "id": "2026-12-21-MTLRP-sell-volume",
@@ -3005,9 +3005,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 32%",
    "status": "открыт",
    "days": 0,
-   "last_price": 294.5,
+   "last_price": 294.6,
    "last_date": "2026-12-22",
-   "current_pct": -0.86
+   "current_pct": -0.89
   },
   {
    "id": "2026-12-21-IVAT-sell-volume",
@@ -3027,9 +3027,9 @@
    "comment": "Объём ×3.2 нормы, покупатели 41%",
    "status": "открыт",
    "days": 0,
-   "last_price": 43.65,
+   "last_price": 43.35,
    "last_date": "2026-12-22",
-   "current_pct": 4.69
+   "current_pct": 5.35
   },
   {
    "id": "2026-12-22-SPBE-sell-volume",
@@ -3073,11 +3073,15 @@
    "buy_share": 41,
    "change_pct": -3.86,
    "comment": "Объём ×4.0 нормы, покупатели 41%",
-   "status": "открыт",
+   "status": "стоп",
    "days": 0,
    "last_price": 23.37,
    "last_date": "2026-12-22",
-   "current_pct": -4.38
+   "current_pct": -4.38,
+   "closed": "2026-12-22",
+   "closed_at": "2026-12-22 12:45",
+   "close_price": 23.46675,
+   "result_pct": -4.81
   },
   {
    "id": "2026-12-22-ASTR-sell-volume",
@@ -3097,9 +3101,9 @@
    "comment": "Объём ×3.9 нормы, покупатели 41%",
    "status": "открыт",
    "days": 0,
-   "last_price": 160.15,
+   "last_price": 160.1,
    "last_date": "2026-12-22",
-   "current_pct": -2.07
+   "current_pct": -2.04
   },
   {
    "id": "2026-12-22-SELG-sell-volume",
@@ -3119,9 +3123,9 @@
    "comment": "Объём ×6.1 нормы, покупатели 33%",
    "status": "открыт",
    "days": 0,
-   "last_price": 26.9,
+   "last_price": 26.97,
    "last_date": "2026-12-22",
-   "current_pct": -1.39
+   "current_pct": -1.66
   },
   {
    "id": "2026-12-22-TRMK-sell-volume",
@@ -3167,19 +3171,19 @@
    "comment": "Объём ×5.0 нормы, покупатели 40%",
    "status": "открыт",
    "days": 0,
-   "last_price": 1462.5,
+   "last_price": 1466,
    "last_date": "2026-12-22",
-   "current_pct": -0.27
+   "current_pct": -0.51
   }
  ],
  "stats": {
   "total": 117,
-  "open": 15,
-  "closed": 102,
-  "win_rate": 33.3,
-  "avg_result": -0.17,
-  "sum_result": -16.89,
-  "стоп": 59,
+  "open": 14,
+  "closed": 103,
+  "win_rate": 33.0,
+  "avg_result": -0.21,
+  "sum_result": -21.7,
+  "стоп": 60,
   "трейлинг": 39,
   "объём против": 4,
   "истёк": 0
@@ -3203,5 +3207,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-22 12:40"
+ "updated": "2026-12-22 12:50"
 }
