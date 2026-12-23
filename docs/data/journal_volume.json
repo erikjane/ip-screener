@@ -2612,9 +2612,9 @@
    "comment": "Объём ×5.2 нормы, покупатели 38%",
    "status": "открыт",
    "days": 6,
-   "last_price": 49.8,
+   "last_price": 50.6,
    "last_date": "2026-12-23",
-   "current_pct": 37.67,
+   "current_pct": 36.67,
    "processed": "2026-12-22",
    "best_close": 50.9,
    "trailing": true
@@ -2773,9 +2773,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 41%",
    "status": "открыт",
    "days": 3,
-   "last_price": 0.5128,
+   "last_price": 0.512,
    "last_date": "2026-12-23",
-   "current_pct": 5.77,
+   "current_pct": 5.92,
    "processed": "2026-12-22",
    "best_close": 0.502
   },
@@ -2823,9 +2823,9 @@
    "comment": "Объём ×3.2 нормы, покупатели 35%",
    "status": "открыт",
    "days": 2,
-   "last_price": 0.585,
+   "last_price": 0.578,
    "last_date": "2026-12-23",
-   "current_pct": 6.47,
+   "current_pct": 7.59,
    "processed": "2026-12-22",
    "best_close": 0.5535
   },
@@ -2847,9 +2847,9 @@
    "comment": "Объём ×4.6 нормы, покупатели 33%",
    "status": "открыт",
    "days": 1,
-   "last_price": 33.98,
+   "last_price": 33.96,
    "last_date": "2026-12-23",
-   "current_pct": 0.82,
+   "current_pct": 0.88,
    "processed": "2026-12-22",
    "best_close": 33.54
   },
@@ -2897,9 +2897,9 @@
    "comment": "Объём ×21.2 нормы, покупатели 42%",
    "status": "открыт",
    "days": 1,
-   "last_price": 124.37,
+   "last_price": 124,
    "last_date": "2026-12-23",
-   "current_pct": 1.51,
+   "current_pct": 1.81,
    "processed": "2026-12-22",
    "best_close": 123.46
   },
@@ -3025,9 +3025,9 @@
    "comment": "Объём ×3.1 нормы, покупатели 32%",
    "status": "открыт",
    "days": 1,
-   "last_price": 301,
+   "last_price": 300.8,
    "last_date": "2026-12-23",
-   "current_pct": -3.08,
+   "current_pct": -3.01,
    "processed": "2026-12-22",
    "best_close": 292
   },
@@ -3153,9 +3153,9 @@
    "comment": "Объём ×6.1 нормы, покупатели 33%",
    "status": "открыт",
    "days": 0,
-   "last_price": 27.81,
+   "last_price": 27.8,
    "last_date": "2026-12-23",
-   "current_pct": -4.82
+   "current_pct": -4.79
   },
   {
    "id": "2026-12-22-TRMK-sell-volume",
@@ -3201,9 +3201,9 @@
    "comment": "Объём ×5.0 нормы, покупатели 40%",
    "status": "открыт",
    "days": 0,
-   "last_price": 1476,
+   "last_price": 1468.5,
    "last_date": "2026-12-23",
-   "current_pct": -1.2
+   "current_pct": -0.69
   },
   {
    "id": "2026-12-22-UWGN-buy-volume",
@@ -3223,9 +3223,9 @@
    "comment": "Объём ×4.8 нормы, покупатели 59%",
    "status": "открыт",
    "days": 0,
-   "last_price": 19.28,
+   "last_price": 19.24,
    "last_date": "2026-12-23",
-   "current_pct": 2.01
+   "current_pct": 1.8
   },
   {
    "id": "2026-12-22-RENI-sell-volume",
@@ -3245,9 +3245,9 @@
    "comment": "Объём ×4.1 нормы, покупатели 42%",
    "status": "открыт",
    "days": 0,
-   "last_price": 63.96,
+   "last_price": 64,
    "last_date": "2026-12-23",
-   "current_pct": -1.49
+   "current_pct": -1.56
   },
   {
    "id": "2026-12-23-FEES-buy-volume",
@@ -3267,9 +3267,9 @@
    "comment": "Объём ×3.4 нормы, покупатели 60%",
    "status": "открыт",
    "days": 0,
-   "last_price": 0.05824,
+   "last_price": 0.05808,
    "last_date": "2026-12-23",
-   "current_pct": 1.68
+   "current_pct": 1.4
   },
   {
    "id": "2026-12-23-MTLRP-buy-volume",
@@ -3292,11 +3292,33 @@
    "last_price": 32.25,
    "last_date": "2026-12-23",
    "current_pct": -1.83
+  },
+  {
+   "id": "2026-12-23-SOFL-buy-volume",
+   "strategy": "volume",
+   "ticker": "SOFL",
+   "name": "Софтлайн",
+   "side": "buy",
+   "opened": "2026-12-23",
+   "opened_at": "2026-12-23 12:51",
+   "entry": 59.38,
+   "stop": 54.6296,
+   "stop_pct": -8.0,
+   "target": null,
+   "ratio": 3.7,
+   "buy_share": 58,
+   "change_pct": 5.85,
+   "comment": "Объём ×3.7 нормы, покупатели 58%",
+   "status": "открыт",
+   "days": 0,
+   "last_price": 59.38,
+   "last_date": "2026-12-23",
+   "current_pct": 0.0
   }
  ],
  "stats": {
-  "total": 121,
-  "open": 13,
+  "total": 122,
+  "open": 14,
   "closed": 108,
   "win_rate": 32.4,
   "avg_result": -0.35,
@@ -3325,5 +3347,5 @@
   "against_share": 0.6,
   "cooldown": 7
  },
- "updated": "2026-12-23 12:42"
+ "updated": "2026-12-23 12:51"
 }
