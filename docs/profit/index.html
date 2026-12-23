@@ -714,14 +714,14 @@ function renderPositions(){
     {k:'avg',h:'Ср. цена, %',f:o=>fmt(o.avg,2)},
     {k:'pricePct',h:'Цена, %',f:o=>fmt(o.pricePct,2)},
     {k:'chg',h:'Изм. цены',f:o=>badge(o.chg,fmtP(o.chg))},
+    {k:'_ret',h:'Полная дох.¹',f:o=>isFinite(o._ret)?badge(o._ret,fmtP(o._ret)):'—'},
     {k:'nkd',h:'НКД, ₽',f:o=>fmt(o.nkd*(isFinite(o.fx)?o.fx:1),2)},
     {k:'val',h:'Стоимость, ₽',f:o=>fmt(o.val)},
     {k:'share',h:'Доля',f:o=>fmt(o.share,2)+'%'},
     {k:'y',h:'Доходность',c:'c-y',f:o=>isFinite(o.y)?(o.yFrom==='fl'?`<b>${fmt(o.y,2)}%</b><span class="sub">${esc(flLabel(o.t))}</span>`:`<b>${fmt(o.y,2)}%</b><span class="sub">${o.toOffer?'к оферте':'к погашению'}${o.cur&&o.cur!=='RUB'?' · в '+CURN[o.cur]:''}${o.yFrom==='sb'?' · Snowball':''}${o.yFrom==='calc'?' · расчёт':''}</span>`):'—'},
     {k:'_date',h:'Оферта / погашение',c:'c-date',f:o=>o.offer?`оферта ${ruDate(o.offer)}<span class="sub">погаш. ${ruDate(o.mat)}</span>`:ruDate(o.mat)},
     {k:'dur',h:'Дюрация, лет',f:o=>fmt(o.dur,2)},
-    {k:'_rate',h:'Рейтинг¹',l:1,c:'c-rt',f:o=>esc(o._rate)},
-    {k:'_ret',h:'Полная дох.¹',f:o=>isFinite(o._ret)?badge(o._ret,fmtP(o._ret)):'—'}
+    {k:'_rate',h:'Рейтинг¹',l:1,c:'c-rt',f:o=>esc(o._rate)}
   ], bonds, {k:'share',d:-1});
   const nonBondCols=label=>[
     {k:'name',h:label,l:1,c:'c-name',f:o=>`<b>${esc(o.name)}</b><span class="sub">${esc(o.t)}</span>`},
