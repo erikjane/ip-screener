@@ -96,14 +96,17 @@ body.club #btnSettings,body.club #btnReload{display:none!important}
 .fn{font-size:12px;color:var(--muted);margin-top:8px;line-height:18px}
 .tag{display:inline-block;padding:1px 6px;border-radius:6px;font-size:11px;font-weight:600;background:#E0E8FF;color:var(--blue);margin-left:6px;white-space:nowrap}
 .tag.fl{background:#FEF3C7;color:#92400E}
-body.pos-compact #bondTable th,body.pos-compact #bondTable td,body.pos-compact #stockTable th,body.pos-compact #stockTable td{padding:7px 8px}
+body.pos-compact #stockTable th,body.pos-compact #stockTable td{padding:7px 8px}
+body.pos-compact #bondTable th,body.pos-compact #bondTable td{padding:7px 4px;font-size:12px}
 body.pos-compact #bondTable th,body.pos-compact #stockTable th{white-space:normal;vertical-align:bottom}
 body.pos-compact td.c-name{white-space:normal;min-width:150px;max-width:200px}
 body.pos-compact td.c-name .tag{margin:3px 4px 0 0!important}
-body.pos-compact td.c-date{white-space:normal;min-width:84px;max-width:110px}
-body.pos-compact td.c-rt{white-space:normal;max-width:80px}
-body.pos-compact td.c-y{white-space:normal;min-width:90px;max-width:110px}
-body.pos-compact #bondTable{font-size:13px}
+body.pos-compact #bondTable td.c-name{width:18%;min-width:120px;max-width:180px;overflow-wrap:anywhere}
+body.pos-compact #bondTable td.c-date{white-space:normal;min-width:76px}
+body.pos-compact #bondTable td.c-rt{white-space:normal;min-width:52px;overflow-wrap:anywhere}
+body.pos-compact #bondTable td.c-y{white-space:normal;min-width:72px}
+body.pos-compact #bondTable .badge{padding-inline:4px}
+body.pos-compact #bondTable .tag{white-space:normal}
 body.ref-compact #refTable th,body.ref-compact #refTable td{padding:7px 8px}
 body.ref-compact #refTable td.c-name{white-space:normal;min-width:150px;max-width:200px}
 body.ref-compact #refTable td.c-name .tag{margin:3px 4px 0 0!important}
@@ -577,7 +580,14 @@ function sortable(el, cols, rows, def){
   }
   draw();
 }
-function stBadge(s){ s=String(s||'').toLowerCase(); return s?`<span class="badge ${s.startsWith('покуп')?'b-up':(s.startsWith('прод')?'b-down':'b-n')}">${esc(s)}</span>`:''; }
+function stBadge(s, short=false){
+  const status=String(s||'').trim().toLowerCase();
+  if(!status) return '';
+  const kind=status.startsWith('покуп')||status==='buy'?'b-up':status.startsWith('прод')?'b-down':'b-n';
+  const labels={покупать:'Buy',держать:'Hold',buy:'Buy',hold:'Hold'};
+  const label=short&&(Object.hasOwn(labels,status))?labels[status]:status;
+  return `<span class="badge ${kind}">${esc(label)}</span>`;
+}
 function sbLine(){ return P.it.upd?`¹ Данные Snowball (полная доходность, полученные выплаты, прогноз выплат, рейтинги, доходность за 12 месяцев и с начала года) обновляются раз в 2 дня. Последнее обновление: ${esc(P.it.upd)}.`:''; }
 
 function build(){
@@ -673,7 +683,7 @@ function renderPositions(){
   const bonds=P.pos.filter(x=>x.kind==='bond').map(x=>Object.assign(x,{_ret:x.sb.ret,_got:x.sb.got,_rate:(()=>{ const a=rating(x.sb.rating); return a!=='—'?a:((refOf(x.t)||{}).rating||manRating(x.t)||'—'); })(),_date:x.offer||x.mat}));
   sortable($('#bondTable'),[
     {k:'name',h:'Облигация',l:1,c:'c-name',f:o=>`<b>${esc(o.name)}</b><span class="sub">${esc(o.t)} · ${esc(o.cat)}${o.cur&&o.cur!=='RUB'?' · номинал в '+CURN[o.cur]:''}${o.offMoex?(o.extSrc?' · нет на Мосбирже, цена: '+esc(o.extSrc):' · нет на Мосбирже, цена Snowball'):''}</span>${isFloat(o)?'<span class="tag fl" style="margin:3px 0 0">плавающий купон</span>':''}`},
-    {k:'status',h:'Статус',l:1,f:o=>stBadge(o.status)},
+    {k:'status',h:'Статус',l:1,f:o=>stBadge(o.status,true)},
     {k:'q',h:'Шт',f:o=>fmt(o.q)},
     {k:'avg',h:'Ср. цена, %',f:o=>fmt(o.avg,2)},
     {k:'pricePct',h:'Цена, %',f:o=>fmt(o.pricePct,2)},
@@ -689,7 +699,7 @@ function renderPositions(){
   ], bonds, {k:'share',d:-1});
   const nonBondCols=label=>[
     {k:'name',h:label,l:1,c:'c-name',f:o=>`<b>${esc(o.name)}</b><span class="sub">${esc(o.t)}</span>`},
-    {k:'status',h:'Статус',l:1,f:o=>stBadge(o.status)},
+    {k:'status',h:'Статус',l:1,f:o=>stBadge(o.status,true)},
     {k:'q',h:'Шт',f:o=>fmt(o.q)},
     {k:'avg',h:'Ср. цена, ₽',f:o=>fmtPrice(o.avg)},
     {k:'price',h:'Цена, ₽',f:o=>fmtPrice(o.price)},
