@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated": "2026-12-23 07:51",
+ "updated": "2026-12-23 08:01",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -28,35 +28,35 @@
    "ticker": "TRMK",
    "name": "ТМК",
    "side": null,
-   "ratio": 42.1,
-   "buy_share": 53,
-   "change_pct": -4.93,
-   "range_pos": 91,
-   "price": 48.6,
-   "value_mln": 245.9,
-   "net_today_mln": 12.0,
-   "net30_mln": -107.7,
+   "ratio": 38.7,
+   "buy_share": 52,
+   "change_pct": -5.59,
+   "range_pos": 76,
+   "price": 48.26,
+   "value_mln": 272.0,
+   "net_today_mln": 12.5,
+   "net30_mln": -107.2,
    "day_high": 48.82,
    "day_low": 46.48,
-   "time": "07:50",
-   "updated": "07:51"
+   "time": "08:00",
+   "updated": "08:01"
   },
   {
    "ticker": "OZON",
    "name": "Озон",
    "side": null,
-   "ratio": 4.8,
-   "buy_share": 47,
-   "change_pct": -0.12,
-   "range_pos": 39,
-   "price": 3276,
-   "value_mln": 445.8,
-   "net_today_mln": -26.5,
-   "net30_mln": 998.3,
+   "ratio": 3.8,
+   "buy_share": 45,
+   "change_pct": -0.34,
+   "range_pos": 28,
+   "price": 3269,
+   "value_mln": 471.3,
+   "net_today_mln": -47.4,
+   "net30_mln": 977.4,
    "day_high": 3314.5,
    "day_low": 3251,
-   "time": "07:50",
-   "updated": "07:51"
+   "time": "08:00",
+   "updated": "08:01"
   }
  ]
 }
