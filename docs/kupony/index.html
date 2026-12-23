@@ -56,7 +56,8 @@ th,td{padding:7px 8px;border-bottom:1px solid var(--border);text-align:right;whi
 th{color:var(--muted);font-weight:600;cursor:pointer;user-select:none;position:sticky;top:0;background:var(--surface)}
 td:first-child,th:first-child,td.l,th.l{text-align:left}
 tr.hl td{background:#F2FCE0}
-.tw{overflow:auto;max-height:640px}
+.tw{overflow:auto;max-height:640px;overscroll-behavior-x:contain;touch-action:pan-x pan-y pinch-zoom}
+.tw.is-dragging,.tw.is-dragging *{cursor:grabbing;user-select:none;-webkit-user-select:none}
 .muted{color:var(--muted)}
 .warn{background:#FEF3C7;border:1px solid #FCD34D;color:var(--navy);border-radius:12px;padding:10px 14px;margin-bottom:16px}
 .warn::before{content:"⚠ ";color:#D97706;font-weight:700}
@@ -191,8 +192,8 @@ body.club > main {
     <div class="grid k4" id="kpis"></div>
     <div class="grid k4b" id="kpis2" style="margin-top:14px"></div>
     <div class="grid k2" style="margin-top:14px">
-      <div class="card"><h3 id="perfTitle"></h3><div id="perf"></div><div class="fn" id="perfNote"></div></div>
-      <div class="card"><h3>Структура портфеля</h3><div style="height:230px"><canvas id="chStruct"></canvas></div><div id="structTbl" style="margin-top:16px"></div></div>
+      <div class="card"><h3 id="perfTitle"></h3><div class="tw" id="perf"></div><div class="fn" id="perfNote"></div></div>
+      <div class="card"><h3>Структура портфеля</h3><div style="height:230px"><canvas id="chStruct"></canvas></div><div class="tw" id="structTbl" style="margin-top:16px"></div></div>
     </div>
     <div class="card" style="margin-top:14px"><h3>Купоны по месяцам на 12 месяцев вперёд</h3><div style="height:260px"><canvas id="chCoupOv"></canvas></div><div class="fn" id="coupOvNote"></div></div>
     <div class="card" style="margin-top:14px"><h3>Стоимость портфеля и внесённые средства</h3><div id="histBox"><div style="height:300px"><canvas id="chHist"></canvas></div></div><div class="fn" id="histNote"></div></div>
@@ -228,7 +229,7 @@ body.club > main {
     <div class="card" style="margin-top:14px"><h3>Купоны, оферты и погашения по месяцам</h3><div style="height:280px"><canvas id="chCoup"></canvas></div><div class="fn" id="coupNote"></div></div>
     <div class="grid k2" style="margin-top:14px">
       <div class="card"><h3>Ближайшие выплаты</h3><div class="tw" id="calTable"></div></div>
-      <div class="card"><h3>Оферты и погашения в ближайшие 12 месяцев</h3><div id="offTable"></div></div>
+      <div class="card"><h3>Оферты и погашения в ближайшие 12 месяцев</h3><div class="tw" id="offTable"></div></div>
     </div>
     <div class="card" style="margin-top:14px"><h3>Выплаты из Snowball (прошлая, текущая и следующая неделя)</h3><div class="tw" id="sbEvents"></div><div class="fn">Включает дивиденды по акциям. Обновляется раз в 2 дня.</div></div>
   </section>
@@ -601,6 +602,54 @@ const charts={};
 function chart(id,cfgc){ if(charts[id]) charts[id].destroy(); charts[id]=new Chart(document.getElementById(id),cfgc); }
 const FUND_COLOR='#008C7A';
 Chart.defaults.font.family='Inter, system-ui, sans-serif'; Chart.defaults.color='#475569'; Chart.defaults.animation=false;
+function enableTableDrag(scroller){
+  let drag;
+  let suppressClick=false;
+
+  scroller.addEventListener('pointerdown',event=>{
+    suppressClick=false;
+    if(event.pointerType!=='mouse'||event.button!==0||event.shiftKey||event.altKey||event.ctrlKey||event.metaKey) return;
+    if(scroller.scrollWidth<=scroller.clientWidth||!event.target.closest('table')) return;
+    if(event.target.closest('a,button,input,select,textarea,[contenteditable]')) return;
+    drag={id:event.pointerId,x:event.clientX,y:event.clientY,left:scroller.scrollLeft,active:false};
+  });
+
+  function finishDrag(event){
+    if(drag?.id!==event.pointerId) return;
+    if(event.type==='pointerleave'&&drag.active) return;
+    suppressClick=drag.active&&event.type==='pointerup';
+    scroller.classList.remove('is-dragging');
+    drag=null;
+  }
+
+  scroller.addEventListener('pointermove',event=>{
+    if(drag?.id!==event.pointerId) return;
+    if(!(event.buttons&1)){ finishDrag(event); return; }
+    const dx=event.clientX-drag.x, dy=event.clientY-drag.y;
+    if(!drag.active){
+      if(Math.abs(dy)>=6&&Math.abs(dy)>=Math.abs(dx)){ drag=null; return; }
+      if(Math.abs(dx)<6) return;
+      scroller.setPointerCapture(event.pointerId);
+      scroller.classList.add('is-dragging');
+      const selection=scroller.ownerDocument.getSelection();
+      if(selection?.anchorNode&&scroller.contains(selection.anchorNode)) selection.removeAllRanges();
+      drag.active=true;
+    }
+    event.preventDefault();
+    scroller.scrollLeft=drag.left-dx;
+  });
+
+  for(const type of ['pointerup','pointercancel','pointerleave','lostpointercapture']){
+    scroller.addEventListener(type,finishDrag);
+  }
+  scroller.addEventListener('click',event=>{
+    if(!suppressClick||event.detail===0) return;
+    suppressClick=false;
+    event.preventDefault();
+    event.stopPropagation();
+  },true);
+}
+
 function sortable(el, cols, rows, def){
   let key=def.k, dir=def.d;
   function draw(){
@@ -647,6 +696,7 @@ function renderStatic(){
   $('#switchBox').innerHTML=CFG.switchHtml||''; $('#learnBox').innerHTML=CFG.learnHtml||'';
 }
 renderStatic();
+document.querySelectorAll('.tw').forEach(enableTableDrag);
 function renderKey(){ const it=P.it;
   $('#krate').innerHTML = isFinite(it.key)?`<span class="kl">Текущая ключевая ставка ЦБ</span><span class="kv">${fmt(it.key,2)}%</span>`+
     `<span class="kl">${it.keyDate?'решение от '+ruDate(it.keyDate):''}${it.keyNext?' · следующее заседание '+ruDate(it.keyNext):''}</span>`:'';
