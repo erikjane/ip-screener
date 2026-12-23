@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated": "2026-12-23 10:22",
+ "updated": "2026-12-23 10:32",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -28,35 +28,35 @@
    "ticker": "TRMK",
    "name": "ТМК",
    "side": null,
-   "ratio": 21.7,
+   "ratio": 19.2,
    "buy_share": 49,
-   "change_pct": -5.79,
-   "range_pos": 72,
-   "price": 48.16,
-   "value_mln": 389.0,
-   "net_today_mln": -3.8,
-   "net30_mln": -123.5,
+   "change_pct": -6.06,
+   "range_pos": 66,
+   "price": 48.02,
+   "value_mln": 400.0,
+   "net_today_mln": -4.6,
+   "net30_mln": -124.3,
    "day_high": 48.82,
    "day_low": 46.48,
-   "time": "10:20",
-   "updated": "10:22"
+   "time": "10:30",
+   "updated": "10:32"
   },
   {
    "ticker": "IVAT",
    "name": "IVA Technologies",
    "side": null,
-   "ratio": 4.9,
+   "ratio": 4.7,
    "buy_share": 44,
-   "change_pct": -3.01,
-   "range_pos": 13,
-   "price": 46.7,
-   "value_mln": 39.0,
-   "net_today_mln": -4.5,
-   "net30_mln": 4.4,
+   "change_pct": -3.32,
+   "range_pos": 9,
+   "price": 46.55,
+   "value_mln": 39.9,
+   "net_today_mln": -4.9,
+   "net30_mln": 4.0,
    "day_high": 49.7,
    "day_low": 46.25,
-   "time": "10:20",
-   "updated": "10:22"
+   "time": "10:30",
+   "updated": "10:32"
   }
  ]
 }
