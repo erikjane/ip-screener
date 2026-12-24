@@ -2633,7 +2633,7 @@
    "last_price": 245.6,
    "last_date": "2026-12-24",
    "days": 17,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-08-MOEX-sell-ta",
@@ -2939,11 +2939,11 @@
     "пробой поддержки 2233.25 2026-12-10 на объёме ×5.0"
    ],
    "status": "открыт",
-   "current_pct": 13.24,
-   "last_price": 1913.5,
+   "current_pct": 13.28,
+   "last_price": 1912.5,
    "last_date": "2026-12-24",
    "days": 14,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-10-YDEX-buy-momentum",
@@ -2964,11 +2964,11 @@
     "рост +7.0% за день — первый за 20 дней, объём ×5.0"
    ],
    "status": "открыт",
-   "current_pct": -2.32,
-   "last_price": 3185.5,
+   "current_pct": -2.33,
+   "last_price": 3185.0,
    "last_date": "2026-12-24",
    "days": 14,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-11-ASTR-buy-ta",
@@ -3023,7 +3023,7 @@
    "last_price": 545.2,
    "last_date": "2026-12-24",
    "days": 13,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-11-TATNP-sell-ta",
@@ -3103,11 +3103,11 @@
     "пробой поддержки 5009.00 2026-12-11 на объёме ×1.9"
    ],
    "status": "открыт",
-   "current_pct": 2.85,
-   "last_price": 4741.0,
+   "current_pct": 2.79,
+   "last_price": 4744.0,
    "last_date": "2026-12-24",
    "days": 13,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-14-CHMF-buy-ta",
@@ -3389,7 +3389,7 @@
    "last_price": 299.0,
    "last_date": "2026-12-24",
    "days": 8,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-16-RENI-buy-ta",
@@ -3524,11 +3524,11 @@
     "у сопротивления 53.38 (3 касания, до уровня 0.6%)"
    ],
    "status": "открыт",
-   "current_pct": 1.27,
-   "last_price": 52.375,
+   "current_pct": 1.24,
+   "last_price": 52.39,
    "last_date": "2026-12-24",
    "days": 7,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-17-GMKN-sell-ta",
@@ -3549,11 +3549,11 @@
     "пробой поддержки 103.28 2026-12-17 на объёме ×2.0"
    ],
    "status": "открыт",
-   "current_pct": 0.92,
-   "last_price": 101.02,
+   "current_pct": 0.9,
+   "last_price": 101.04,
    "last_date": "2026-12-24",
    "days": 7,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-18-SOFL-buy-ta",
@@ -3666,7 +3666,7 @@
    "last_price": 0.5665,
    "last_date": "2026-12-24",
    "days": 6,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-21-T-sell-ta",
@@ -3747,11 +3747,11 @@
     "откат к EMA200 0.43 (+1.4%), наклон вверх — откат в восходящем тренде"
    ],
    "status": "открыт",
-   "current_pct": 14.13,
-   "last_price": 0.4992,
+   "current_pct": 14.04,
+   "last_price": 0.4988,
    "last_date": "2026-12-24",
    "days": 3,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-22-SNGS-buy-ta",
@@ -3774,11 +3774,11 @@
     "бычья дивергенция (2026-12-07 → 2026-12-22)"
    ],
    "status": "открыт",
-   "current_pct": 1.36,
-   "last_price": 14.95,
+   "current_pct": 1.39,
+   "last_price": 14.955,
    "last_date": "2026-12-24",
    "days": 2,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-22-GAZP-buy-ta",
@@ -3835,7 +3835,7 @@
    "last_price": 275.38,
    "last_date": "2026-12-24",
    "days": 2,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-22-MOEX-sell-ta",
@@ -3913,11 +3913,11 @@
     "рост +5.9% за день — первый за 20 дней, объём ×2.7"
    ],
    "status": "открыт",
-   "current_pct": 7.77,
-   "last_price": 0.4992,
+   "current_pct": 7.69,
+   "last_price": 0.4988,
    "last_date": "2026-12-24",
    "days": 2,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-22-OZON-buy-momentum",
@@ -3938,11 +3938,11 @@
     "рост +5.7% за день — первый за 20 дней, объём ×2.5"
    ],
    "status": "открыт",
-   "current_pct": 1.92,
-   "last_price": 3343.0,
+   "current_pct": 1.91,
+   "last_price": 3342.5,
    "last_date": "2026-12-24",
    "days": 2,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-23-CHMF-buy-ta",
@@ -3964,11 +3964,11 @@
     "RSI вышел из перепроданности (26 → 40, 2026-12-23)"
    ],
    "status": "открыт",
-   "current_pct": -0.68,
-   "last_price": 558.4,
+   "current_pct": -0.64,
+   "last_price": 558.6,
    "last_date": "2026-12-24",
    "days": 1,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-23-SVCB-buy-ta",
@@ -3994,7 +3994,7 @@
    "last_price": 10.075,
    "last_date": "2026-12-24",
    "days": 1,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-23-MDMG-sell-ta",
@@ -4015,11 +4015,11 @@
     "у сопротивления 1253.50 (2 касания, до уровня 1.8%)"
    ],
    "status": "открыт",
-   "current_pct": -0.51,
-   "last_price": 1236.9,
+   "current_pct": -0.56,
+   "last_price": 1237.5,
    "last_date": "2026-12-24",
    "days": 1,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-23-AFKS-sell-ta",
@@ -4044,7 +4044,7 @@
    "last_price": 6.608,
    "last_date": "2026-12-24",
    "days": 1,
-   "last_time": "22:43"
+   "last_time": "22:53"
   },
   {
    "id": "2026-12-23-BSPB-sell-ta",
@@ -4069,7 +4069,7 @@
    "last_price": 235.45,
    "last_date": "2026-12-24",
    "days": 1,
-   "last_time": "22:43"
+   "last_time": "22:53"
   }
  ],
  "stats": {
@@ -4113,5 +4113,5 @@
   }
  },
  "updated_utc": "2026-12-23 21:18",
- "updated_live": "2026-12-24 22:43"
+ "updated_live": "2026-12-24 22:53"
 }
