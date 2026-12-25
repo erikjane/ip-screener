@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updated": "2026-12-25 07:04",
+ "updated": "2026-12-25 07:14",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -22,6 +22,79 @@
   "cooldown": 7
  },
  "norm_days": 25,
- "signals": [],
- "anomalies": []
+ "signals": [
+  {
+   "ticker": "ASTR",
+   "name": "Астра",
+   "side": "buy",
+   "ratio": 13.9,
+   "buy_share": 73,
+   "change_pct": 2.44,
+   "range_pos": 88,
+   "price": 178.35,
+   "value_mln": 33.2,
+   "net_today_mln": 9.0,
+   "net30_mln": -80.6,
+   "day_high": 178.9,
+   "day_low": 174.15,
+   "time": "07:10",
+   "updated": "07:14",
+   "first_time": "07:14",
+   "first_price": 178.35,
+   "first_ratio": 13.9
+  }
+ ],
+ "anomalies": [
+  {
+   "ticker": "IVAT",
+   "name": "IVA Technologies",
+   "side": null,
+   "ratio": 180.4,
+   "buy_share": 57,
+   "change_pct": 3.28,
+   "range_pos": 52,
+   "price": 58.2,
+   "value_mln": 114.2,
+   "net_today_mln": 11.0,
+   "net30_mln": 100.6,
+   "day_high": 59.65,
+   "day_low": 56.65,
+   "time": "07:10",
+   "updated": "07:14"
+  },
+  {
+   "ticker": "SOFL",
+   "name": "Софтлайн",
+   "side": null,
+   "ratio": 44.3,
+   "buy_share": 46,
+   "change_pct": 1.66,
+   "range_pos": 93,
+   "price": 68.4,
+   "value_mln": 38.5,
+   "net_today_mln": -1.5,
+   "net30_mln": -74.3,
+   "day_high": 68.6,
+   "day_low": 65.9,
+   "time": "07:10",
+   "updated": "07:14"
+  },
+  {
+   "ticker": "ASTR",
+   "name": "Астра",
+   "side": "buy",
+   "ratio": 13.9,
+   "buy_share": 73,
+   "change_pct": 2.44,
+   "range_pos": 88,
+   "price": 178.35,
+   "value_mln": 33.2,
+   "net_today_mln": 9.0,
+   "net30_mln": -80.6,
+   "day_high": 178.9,
+   "day_low": 174.15,
+   "time": "07:10",
+   "updated": "07:14"
+  }
+ ]
 }
