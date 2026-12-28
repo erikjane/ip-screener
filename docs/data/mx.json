@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 07:17",
+ "updated": "2026-12-28 07:27",
  "params": {
   "window": 3,
   "threshold": 10000,
@@ -15,11 +15,11 @@
   "start": "2026-12-22",
   "entry": 2127.44,
   "live": true,
-  "current": -4.01
+  "current": -3.97
  },
  "live": null,
- "total": 71.9,
- "live_return": -15.31,
+ "total": 71.96,
+ "live_return": -15.28,
  "maxdd": -22.0,
  "by_year": {
   "2023": 10.8,
@@ -27,15 +27,15 @@
   "2025": 32.8,
   "2026": -14.4
  },
- "index_change": 2.6,
- "index": 2212.78,
+ "index_change": 2.5,
+ "index": 2211.99,
  "flips": [
   {
    "side": "short",
    "start": "2026-12-22",
    "entry": 2127.44,
    "live": true,
-   "current": -4.01
+   "current": -3.97
   },
   {
    "side": "long",
@@ -6279,7 +6279,7 @@
   ],
   [
    "2026-12-28",
-   71.9,
+   71.96,
    -1
   ]
  ],
@@ -6510,15 +6510,15 @@
     "result": -4.21
    }
   ],
-  "last_price": 226775,
-  "last_time": "07:17",
+  "last_price": 226725,
+  "last_time": "07:27",
   "contract_now": "MXH7",
-  "current": -3.36,
+  "current": -3.34,
   "d3_now": 12001,
   "snap_time": "19:00",
   "closed_return": -5.0,
-  "total_return": -8.19,
-  "updated": "2026-12-28 07:17",
+  "total_return": -8.18,
+  "updated": "2026-12-28 07:27",
   "blocked": null,
   "d1_now": -562
  }
