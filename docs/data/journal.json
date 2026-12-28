@@ -2942,8 +2942,8 @@
     "пробой поддержки 2233.25 2026-12-10 на объёме ×5.0"
    ],
    "status": "открыт",
-   "current_pct": 13.69,
-   "last_price": 1903.5,
+   "current_pct": 13.72,
+   "last_price": 1903.0,
    "last_date": "2026-12-28",
    "days": 18,
    "last_time": "23:49"
@@ -2967,8 +2967,8 @@
     "рост +7.0% за день — первый за 20 дней, объём ×5.0"
    ],
    "status": "открыт",
-   "current_pct": -2.53,
-   "last_price": 3178.5,
+   "current_pct": -2.5,
+   "last_price": 3179.5,
    "last_date": "2026-12-28",
    "days": 18,
    "last_time": "23:49"
@@ -3106,8 +3106,8 @@
     "пробой поддержки 5009.00 2026-12-11 на объёме ×1.9"
    ],
    "status": "открыт",
-   "current_pct": 4.12,
-   "last_price": 4679.0,
+   "current_pct": 4.1,
+   "last_price": 4680.0,
    "last_date": "2026-12-28",
    "days": 17,
    "last_time": "23:49"
@@ -3388,8 +3388,8 @@
     "пробой поддержки 316.40 2026-12-15 на объёме ×2.1"
    ],
    "status": "открыт",
-   "current_pct": 4.29,
-   "last_price": 296.4,
+   "current_pct": 4.46,
+   "last_price": 295.9,
    "last_date": "2026-12-28",
    "days": 12,
    "last_time": "23:49"
@@ -3671,8 +3671,8 @@
     "пробой поддержки 0.63 2026-12-18 на объёме ×3.1"
    ],
    "status": "открыт",
-   "current_pct": 11.89,
-   "last_price": 0.5445,
+   "current_pct": 11.73,
+   "last_price": 0.5455,
    "last_date": "2026-12-28",
    "days": 10,
    "last_time": "23:49"
@@ -3786,8 +3786,8 @@
     "бычья дивергенция (2026-12-07 → 2026-12-22)"
    ],
    "status": "открыт",
-   "current_pct": -0.85,
-   "last_price": 14.625,
+   "current_pct": -0.88,
+   "last_price": 14.62,
    "last_date": "2026-12-28",
    "days": 6,
    "last_time": "23:49"
@@ -3925,8 +3925,8 @@
     "рост +5.9% за день — первый за 20 дней, объём ×2.7"
    ],
    "status": "открыт",
-   "current_pct": 6.0,
-   "last_price": 0.491,
+   "current_pct": 6.02,
+   "last_price": 0.4911,
    "last_date": "2026-12-28",
    "days": 6,
    "last_time": "23:49"
@@ -3950,8 +3950,8 @@
     "рост +5.7% за день — первый за 20 дней, объём ×2.5"
    ],
    "status": "открыт",
-   "current_pct": 3.54,
-   "last_price": 3396.0,
+   "current_pct": 3.49,
+   "last_price": 3394.5,
    "last_date": "2026-12-28",
    "days": 6,
    "last_time": "23:49"
@@ -4002,8 +4002,8 @@
     "RSI вышел из перепроданности (27 → 35, 2026-12-22)"
    ],
    "status": "открыт",
-   "current_pct": -0.84,
-   "last_price": 10.04,
+   "current_pct": -0.79,
+   "last_price": 10.045,
    "last_date": "2026-12-28",
    "days": 5,
    "last_time": "23:49"
@@ -4109,8 +4109,8 @@
     "RSI вышел из перепроданности (29 → 47, 2026-12-22)"
    ],
    "status": "открыт",
-   "current_pct": 1.65,
-   "last_price": 3396.0,
+   "current_pct": 1.6,
+   "last_price": 3394.5,
    "last_date": "2026-12-28",
    "days": 4,
    "last_time": "23:49"
@@ -4226,11 +4226,133 @@
    "closed": "2026-12-27",
    "close_price": 465.9635,
    "result_pct": -1.52
+  },
+  {
+   "id": "2026-12-28-SOFL-sell-ta",
+   "strategy": "ta",
+   "ticker": "SOFL",
+   "name": "iСофтлайн",
+   "side": "sell",
+   "opened": "2026-12-28",
+   "opened_at": "2026-12-28 23:59",
+   "entry": 62.7,
+   "stop": 67.2256,
+   "target": 51.0,
+   "stop_pct": -7.2,
+   "target_pct": 18.7,
+   "rating": "⭐⭐",
+   "comment": "разворот RSI + дивергенция RSI",
+   "signals": [
+    "RSI вышел из перекупленности (71 → 65, 2026-12-28)",
+    "медвежья дивергенция (2026-12-19 → 2026-12-25)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 62.7,
+   "last_date": "2026-12-28",
+   "days": 0
+  },
+  {
+   "id": "2026-12-28-OZPH-buy-ta",
+   "strategy": "ta",
+   "ticker": "OZPH",
+   "name": "iОзонФарм",
+   "side": "buy",
+   "opened": "2026-12-28",
+   "opened_at": "2026-12-28 23:59",
+   "entry": 42.05,
+   "stop": 40.8524,
+   "target": 44.8933,
+   "stop_pct": -2.8,
+   "target_pct": 6.8,
+   "rating": "⭐⭐",
+   "comment": "поддержка + дивергенция RSI",
+   "signals": [
+    "на поддержке 41.27 (2 касания, до уровня 1.9%)",
+    "бычья дивергенция (2026-12-08 → 2026-12-22)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 42.05,
+   "last_date": "2026-12-28",
+   "days": 0
+  },
+  {
+   "id": "2026-12-28-VKCO-buy-ta",
+   "strategy": "ta",
+   "ticker": "VKCO",
+   "name": "iМКПАО ВК",
+   "side": "buy",
+   "opened": "2026-12-28",
+   "opened_at": "2026-12-28 23:59",
+   "entry": 227.5,
+   "stop": 224.928,
+   "target": 244.0833,
+   "stop_pct": -1.1,
+   "target_pct": 7.3,
+   "rating": "⭐",
+   "comment": "поддержка",
+   "signals": [
+    "на поддержке 227.20 (2 касания, до уровня 0.1%)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 227.5,
+   "last_date": "2026-12-28",
+   "days": 0
+  },
+  {
+   "id": "2026-12-28-POSI-buy-ta",
+   "strategy": "ta",
+   "ticker": "POSI",
+   "name": "iПозитив",
+   "side": "buy",
+   "opened": "2026-12-28",
+   "opened_at": "2026-12-28 23:59",
+   "entry": 1224.4,
+   "stop": 1196.712,
+   "target": 1391.6,
+   "stop_pct": -2.3,
+   "target_pct": 13.7,
+   "rating": "⭐",
+   "comment": "поддержка",
+   "signals": [
+    "на поддержке 1208.80 (2 касания, до уровня 1.3%)"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 1224.4,
+   "last_date": "2026-12-28",
+   "days": 0
+  },
+  {
+   "id": "2026-12-28-TATN-sell-ta",
+   "strategy": "ta",
+   "ticker": "TATN",
+   "name": "Татнфт 3ао",
+   "side": "sell",
+   "opened": "2026-12-28",
+   "opened_at": "2026-12-28 23:59",
+   "entry": 543.5,
+   "stop": 564.8425,
+   "target": 502.2,
+   "stop_pct": -3.9,
+   "target_pct": 7.6,
+   "rating": "⭐",
+   "comment": "пробой поддержки",
+   "signals": [
+    "пробой поддержки 559.25 2026-12-28 на объёме ×1.8"
+   ],
+   "status": "открыт",
+   "current_pct": 0.0,
+   "last_price": 543.5,
+   "last_date": "2026-12-28",
+   "days": 0
   }
  ],
  "stats": {
-  "total": 149,
-  "open": 15,
+  "total": 154,
+  "open": 20,
   "closed": 134,
   "win_rate": 17.9,
   "avg_result": -1.0,
@@ -4242,8 +4364,8 @@
   "win_rate_sell": 32.7,
   "by_strategy": {
    "ta": {
-    "total": 135,
-    "open": 12,
+    "total": 140,
+    "open": 17,
     "closed": 123,
     "win_rate": 17.9,
     "avg_result": -0.65,
@@ -4268,6 +4390,6 @@
    }
   }
  },
- "updated_utc": "2026-12-25 21:29",
+ "updated_utc": "2026-12-28 21:11",
  "updated_live": "2026-12-28 23:49"
 }
