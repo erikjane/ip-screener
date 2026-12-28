@@ -1677,8 +1677,8 @@
    "days": 6,
    "stop_pct": -5.0,
    "best": 19.52,
-   "last_price": 18.79,
-   "current_pct": -1.83,
+   "last_price": 18.77,
+   "current_pct": -1.93,
    "processed": "2026-12-25",
    "last_date": "2026-12-25",
    "trailing": true
@@ -1771,8 +1771,8 @@
    "days": 6,
    "stop_pct": -4.0,
    "best": 21.12,
-   "last_price": 20.98,
-   "current_pct": 4.87,
+   "last_price": 20.975,
+   "current_pct": 4.85,
    "processed": "2026-12-25",
    "last_date": "2026-12-25",
    "trailing": true
@@ -1961,8 +1961,8 @@
    "days": 2,
    "stop_pct": -6.1,
    "best": 127.2,
-   "last_price": 127.1,
-   "current_pct": 1.63,
+   "last_price": 127.5,
+   "current_pct": 1.32,
    "processed": "2026-12-25",
    "last_date": "2026-12-25"
   },
@@ -2019,8 +2019,8 @@
    "days": 1,
    "stop_pct": -4.3,
    "best": 6.553,
-   "last_price": 6.347,
-   "current_pct": 4.97,
+   "last_price": 6.348,
+   "current_pct": 4.96,
    "processed": "2026-12-25",
    "last_date": "2026-12-25"
   },
