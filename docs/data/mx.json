@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 07:27",
+ "updated": "2026-12-28 07:37",
  "params": {
   "window": 3,
   "threshold": 10000,
@@ -15,27 +15,27 @@
   "start": "2026-12-22",
   "entry": 2127.44,
   "live": true,
-  "current": -3.97
+  "current": -3.93
  },
  "live": null,
- "total": 71.96,
- "live_return": -15.28,
- "maxdd": -22.0,
+ "total": 72.03,
+ "live_return": -15.24,
+ "maxdd": -21.9,
  "by_year": {
   "2023": 10.8,
   "2024": 36.5,
   "2025": 32.8,
-  "2026": -14.4
+  "2026": -14.3
  },
  "index_change": 2.5,
- "index": 2211.99,
+ "index": 2211.13,
  "flips": [
   {
    "side": "short",
    "start": "2026-12-22",
    "entry": 2127.44,
    "live": true,
-   "current": -3.97
+   "current": -3.93
   },
   {
    "side": "long",
@@ -661,6 +661,20 @@
  ],
  "rows": [
   {
+   "date": "2026-12-28",
+   "intraday": true,
+   "net": 21362,
+   "d1": -742,
+   "d3": 11821,
+   "long": 93515,
+   "short": 72153,
+   "long_num": 4582,
+   "short_num": 2348,
+   "index": 2211.13,
+   "pos": -1,
+   "signal": "short"
+  },
+  {
    "date": "2026-12-25",
    "intraday": false,
    "net": 22104,
@@ -1065,20 +1079,6 @@
    "index": 2495.86,
    "pos": 1,
    "signal": "long"
-  },
-  {
-   "date": "2026-11-16",
-   "intraday": false,
-   "net": 18359,
-   "d1": -6253,
-   "d3": 4697,
-   "long": 121917,
-   "short": 103558,
-   "long_num": 4754,
-   "short_num": 3213,
-   "index": 2475.7,
-   "pos": 1,
-   "signal": null
   }
  ],
  "curve": [
@@ -6279,7 +6279,7 @@
   ],
   [
    "2026-12-28",
-   71.96,
+   72.03,
    -1
   ]
  ],
@@ -6510,16 +6510,16 @@
     "result": -4.21
    }
   ],
-  "last_price": 226725,
-  "last_time": "07:27",
+  "last_price": 226550,
+  "last_time": "07:37",
   "contract_now": "MXH7",
-  "current": -3.34,
-  "d3_now": 12001,
-  "snap_time": "19:00",
+  "current": -3.26,
+  "d3_now": 11821,
+  "snap_time": "07:35",
   "closed_return": -5.0,
-  "total_return": -8.18,
-  "updated": "2026-12-28 07:27",
+  "total_return": -8.1,
+  "updated": "2026-12-28 07:37",
   "blocked": null,
-  "d1_now": -562
+  "d1_now": -742
  }
 }
