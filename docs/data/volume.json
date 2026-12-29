@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-29 21:19",
+ "updated": "2026-12-29 21:29",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -51,33 +51,33 @@
    "side": null,
    "ratio": 44.3,
    "buy_share": 53,
-   "change_pct": 10.23,
-   "range_pos": 88,
-   "price": 7.044,
-   "value_mln": 259.7,
+   "change_pct": 9.92,
+   "range_pos": 86,
+   "price": 7.024,
+   "value_mln": 259.9,
    "net_today_mln": 16.1,
-   "net30_mln": 6.6,
+   "net30_mln": 6.7,
    "day_high": 7.146,
    "day_low": 6.286,
-   "time": "21:20",
-   "updated": "21:21"
+   "time": "21:30",
+   "updated": "21:31"
   },
   {
    "ticker": "IVAT",
    "name": "IVA Technologies",
    "side": null,
-   "ratio": 16.5,
+   "ratio": 16.8,
    "buy_share": 53,
-   "change_pct": 7.65,
-   "range_pos": 75,
-   "price": 59.1,
-   "value_mln": 582.9,
-   "net_today_mln": 37.2,
-   "net30_mln": 127.5,
+   "change_pct": 8.2,
+   "range_pos": 78,
+   "price": 59.4,
+   "value_mln": 591.9,
+   "net_today_mln": 40.4,
+   "net30_mln": 130.7,
    "day_high": 61.1,
    "day_low": 53.25,
-   "time": "21:20",
-   "updated": "21:21"
+   "time": "21:30",
+   "updated": "21:31"
   }
  ]
 }
