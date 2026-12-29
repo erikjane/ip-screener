@@ -1970,8 +1970,8 @@
    "days": 5,
    "stop_pct": -6.1,
    "best": 127.2,
-   "last_price": 125.9,
-   "current_pct": 2.55,
+   "last_price": 125.7,
+   "current_pct": 2.71,
    "processed": "2026-12-28",
    "last_date": "2026-12-28",
    "trailing": true
@@ -2000,8 +2000,8 @@
    "days": 5,
    "stop_pct": -4.0,
    "best": 1903,
-   "last_price": 1901.5,
-   "current_pct": 1.04,
+   "last_price": 1902.5,
+   "current_pct": 0.99,
    "processed": "2026-12-28",
    "last_date": "2026-12-28",
    "trailing": true
@@ -2059,8 +2059,8 @@
    "days": 4,
    "stop_pct": -2.2,
    "best": 932.8,
-   "last_price": 936,
-   "current_pct": 1.97,
+   "last_price": 935.4,
+   "current_pct": 2.03,
    "processed": "2026-12-28",
    "last_date": "2026-12-28"
   },
@@ -2115,8 +2115,8 @@
    "days": 0,
    "stop_pct": -2.9,
    "best": 106.3,
-   "last_price": 107.4,
-   "current_pct": 1.03
+   "last_price": 107.36,
+   "current_pct": 1.0
   },
   {
    "ref_price": 1437,
@@ -2142,8 +2142,8 @@
    "days": 0,
    "stop_pct": -5.5,
    "best": 1430.5,
-   "last_price": 1451,
-   "current_pct": 1.43
+   "last_price": 1447.5,
+   "current_pct": 1.19
   },
   {
    "ref_price": 543.5,
@@ -2169,8 +2169,8 @@
    "days": 0,
    "stop_pct": -3.0,
    "best": 544.5,
-   "last_price": 544.5,
-   "current_pct": 0.0
+   "last_price": 544.4,
+   "current_pct": 0.02
   },
   {
    "ref_price": 486.65,
@@ -2196,8 +2196,8 @@
    "days": 0,
    "stop_pct": -3.2,
    "best": 487.95,
-   "last_price": 487.2,
-   "current_pct": -0.15
+   "last_price": 487.1,
+   "current_pct": -0.17
   },
   {
    "ref_price": 5058.5,
@@ -2223,8 +2223,8 @@
    "days": 0,
    "stop_pct": -2.4,
    "best": 5062,
-   "last_price": 5043.5,
-   "current_pct": 0.37
+   "last_price": 5044.5,
+   "current_pct": 0.35
   },
   {
    "ref_price": 31.47,
@@ -2250,8 +2250,8 @@
    "days": 0,
    "stop_pct": -4.1,
    "best": 31.47,
-   "last_price": 31.53,
-   "current_pct": -0.19
+   "last_price": 31.56,
+   "current_pct": -0.29
   }
  ],
  "updated_night": "2026-12-29 06:50",
