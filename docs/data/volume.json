@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-29 22:39",
+ "updated": "2026-12-29 22:49",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -51,16 +51,16 @@
    "side": null,
    "ratio": 44.0,
    "buy_share": 53,
-   "change_pct": 9.83,
+   "change_pct": 9.8,
    "range_pos": 85,
-   "price": 7.018,
-   "value_mln": 266.6,
-   "net_today_mln": 16.6,
-   "net30_mln": 7.1,
+   "price": 7.016,
+   "value_mln": 267.1,
+   "net_today_mln": 16.4,
+   "net30_mln": 7.0,
    "day_high": 7.146,
    "day_low": 6.286,
-   "time": "22:40",
-   "updated": "22:41"
+   "time": "22:50",
+   "updated": "22:51"
   },
   {
    "ticker": "IVAT",
@@ -68,16 +68,16 @@
    "side": null,
    "ratio": 16.8,
    "buy_share": 54,
-   "change_pct": 7.83,
-   "range_pos": 76,
-   "price": 59.2,
-   "value_mln": 611.3,
-   "net_today_mln": 45.0,
-   "net30_mln": 135.3,
+   "change_pct": 7.47,
+   "range_pos": 73,
+   "price": 59,
+   "value_mln": 611.8,
+   "net_today_mln": 44.6,
+   "net30_mln": 134.9,
    "day_high": 61.1,
    "day_low": 53.25,
-   "time": "22:40",
-   "updated": "22:41"
+   "time": "22:50",
+   "updated": "22:51"
   }
  ]
 }
