@@ -1959,7 +1959,7 @@
    "code": "SE",
    "side": "sell",
    "signal_date": "2026-12-22",
-   "status": "открыт",
+   "status": "трейлинг",
    "rel_pct": 15.0,
    "d_net": 3307,
    "d_net_mln": 4.3,
@@ -1967,14 +1967,17 @@
    "opened": "2026-12-23",
    "entry": 129.2,
    "stop": 128.9808,
-   "days": 5,
+   "days": 6,
    "stop_pct": -6.1,
    "best": 127.2,
    "last_price": 125.7,
    "current_pct": 2.71,
-   "processed": "2026-12-28",
+   "processed": "2026-12-29",
    "last_date": "2026-12-28",
-   "trailing": true
+   "trailing": true,
+   "closed": "2026-12-29",
+   "close_price": 128.9808,
+   "result_pct": 0.17
   },
   {
    "ref_price": 1921,
@@ -1996,14 +1999,14 @@
    "comment": "Физлица нарастили лонг: +9 539 контр. (+11.5% позиции)",
    "opened": "2026-12-23",
    "entry": 1921.5,
-   "stop": 1929.642,
-   "days": 5,
+   "stop": 1927.614,
+   "days": 6,
    "stop_pct": -4.0,
-   "best": 1903,
+   "best": 1901,
    "last_price": 1901,
    "current_pct": 1.07,
-   "processed": "2026-12-28",
-   "last_date": "2026-12-28",
+   "processed": "2026-12-29",
+   "last_date": "2026-12-29",
    "trailing": true
   },
   {
@@ -2026,14 +2029,15 @@
    "comment": "Физлица нарастили лонг: +5 541 контр. (+15.0% позиции)",
    "opened": "2026-12-24",
    "entry": 6.679,
-   "stop": 6.967107,
-   "days": 4,
+   "stop": 6.40848,
+   "days": 5,
    "stop_pct": -4.3,
    "best": 6.32,
    "last_price": 6.413,
    "current_pct": 3.98,
-   "processed": "2026-12-28",
-   "last_date": "2026-12-28"
+   "processed": "2026-12-29",
+   "last_date": "2026-12-29",
+   "trailing": true
   },
   {
    "ref_price": 954.8,
@@ -2055,14 +2059,15 @@
    "comment": "Физлица нарастили лонг: +18 366 контр. (+13.9% позиции)",
    "opened": "2026-12-24",
    "entry": 954.8,
-   "stop": 975.928571,
-   "days": 4,
+   "stop": 945.8592,
+   "days": 5,
    "stop_pct": -2.2,
    "best": 932.8,
    "last_price": 935.4,
    "current_pct": 2.03,
-   "processed": "2026-12-28",
-   "last_date": "2026-12-28"
+   "processed": "2026-12-29",
+   "last_date": "2026-12-29",
+   "trailing": true
   },
   {
    "ref_price": 272.67,
@@ -2087,9 +2092,11 @@
    "stop": 266.788929,
    "days": 0,
    "stop_pct": -2.2,
-   "best": 272.67,
+   "best": 275.19,
    "last_price": 275.19,
-   "current_pct": 0.92
+   "current_pct": 0.92,
+   "processed": "2026-12-29",
+   "last_date": "2026-12-29"
   },
   {
    "ref_price": 106.08,
@@ -2114,9 +2121,11 @@
    "stop": 103.175714,
    "days": 0,
    "stop_pct": -2.9,
-   "best": 106.3,
+   "best": 107.26,
    "last_price": 107.26,
-   "current_pct": 0.9
+   "current_pct": 0.9,
+   "processed": "2026-12-29",
+   "last_date": "2026-12-29"
   },
   {
    "ref_price": 1437,
@@ -2141,9 +2150,11 @@
    "stop": 1351.696429,
    "days": 0,
    "stop_pct": -5.5,
-   "best": 1430.5,
+   "best": 1446.5,
    "last_price": 1446.5,
-   "current_pct": 1.12
+   "current_pct": 1.12,
+   "processed": "2026-12-29",
+   "last_date": "2026-12-29"
   },
   {
    "ref_price": 543.5,
@@ -2170,7 +2181,9 @@
    "stop_pct": -3.0,
    "best": 544.5,
    "last_price": 544.5,
-   "current_pct": 0.0
+   "current_pct": 0.0,
+   "processed": "2026-12-29",
+   "last_date": "2026-12-29"
   },
   {
    "ref_price": 486.65,
@@ -2197,7 +2210,9 @@
    "stop_pct": -3.2,
    "best": 487.95,
    "last_price": 486.8,
-   "current_pct": -0.24
+   "current_pct": -0.24,
+   "processed": "2026-12-29",
+   "last_date": "2026-12-29"
   },
   {
    "ref_price": 5058.5,
@@ -2222,9 +2237,11 @@
    "stop": 5185.803571,
    "days": 0,
    "stop_pct": -2.4,
-   "best": 5062,
+   "best": 5035,
    "last_price": 5035,
-   "current_pct": 0.53
+   "current_pct": 0.53,
+   "processed": "2026-12-29",
+   "last_date": "2026-12-29"
   },
   {
    "ref_price": 31.47,
@@ -2251,19 +2268,97 @@
    "stop_pct": -4.1,
    "best": 31.47,
    "last_price": 31.52,
-   "current_pct": -0.16
+   "current_pct": -0.16,
+   "processed": "2026-12-29",
+   "last_date": "2026-12-29"
+  },
+  {
+   "ref_price": 125.7,
+   "atr": 4.771428571428573,
+   "net": 11894,
+   "long": 17954,
+   "short": 6060,
+   "id": "2026-12-29-SPBE-buy-oi",
+   "strategy": "oi",
+   "ticker": "SPBE",
+   "name": "СПБ Биржа",
+   "code": "SE",
+   "side": "buy",
+   "signal_date": "2026-12-29",
+   "status": "ждёт входа",
+   "rel_pct": -17.4,
+   "d_net": -4650,
+   "d_net_mln": -5.8,
+   "comment": "Физлица нарастили шорт: -4 650 контр. (-17.4% позиции)"
+  },
+  {
+   "ref_price": 18.75,
+   "atr": 0.6014285714285711,
+   "net": -5267,
+   "long": 72223,
+   "short": 77490,
+   "id": "2026-12-29-ALRS-sell-oi",
+   "strategy": "oi",
+   "ticker": "ALRS",
+   "name": "АЛРОСА ао",
+   "code": "AL",
+   "side": "sell",
+   "signal_date": "2026-12-29",
+   "status": "ждёт входа",
+   "rel_pct": 11.6,
+   "d_net": 15787,
+   "d_net_mln": 29.6,
+   "comment": "Физлица нарастили лонг: +15 787 контр. (+11.6% позиции)"
+  },
+  {
+   "ref_price": 59.18,
+   "atr": 1.5114285714285718,
+   "net": 17267,
+   "long": 25001,
+   "short": 7734,
+   "id": "2026-12-29-NLMK-sell-oi",
+   "strategy": "oi",
+   "ticker": "NLMK",
+   "name": "НЛМК ао",
+   "code": "NM",
+   "side": "sell",
+   "signal_date": "2026-12-29",
+   "status": "ждёт входа",
+   "rel_pct": 10.8,
+   "d_net": 3364,
+   "d_net_mln": 19.9,
+   "comment": "Физлица нарастили лонг: +3 364 контр. (+10.8% позиции)"
+  },
+  {
+   "ref_price": 90.13,
+   "atr": 2.3000000000000003,
+   "net": 279574,
+   "long": 353094,
+   "short": 73520,
+   "id": "2026-12-29-GAZP-sell-oi",
+   "strategy": "oi",
+   "ticker": "GAZP",
+   "name": "ГАЗПРОМ ао",
+   "code": "GZ",
+   "side": "sell",
+   "signal_date": "2026-12-29",
+   "status": "ждёт входа",
+   "rel_pct": 10.3,
+   "d_net": 46312,
+   "d_net_mln": 417.4,
+   "comment": "Физлица нарастили лонг: +46 312 контр. (+10.3% позиции)"
   }
  ],
- "updated_night": "2026-12-29 06:50",
+ "updated_night": "2026-12-30 00:34",
  "stats": {
-  "total": 71,
-  "open": 11,
-  "pending": 0,
-  "closed": 60,
-  "win_rate": 35.0,
-  "avg_result": -0.74,
+  "total": 75,
+  "open": 10,
+  "pending": 4,
+  "closed": 61,
+  "win_rate": 36.1,
+  "avg_result": -0.73,
   "стоп": 28,
-  "трейлинг": 27,
+  "трейлинг": 28,
   "истёк": 5
  },
  "params": {

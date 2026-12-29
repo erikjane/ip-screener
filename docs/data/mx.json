@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 23:52",
+ "updated": "2026-12-30 00:35",
  "params": {
   "window": 3,
   "threshold": 10000,
@@ -662,7 +662,7 @@
  "rows": [
   {
    "date": "2026-12-29",
-   "intraday": true,
+   "intraday": false,
    "net": 17804,
    "d1": 1952,
    "d3": 2220,
@@ -6523,7 +6523,7 @@
   "snap_time": "23:50",
   "closed_return": -5.0,
   "total_return": -6.03,
-  "updated": "2026-12-29 23:52",
+  "updated": "2026-12-30 00:35",
   "blocked": null,
   "d1_now": 1952
  }
