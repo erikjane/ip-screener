@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-29 19:07",
+ "updated": "2026-12-29 19:17",
  "source": "AlgoPack tradestats",
  "params": {
   "norm_days": 20,
@@ -49,18 +49,18 @@
    "ticker": "APTK",
    "name": "Аптеки 36,6",
    "side": null,
-   "ratio": 45.9,
+   "ratio": 45.5,
    "buy_share": 53,
-   "change_pct": 9.92,
-   "range_pos": 86,
-   "price": 7.024,
-   "value_mln": 246.1,
-   "net_today_mln": 16.5,
-   "net30_mln": 7.1,
+   "change_pct": 10.2,
+   "range_pos": 88,
+   "price": 7.042,
+   "value_mln": 247.7,
+   "net_today_mln": 14.7,
+   "net30_mln": 5.3,
    "day_high": 7.146,
    "day_low": 6.286,
-   "time": "19:05",
-   "updated": "19:07"
+   "time": "19:15",
+   "updated": "19:17"
   },
   {
    "ticker": "IVAT",
@@ -68,16 +68,16 @@
    "side": null,
    "ratio": 16.4,
    "buy_share": 53,
-   "change_pct": 7.47,
-   "range_pos": 73,
-   "price": 59,
-   "value_mln": 551.0,
-   "net_today_mln": 36.0,
-   "net30_mln": 126.3,
+   "change_pct": 7.19,
+   "range_pos": 71,
+   "price": 58.85,
+   "value_mln": 551.3,
+   "net_today_mln": 35.6,
+   "net30_mln": 126.0,
    "day_high": 61.1,
    "day_low": 53.25,
-   "time": "19:05",
-   "updated": "19:07"
+   "time": "19:15",
+   "updated": "19:17"
   }
  ]
 }
