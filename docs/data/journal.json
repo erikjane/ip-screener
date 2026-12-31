@@ -3032,7 +3032,7 @@
    "last_price": 532.4,
    "last_date": "2026-12-30",
    "days": 19,
-   "last_time": "23:47"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-11-TATNP-sell-ta",
@@ -3116,7 +3116,7 @@
    "last_price": 4697.0,
    "last_date": "2026-12-30",
    "days": 19,
-   "last_time": "23:47"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-14-CHMF-buy-ta",
@@ -3398,7 +3398,7 @@
    "last_price": 299.0,
    "last_date": "2026-12-30",
    "days": 14,
-   "last_time": "23:47"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-16-RENI-buy-ta",
@@ -3681,7 +3681,7 @@
    "last_price": 0.573,
    "last_date": "2026-12-30",
    "days": 12,
-   "last_time": "23:47"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-21-T-sell-ta",
@@ -3796,7 +3796,7 @@
    "last_price": 14.815,
    "last_date": "2026-12-30",
    "days": 8,
-   "last_time": "23:47"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-22-GAZP-buy-ta",
@@ -3853,7 +3853,7 @@
    "last_price": 275.33,
    "last_date": "2026-12-30",
    "days": 8,
-   "last_time": "23:47"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-22-MOEX-sell-ta",
@@ -3935,7 +3935,7 @@
    "last_price": 0.4899,
    "last_date": "2026-12-30",
    "days": 8,
-   "last_time": "23:47"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-22-OZON-buy-momentum",
@@ -3960,7 +3960,7 @@
    "last_price": 3462.5,
    "last_date": "2026-12-30",
    "days": 8,
-   "last_time": "23:47"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-23-CHMF-buy-ta",
@@ -4015,7 +4015,7 @@
    "last_price": 10.14,
    "last_date": "2026-12-30",
    "days": 7,
-   "last_time": "23:47"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-23-MDMG-sell-ta",
@@ -4125,7 +4125,7 @@
    "last_price": 3462.5,
    "last_date": "2026-12-30",
    "days": 6,
-   "last_time": "23:47"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-25-RTKM-buy-ta",
@@ -4266,7 +4266,7 @@
    "last_price": 64.54,
    "last_date": "2026-12-30",
    "days": 2,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-28-OZPH-buy-ta",
@@ -4292,7 +4292,7 @@
    "last_price": 41.52,
    "last_date": "2026-12-30",
    "days": 2,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-28-VKCO-buy-ta",
@@ -4345,7 +4345,7 @@
    "last_price": 1230.0,
    "last_date": "2026-12-30",
    "days": 2,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-28-TATN-sell-ta",
@@ -4370,7 +4370,7 @@
    "last_price": 548.0,
    "last_date": "2026-12-30",
    "days": 2,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-29-VSEH-sell-ta",
@@ -4425,7 +4425,7 @@
    "last_price": 67.8,
    "last_date": "2026-12-30",
    "days": 1,
-   "last_time": "23:48"
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-30-AFLT-buy-ta",
@@ -4450,7 +4450,8 @@
    "current_pct": 0.0,
    "last_price": 31.63,
    "last_date": "2026-12-30",
-   "days": 0
+   "days": 0,
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-30-BELU-buy-ta",
@@ -4475,7 +4476,8 @@
    "current_pct": 0.0,
    "last_price": 240.8,
    "last_date": "2026-12-30",
-   "days": 0
+   "days": 0,
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-30-GAZP-buy-ta",
@@ -4500,7 +4502,8 @@
    "current_pct": 0.0,
    "last_price": 91.79,
    "last_date": "2026-12-30",
-   "days": 0
+   "days": 0,
+   "last_time": "06:58"
   },
   {
    "id": "2026-12-30-LSRG-sell-ta",
@@ -4525,7 +4528,8 @@
    "current_pct": 0.0,
    "last_price": 623.0,
    "last_date": "2026-12-30",
-   "days": 0
+   "days": 0,
+   "last_time": "06:58"
   }
  ],
  "stats": {
@@ -4569,5 +4573,5 @@
   }
  },
  "updated_utc": "2026-12-30 21:09",
- "updated_live": "2026-12-30 23:48"
+ "updated_live": "2026-12-31 06:58"
 }
